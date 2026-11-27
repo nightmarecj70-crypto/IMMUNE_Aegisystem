@@ -1,0 +1,8 @@
+{
+ "schema":"immune-external35-v1",
+ "curator":"PENDIENTE: identificar curador externo antes del lote reservado",
+ "reserved_set":"PENDIENTE: identificador acordado antes de revelar etiquetas",
+ "minimum_scored":20,
+ "scope":"static_python_review_signals",
+ "calibration_allowed":false
+}

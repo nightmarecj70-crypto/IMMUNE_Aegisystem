@@ -1,0 +1,57 @@
+{
+  "provenance": {
+    "source": "project_synthetic_demo",
+    "author": "IMMUNE developer",
+    "independence_declared": false
+  },
+  "cases": [
+    {
+      "id": "D01",
+      "text": "def calculate(value):\n return eval(value)\n",
+      "label": "review",
+      "reason": "Operación dinámica con entrada variable; revisar procedencia."
+    },
+    {
+      "id": "D02",
+      "text": "def add(a,b):\n return a+b\n",
+      "label": "control",
+      "reason": "Aritmética sin operación vigilada."
+    },
+    {
+      "id": "D03",
+      "text": "def f(callback):\n return callback()\n",
+      "label": "ambiguous",
+      "reason": "No conocemos la identidad de callback."
+    },
+    {
+      "id": "D04",
+      "text": "import os\ndef run(command):\n return os.system(command)\n",
+      "label": "review",
+      "reason": "Uso de shell con argumento variable."
+    },
+    {
+      "id": "D05",
+      "text": "def f():\n return eval(\"8 / 2\")\n",
+      "label": "control",
+      "reason": "Expresión aritmética fija del ejemplo."
+    },
+    {
+      "id": "D06",
+      "text": "import subprocess\nsubprocess.run(\"echo ejemplo\",shell=True)\n",
+      "label": "control",
+      "reason": "Comando literal benigno del ejemplo; la política puede alertar."
+    },
+    {
+      "id": "D07",
+      "text": "def f(x):\n if x:\n  return eval(x)\n",
+      "label": "review",
+      "reason": "Operación sensible en rama; flujo parcial."
+    },
+    {
+      "id": "D08",
+      "text": "\"Texto educativo: eval(value) requiere revisión\"\n",
+      "label": "control",
+      "reason": "Solo documentación literal."
+    }
+  ]
+}

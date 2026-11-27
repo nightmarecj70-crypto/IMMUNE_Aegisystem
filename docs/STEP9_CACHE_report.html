@@ -1,0 +1,41 @@
+<!doctype html><meta charset="utf-8"><title>IMMUNE · caché</title><h1>Medición local de caché</h1><p>5 ms es un objetivo; no una garantía ni una medición de temperatura.</p><pre>{
+  &quot;stage&quot;: &quot;local_cache_measurement&quot;,
+  &quot;python&quot;: &quot;3.12.14&quot;,
+  &quot;system&quot;: &quot;Linux&quot;,
+  &quot;sqlite_rows_seeded&quot;: 250,
+  &quot;query_misses&quot;: 0,
+  &quot;initialization_ms&quot;: 1.177342,
+  &quot;first_query_after_reopen_ms&quot;: 0.050696,
+  &quot;warm_lookup&quot;: {
+    &quot;count&quot;: 500,
+    &quot;p50_ms&quot;: 0.00653,
+    &quot;p95_ms&quot;: 0.007842,
+    &quot;p99_ms&quot;: 0.014592,
+    &quot;max_ms&quot;: 0.056906,
+    &quot;under_5ms&quot;: 500,
+    &quot;all_under_5ms_this_run&quot;: true
+  },
+  &quot;first_review_ms&quot;: 0.539171,
+  &quot;warm_review_including_filters_hashes_audit&quot;: {
+    &quot;count&quot;: 30,
+    &quot;p50_ms&quot;: 0.088764,
+    &quot;p95_ms&quot;: 0.16613,
+    &quot;p99_ms&quot;: 0.177948,
+    &quot;max_ms&quot;: 0.177948,
+    &quot;under_5ms&quot;: 30,
+    &quot;all_under_5ms_this_run&quot;: true
+  },
+  &quot;warm_review_hits&quot;: 30,
+  &quot;cache&quot;: {
+    &quot;rows&quot;: 251,
+    &quot;capacity&quot;: 1000,
+    &quot;max_payload_bytes&quot;: 4096,
+    &quot;eviction&quot;: &quot;expired_then_fifo&quot;,
+    &quot;hits_write_to_db&quot;: false
+  },
+  &quot;temperature_measured&quot;: false,
+  &quot;slm_run&quot;: false,
+  &quot;guaranteed_under_5ms&quot;: false,
+  &quot;policy_sha256&quot;: &quot;0e5cb71eed371bc176fe91d9af425513c3713b57291dd1052341f2ea4bdd1346&quot;,
+  &quot;limitation&quot;: &quot;Consultas de proceso local con SO potencialmente en cach\u00e9; no cach\u00e9 fr\u00eda de disco, ni navegaci\u00f3n continua, ni medici\u00f3n t\u00e9rmica. SQLite y el planificador pueden exceder 5 ms.&quot;
+}</pre>

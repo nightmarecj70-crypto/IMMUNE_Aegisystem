@@ -1,0 +1,75 @@
+{
+  "stage": "master_plan_step_01",
+  "version": "master-01.0",
+  "started_at": "2026-10-03T02:58:01.969486+00:00",
+  "measurement": "real_clamav_adapter",
+  "status": "unavailable",
+  "cases": [
+    {
+      "case": "control",
+      "expected": "no_match",
+      "verdict": "unavailable",
+      "reason": "Motor no disponible.",
+      "elapsed_seconds": 0.0005,
+      "scan": {
+        "status": "unavailable",
+        "sha256": "9876a464722a22e4a724c99b33242aa3be6ceb28832eceb79346a182e90471a5",
+        "signature": "",
+        "engine": "ClamAV",
+        "version": "",
+        "detail": "No está instalado /usr/bin/clamscan. Instala clamav y actualiza sus bases.",
+        "scanned_at": "2026-10-03T02:58:01.969914+00:00"
+      }
+    },
+    {
+      "case": "eicar",
+      "expected": "matched",
+      "verdict": "unavailable",
+      "reason": "Motor no disponible.",
+      "elapsed_seconds": 0.0003,
+      "scan": {
+        "status": "unavailable",
+        "sha256": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+        "signature": "",
+        "engine": "ClamAV",
+        "version": "",
+        "detail": "No está instalado /usr/bin/clamscan. Instala clamav y actualiza sus bases.",
+        "scanned_at": "2026-10-03T02:58:01.970543+00:00"
+      }
+    }
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "system": "Linux",
+    "release": "6.18.44"
+  },
+  "database_before": {
+    "path": "/var/lib/clamav",
+    "files": [],
+    "errors": [],
+    "scope": "metadata_only_default_ubuntu_path"
+  },
+  "samples_executed": false,
+  "quarantine_exercised": false,
+  "deletion_exercised": false,
+  "slm_run": false,
+  "active_rules_changed": false,
+  "trust_auto_added": false,
+  "zero_day_confirmed": false,
+  "protection_certified": false,
+  "limitation": "Dos muestras fijas: verifica la integración con ClamAV, no eficacia frente a familias de malware ni zero-days. No ejecuta muestras, no contiene procesos y no elimina archivos. Los registros locales no acreditan autoría ni son inmutables.",
+  "database_after": {
+    "path": "/var/lib/clamav",
+    "files": [],
+    "errors": [],
+    "scope": "metadata_only_default_ubuntu_path"
+  },
+  "database_metadata_changed": false,
+  "elapsed_seconds": 0.0012,
+  "finished_at": "2026-10-03T02:58:01.971013+00:00",
+  "implementation_sha256": {
+    "clamav.py": "83ef487f7d8f4658ce617a4a798991dd0b73e0620843ea6878924a3702e1c139",
+    "clamav_validation.py": "a0cc60799921566d1c2cf52c236226b9b193afca153685e60ec28d8e66decf32"
+  },
+  "audit_sha256": "fcd22dca4fc25074830e8cc8c8a75761a3ea64906eb165a3721c01d4f629189a"
+}

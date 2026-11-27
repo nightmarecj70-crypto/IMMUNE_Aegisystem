@@ -1,0 +1,3 @@
+# Fragmento para revisión estática: nunca se ejecuta en las pruebas.
+def compute(user_input):
+    return eval(user_input)

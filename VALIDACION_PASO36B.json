@@ -1,0 +1,10 @@
+{
+  "tests_passed": 7,
+  "plan_executed": true,
+  "real_attempt": "refused_root",
+  "real_firefox_tested": false,
+  "previous_python_changes": [],
+  "worker_crash_recovery_tested": false,
+  "forty_eight_hours_completed": false,
+  "commercial_release_ready": false
+}

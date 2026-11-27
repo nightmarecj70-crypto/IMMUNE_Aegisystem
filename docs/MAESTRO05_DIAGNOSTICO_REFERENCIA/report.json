@@ -1,0 +1,39 @@
+{
+  "stage": "master_step_05_local_setup",
+  "action": "check",
+  "status": "checked",
+  "dependencies": {
+    "bubblewrap": {
+      "path": "/usr/bin/bwrap",
+      "available": true
+    },
+    "strace": {
+      "path": "/usr/bin/strace",
+      "available": true
+    },
+    "clamav": {
+      "path": "/usr/bin/clamscan",
+      "available": false
+    },
+    "freshclam": {
+      "path": "/usr/bin/freshclam",
+      "available": false
+    }
+  },
+  "checks": [],
+  "errors": [],
+  "environment": {
+    "python": "3.12.14",
+    "system": "Linux"
+  },
+  "venv": "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso05/venv",
+  "state": "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso05/estado_instalacion",
+  "venv_created": false,
+  "runtime_verified": false,
+  "system_modified": false,
+  "service_installed": false,
+  "slm_run": false,
+  "active_rules_changed": false,
+  "limitation": "Verificación del entorno local con tres pruebas benignas fijas y EICAR/control. No certifica protección antivirus, zero-days, aislamiento frente al kernel ni resistencia a root. No instala ni inicia un servicio IMMUNE y no descarga modelos.",
+  "runtime_dependencies_complete": false
+}

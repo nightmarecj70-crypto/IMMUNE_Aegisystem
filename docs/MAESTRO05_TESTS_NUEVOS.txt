@@ -1,0 +1,39 @@
+test_admin_without_sudo_does_not_run (test_master_setup.AdminTests.test_admin_without_sudo_does_not_run) ... ok
+test_bad_profile_not_accepted (test_master_setup.AdminTests.test_bad_profile_not_accepted) ... ok
+test_disabled_profile_not_reenabled (test_master_setup.AdminTests.test_disabled_profile_not_reenabled) ... ok
+test_existing_profile_preserved (test_master_setup.AdminTests.test_existing_profile_preserved) ... ok
+test_fixed_dependency_commands (test_master_setup.AdminTests.test_fixed_dependency_commands) ... ok
+test_invalid_existing_profile_never_replaced (test_master_setup.AdminTests.test_invalid_existing_profile_never_replaced) ... ok
+test_invalid_syntax_no_target_created (test_master_setup.AdminTests.test_invalid_syntax_no_target_created) ... ok
+test_new_profile_copied_exclusively_after_syntax_check (test_master_setup.AdminTests.test_new_profile_copied_exclusively_after_syntax_check) ... ok
+test_plan_never_runs_system_commands (test_master_setup.AdminTests.test_plan_never_runs_system_commands) ... ok
+test_profile_content_recognized (test_master_setup.AdminTests.test_profile_content_recognized) ... ok
+test_profile_content_requires_child_capability_denial (test_master_setup.AdminTests.test_profile_content_requires_child_capability_denial) ... ok
+test_profile_symlink_refused (test_master_setup.AdminTests.test_profile_symlink_refused) ... ok
+test_admin_requires_root (test_master_setup.PathTests.test_admin_requires_root) ... ok
+test_existing_file_rejected (test_master_setup.PathTests.test_existing_file_rejected) ... ok
+test_existing_nonvenv_not_erased (test_master_setup.PathTests.test_existing_nonvenv_not_erased) ... ok
+test_missing_venv_refused (test_master_setup.PathTests.test_missing_venv_refused) ... ok
+test_prepare_requires_normal_user (test_master_setup.PathTests.test_prepare_requires_normal_user) ... ok
+test_real_venv_created_and_reused (test_master_setup.PathTests.test_real_venv_created_and_reused) ... ok
+test_symlink_destination_rejected (test_master_setup.PathTests.test_symlink_destination_rejected) ... ok
+test_writable_by_others_rejected (test_master_setup.PathTests.test_writable_by_others_rejected) ... ok
+test_wrong_interpreter_prefix_refused (test_master_setup.PathTests.test_wrong_interpreter_prefix_refused) ... ok
+test_changed_original_rejected (test_master_setup.SetupTests.test_changed_original_rejected) ... ok
+test_check_does_not_execute_or_create_venv (test_master_setup.SetupTests.test_check_does_not_execute_or_create_venv) ... ok
+test_clamav_nonzero_blocks (test_master_setup.SetupTests.test_clamav_nonzero_blocks) ... ok
+test_failed_probe_blocks_and_skips_fixtures (test_master_setup.SetupTests.test_failed_probe_blocks_and_skips_fixtures) ... ok
+test_inconclusive_cli_exit_rejected (test_master_setup.SetupTests.test_inconclusive_cli_exit_rejected) ... ok
+test_missing_sample_execution_flag_rejected (test_master_setup.SetupTests.test_missing_sample_execution_flag_rejected) ... ok
+test_no_system_changes_or_service (test_master_setup.SetupTests.test_no_system_changes_or_service) ... ok
+test_prepare_not_runtime_verified (test_master_setup.SetupTests.test_prepare_not_runtime_verified) ... ok
+test_reports_preserve_json_and_escape_html (test_master_setup.SetupTests.test_reports_preserve_json_and_escape_html) ... ok
+test_root_verify_blocked (test_master_setup.SetupTests.test_root_verify_blocked) ... ok
+test_runtime_evidence_not_reused_across_runs (test_master_setup.SetupTests.test_runtime_evidence_not_reused_across_runs) ... ok
+test_unexpected_fixture_status_rejected (test_master_setup.SetupTests.test_unexpected_fixture_status_rejected) ... ok
+test_verified_requires_all_checks (test_master_setup.SetupTests.test_verified_requires_all_checks) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.326s
+
+OK

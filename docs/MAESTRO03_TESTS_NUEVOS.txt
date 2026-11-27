@@ -1,0 +1,38 @@
+test_arithmetic_never_executed (test_master_calibration.CalibrationTests.test_arithmetic_never_executed) ... ok
+test_changed_reference_rejected (test_master_calibration.CalibrationTests.test_changed_reference_rejected) ... ok
+test_condition_side_effect_retained (test_master_calibration.CalibrationTests.test_condition_side_effect_retained) ... ok
+test_constant_alias_arithmetic (test_master_calibration.CalibrationTests.test_constant_alias_arithmetic) ... ok
+test_contrast_signals_match_declared_scope (test_master_calibration.CalibrationTests.test_contrast_signals_match_declared_scope) ... ok
+test_current_cli_uses_calibrated_analyzer (test_master_calibration.CalibrationTests.test_current_cli_uses_calibrated_analyzer) ... ok
+test_division_literal (test_master_calibration.CalibrationTests.test_division_literal) ... ok
+test_dynamic_input_not_exempted (test_master_calibration.CalibrationTests.test_dynamic_input_not_exempted) ... ok
+test_exec_not_exempted (test_master_calibration.CalibrationTests.test_exec_not_exempted) ... ok
+test_false_branch_ignored (test_master_calibration.CalibrationTests.test_false_branch_ignored) ... ok
+test_function_binding_stays_local (test_master_calibration.CalibrationTests.test_function_binding_stays_local) ... ok
+test_html_escapes_case_id (test_master_calibration.CalibrationTests.test_html_escapes_case_id) ... ok
+test_known_case_accounting (test_master_calibration.CalibrationTests.test_known_case_accounting) ... ok
+test_long_string_not_exempted (test_master_calibration.CalibrationTests.test_long_string_not_exempted) ... ok
+test_names_calls_attributes_not_exempted (test_master_calibration.CalibrationTests.test_names_calls_attributes_not_exempted) ... ok
+test_nested_literal_else_retained (test_master_calibration.CalibrationTests.test_nested_literal_else_retained) ... ok
+test_new_source_changes_cache_policy (test_master_calibration.CalibrationTests.test_new_source_changes_cache_policy) ... ok
+test_non_boolean_literal_not_pruned (test_master_calibration.CalibrationTests.test_non_boolean_literal_not_pruned) ... ok
+test_non_numeric_constants_not_exempted (test_master_calibration.CalibrationTests.test_non_numeric_constants_not_exempted) ... ok
+test_original_version_keeps_division_alert (test_master_calibration.CalibrationTests.test_original_version_keeps_division_alert) ... ok
+test_partial_coverage_stays_visible (test_master_calibration.CalibrationTests.test_partial_coverage_stays_visible) ... ok
+test_power_not_exempted (test_master_calibration.CalibrationTests.test_power_not_exempted) ... ok
+test_report_round_trip (test_master_calibration.CalibrationTests.test_report_round_trip) ... ok
+test_scope_flags_truthful (test_master_calibration.CalibrationTests.test_scope_flags_truthful) ... ok
+test_selected_binding_does_not_invent_builtin (test_master_calibration.CalibrationTests.test_selected_binding_does_not_invent_builtin) ... ok
+test_selected_branches_retained (test_master_calibration.CalibrationTests.test_selected_branches_retained) ... ok
+test_shell_false_fixed_control (test_master_calibration.CalibrationTests.test_shell_false_fixed_control) ... ok
+test_shell_literal_stays_review (test_master_calibration.CalibrationTests.test_shell_literal_stays_review) ... ok
+test_shell_variable_stays_review (test_master_calibration.CalibrationTests.test_shell_variable_stays_review) ... ok
+test_true_else_ignored (test_master_calibration.CalibrationTests.test_true_else_ignored) ... ok
+test_unreachable_module_binding_does_not_hide_builtin (test_master_calibration.CalibrationTests.test_unreachable_module_binding_does_not_hide_builtin) ... ok
+test_unresolved_while_stays_review (test_master_calibration.CalibrationTests.test_unresolved_while_stays_review) ... ok
+test_variable_condition_retained (test_master_calibration.CalibrationTests.test_variable_condition_retained) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.159s
+
+OK

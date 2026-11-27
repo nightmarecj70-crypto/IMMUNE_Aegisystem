@@ -1,0 +1,12 @@
+{
+  "python_tests_passed": 19,
+  "js_mock_contrasts_passed": 7,
+  "native_preview_status": "isolated_preview_unavailable",
+  "native_preview_reason": "Se agot\u00f3 el tiempo de an\u00e1lisis",
+  "real_firefox_validated": false,
+  "changed_existing_python": [
+    "browser_host34.py",
+    "lab_browser34.py"
+  ],
+  "commercial_release_ready": false
+}

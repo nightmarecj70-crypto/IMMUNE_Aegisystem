@@ -1,0 +1,5 @@
+# Fragmento de análisis estático. No ejecutar como programa.
+import os
+
+def launch(command):
+    return os.system(command)

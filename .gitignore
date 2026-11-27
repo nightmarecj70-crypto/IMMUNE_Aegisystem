@@ -1,0 +1,30 @@
+
+# Archivos locales y resultados de ejecución
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+reports/
+build/
+dist/
+dist39/
+dist40/
+*.pyc
+*.gguf
+*.zip
+*.tar.gz
+*.sqlite*
+*.db
+*.db-*
+*.trace
+*.log
+
+# Configuración privada y claves
+.env
+.env.*
+*.local.json
+*.key
+*.pem
+*.p12
+*.pfx

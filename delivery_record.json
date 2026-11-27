@@ -1,0 +1,41 @@
+{
+  "stage": "master_step_28_documented_prototype",
+  "distribution": "laboratory_prototype",
+  "core_version": "0.8.0",
+  "commercial_release_ready": false,
+  "independent_bench_completed": false,
+  "full_stack_48h_validated": false,
+  "evidence": [
+    {
+      "step": 26,
+      "source": "user_supplied_vm_report",
+      "status": "completed_48h_in_scope",
+      "elapsed_seconds": 172800.0223,
+      "errors": 0,
+      "observation_gaps": 0,
+      "rss_final_mib": 26.83984375,
+      "scope": "synthetic_AST_SQLite_LRU_panel_reader",
+      "independently_authenticated": false
+    },
+    {
+      "step": 27,
+      "source": "user_supplied_demo_report",
+      "automated_tests": 22,
+      "cases": 8,
+      "scored": 6,
+      "tp": 2,
+      "fp": 1,
+      "tn": 3,
+      "fn": 0,
+      "external_bench": false
+    }
+  ],
+  "pending": [
+    "Independent external blind benchmark",
+    "Integrated stress test step29",
+    "Release candidate review step30",
+    "Full-stack sustained SLM/ClamAV/browser evaluation",
+    "Active production daemon self-defense",
+    "ARM hardware and mobile validation"
+  ]
+}

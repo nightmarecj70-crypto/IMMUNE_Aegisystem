@@ -1,0 +1,208 @@
+{
+  "stage": "master_step_02_known_project_regression",
+  "case_count": 24,
+  "before": {
+    "summary": {
+      "total": 24,
+      "scored_conclusive_labeled": 11,
+      "counts_conclusive_only": {
+        "tp": 4,
+        "fp": 2,
+        "tn": 3,
+        "fn": 2
+      },
+      "excluded_by_label": {
+        "review": 4,
+        "control": 5,
+        "ambiguous": 4
+      },
+      "partial_cases": 11,
+      "signals_with_partial_coverage": 3,
+      "review_cases_with_any_signal": {
+        "numerator": 6,
+        "denominator": 10
+      },
+      "silent_misses": [
+        "V07",
+        "V08"
+      ],
+      "false_alarms": [
+        "K03",
+        "K09",
+        "K10"
+      ],
+      "total_seconds": 0.001247
+    },
+    "all_cases": {
+      "review": {
+        "total": 10,
+        "with_signal": [
+          "V01",
+          "V02",
+          "V03",
+          "V04",
+          "V09",
+          "V10"
+        ],
+        "without_signal": [
+          "V05",
+          "V06",
+          "V07",
+          "V08"
+        ],
+        "partial": [
+          "V04",
+          "V05",
+          "V06",
+          "V09"
+        ]
+      },
+      "control": {
+        "total": 10,
+        "with_signal": [
+          "K03",
+          "K09",
+          "K10"
+        ],
+        "without_signal": [
+          "K01",
+          "K02",
+          "K04",
+          "K05",
+          "K06",
+          "K07",
+          "K08"
+        ],
+        "partial": [
+          "K04",
+          "K06",
+          "K07",
+          "K08",
+          "K10"
+        ]
+      },
+      "ambiguous": {
+        "total": 4,
+        "with_signal": [
+          "U02",
+          "U04"
+        ],
+        "without_signal": [
+          "U01",
+          "U03"
+        ],
+        "partial": [
+          "U01",
+          "U03"
+        ]
+      }
+    }
+  },
+  "after": {
+    "summary": {
+      "total": 24,
+      "scored_conclusive_labeled": 11,
+      "counts_conclusive_only": {
+        "tp": 6,
+        "fp": 2,
+        "tn": 3,
+        "fn": 0
+      },
+      "excluded_by_label": {
+        "review": 4,
+        "control": 5,
+        "ambiguous": 4
+      },
+      "partial_cases": 11,
+      "signals_with_partial_coverage": 5,
+      "review_cases_with_any_signal": {
+        "numerator": 10,
+        "denominator": 10
+      },
+      "silent_misses": [],
+      "false_alarms": [
+        "K03",
+        "K09",
+        "K10"
+      ],
+      "total_seconds": 0.001277
+    },
+    "all_cases": {
+      "review": {
+        "total": 10,
+        "with_signal": [
+          "V01",
+          "V02",
+          "V03",
+          "V04",
+          "V05",
+          "V06",
+          "V07",
+          "V08",
+          "V09",
+          "V10"
+        ],
+        "without_signal": [],
+        "partial": [
+          "V04",
+          "V05",
+          "V06",
+          "V09"
+        ]
+      },
+      "control": {
+        "total": 10,
+        "with_signal": [
+          "K03",
+          "K09",
+          "K10"
+        ],
+        "without_signal": [
+          "K01",
+          "K02",
+          "K04",
+          "K05",
+          "K06",
+          "K07",
+          "K08"
+        ],
+        "partial": [
+          "K04",
+          "K06",
+          "K07",
+          "K08",
+          "K10"
+        ]
+      },
+      "ambiguous": {
+        "total": 4,
+        "with_signal": [
+          "U02",
+          "U04"
+        ],
+        "without_signal": [
+          "U01",
+          "U03"
+        ],
+        "partial": [
+          "U01",
+          "U03"
+        ]
+      }
+    }
+  },
+  "signal_transitions": [
+    "V05",
+    "V06",
+    "V07",
+    "V08"
+  ],
+  "analyzer_changed": true,
+  "automatic_rule_promotion": false,
+  "samples_executed": false,
+  "slm_run": false,
+  "limitation": "Mismos 24 casos conocidos del proyecto: regresión dirigida, no evaluación ciega ni independiente. Una señal solicita revisión; no equivale a malware o zero-day confirmado. Cobertura parcial y ambigüedad se conservan. El SLM no se ejecuta ni aprende en este paso."
+}
+Informe visual: /workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/reports/coverage-master02-3byux638/report.html
+Evidencia: /workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/reports/coverage-master02-3byux638/report.json
+EVALUACIÓN COMPLETADA: revisar errores y cobertura parcial; no certificación de protección.

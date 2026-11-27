@@ -1,0 +1,14 @@
+{
+  "tests_passed": 26,
+  "compile_checked": true,
+  "real_firefox_tested": false,
+  "old_operator_result": "blocked_or_failed_control_positive_second_round",
+  "cause_verified": false,
+  "old_reports_reclassified": false,
+  "changed_python": [
+    "lab_browserload36b.py",
+    "immune_local/browser_load.py",
+    "tests/test_master_browserload36b.py"
+  ],
+  "commercial_release_ready": false
+}

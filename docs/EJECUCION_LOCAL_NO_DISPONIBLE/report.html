@@ -1,0 +1,88 @@
+<!doctype html><html lang="es"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IMMUNE · Plan maestro · Paso 1</title>
+<style>body{font:17px system-ui;max-width:1100px;margin:40px auto;padding:0 20px;background:#101925;color:#e6edf5}
+h1{color:#7ee0cf}td,th{padding:12px;text-align:left;border-bottom:1px solid #526171}table{border-collapse:collapse;width:100%}
+.scroll{overflow:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#1c2939;padding:16px}a{color:#7ee0cf}</style>
+<h1>IMMUNE · Plan maestro · Paso 1</h1><p>Estado: <strong>unavailable</strong></p>
+<p>Prueba fija EICAR + control benigno. Las muestras no se ejecutan.</p>
+<div class="scroll"><table><thead><tr><th>Caso</th><th>Esperado</th><th>Motor</th><th>Veredicto</th><th>Firma</th><th>Detalle</th></tr></thead>
+<tbody><tr><td>control</td><td>no_match</td><td>unavailable</td><td>unavailable</td><td></td><td>No está instalado /usr/bin/clamscan. Instala clamav y actualiza sus bases.</td></tr><tr><td>eicar</td><td>matched</td><td>unavailable</td><td>unavailable</td><td></td><td>No está instalado /usr/bin/clamscan. Instala clamav y actualiza sus bases.</td></tr></tbody></table></div><p>Dos muestras fijas: verifica la integración con ClamAV, no eficacia frente a familias de malware ni zero-days. No ejecuta muestras, no contiene procesos y no elimina archivos. Los registros locales no acreditan autoría ni son inmutables.</p>
+<p>Las bases se obtienen antes con FreshClam; el análisis no envía muestras a la nube.
+Los metadatos de /var/lib/clamav son informativos, no una autenticación independiente de las bases.</p>
+<p><a href="report.json">Informe JSON</a> · <a href="audit.jsonl">Auditoría local</a></p>
+<details><summary>Evidencia completa</summary><pre>{
+  &quot;stage&quot;: &quot;master_plan_step_01&quot;,
+  &quot;version&quot;: &quot;master-01.0&quot;,
+  &quot;started_at&quot;: &quot;2026-10-03T02:58:01.969486+00:00&quot;,
+  &quot;measurement&quot;: &quot;real_clamav_adapter&quot;,
+  &quot;status&quot;: &quot;unavailable&quot;,
+  &quot;cases&quot;: [
+    {
+      &quot;case&quot;: &quot;control&quot;,
+      &quot;expected&quot;: &quot;no_match&quot;,
+      &quot;verdict&quot;: &quot;unavailable&quot;,
+      &quot;reason&quot;: &quot;Motor no disponible.&quot;,
+      &quot;elapsed_seconds&quot;: 0.0005,
+      &quot;scan&quot;: {
+        &quot;status&quot;: &quot;unavailable&quot;,
+        &quot;sha256&quot;: &quot;9876a464722a22e4a724c99b33242aa3be6ceb28832eceb79346a182e90471a5&quot;,
+        &quot;signature&quot;: &quot;&quot;,
+        &quot;engine&quot;: &quot;ClamAV&quot;,
+        &quot;version&quot;: &quot;&quot;,
+        &quot;detail&quot;: &quot;No está instalado /usr/bin/clamscan. Instala clamav y actualiza sus bases.&quot;,
+        &quot;scanned_at&quot;: &quot;2026-10-03T02:58:01.969914+00:00&quot;
+      }
+    },
+    {
+      &quot;case&quot;: &quot;eicar&quot;,
+      &quot;expected&quot;: &quot;matched&quot;,
+      &quot;verdict&quot;: &quot;unavailable&quot;,
+      &quot;reason&quot;: &quot;Motor no disponible.&quot;,
+      &quot;elapsed_seconds&quot;: 0.0003,
+      &quot;scan&quot;: {
+        &quot;status&quot;: &quot;unavailable&quot;,
+        &quot;sha256&quot;: &quot;275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f&quot;,
+        &quot;signature&quot;: &quot;&quot;,
+        &quot;engine&quot;: &quot;ClamAV&quot;,
+        &quot;version&quot;: &quot;&quot;,
+        &quot;detail&quot;: &quot;No está instalado /usr/bin/clamscan. Instala clamav y actualiza sus bases.&quot;,
+        &quot;scanned_at&quot;: &quot;2026-10-03T02:58:01.970543+00:00&quot;
+      }
+    }
+  ],
+  &quot;environment&quot;: {
+    &quot;python&quot;: &quot;3.12.14&quot;,
+    &quot;system&quot;: &quot;Linux&quot;,
+    &quot;release&quot;: &quot;6.18.44&quot;
+  },
+  &quot;database_before&quot;: {
+    &quot;path&quot;: &quot;/var/lib/clamav&quot;,
+    &quot;files&quot;: [],
+    &quot;errors&quot;: [],
+    &quot;scope&quot;: &quot;metadata_only_default_ubuntu_path&quot;
+  },
+  &quot;samples_executed&quot;: false,
+  &quot;quarantine_exercised&quot;: false,
+  &quot;deletion_exercised&quot;: false,
+  &quot;slm_run&quot;: false,
+  &quot;active_rules_changed&quot;: false,
+  &quot;trust_auto_added&quot;: false,
+  &quot;zero_day_confirmed&quot;: false,
+  &quot;protection_certified&quot;: false,
+  &quot;limitation&quot;: &quot;Dos muestras fijas: verifica la integración con ClamAV, no eficacia frente a familias de malware ni zero-days. No ejecuta muestras, no contiene procesos y no elimina archivos. Los registros locales no acreditan autoría ni son inmutables.&quot;,
+  &quot;database_after&quot;: {
+    &quot;path&quot;: &quot;/var/lib/clamav&quot;,
+    &quot;files&quot;: [],
+    &quot;errors&quot;: [],
+    &quot;scope&quot;: &quot;metadata_only_default_ubuntu_path&quot;
+  },
+  &quot;database_metadata_changed&quot;: false,
+  &quot;elapsed_seconds&quot;: 0.0012,
+  &quot;finished_at&quot;: &quot;2026-10-03T02:58:01.971013+00:00&quot;,
+  &quot;implementation_sha256&quot;: {
+    &quot;clamav.py&quot;: &quot;83ef487f7d8f4658ce617a4a798991dd0b73e0620843ea6878924a3702e1c139&quot;,
+    &quot;clamav_validation.py&quot;: &quot;a0cc60799921566d1c2cf52c236226b9b193afca153685e60ec28d8e66decf32&quot;
+  },
+  &quot;audit_sha256&quot;: &quot;fcd22dca4fc25074830e8cc8c8a75761a3ea64906eb165a3721c01d4f629189a&quot;
+}</pre></details></html>

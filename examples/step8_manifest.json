@@ -1,0 +1,11 @@
+{
+  "stage": "frozen_project_evaluation",
+  "analyzer_from": "Paso 7",
+  "independent_validation": false,
+  "files": {
+    "immune_local/code_structure.py": "cf42b35e82d90c7f2a94dd31d45be5993a14be4a0332fa0a3332949d14e5c968",
+    "immune_local/coverage_eval.py": "9648180765e0537a7554e6a380819f19b59762a13b993cef5918230056873f5c",
+    "examples/coverage_cases_v1.json": "ee0a9efde45682f8b53ba169141830f0dadac4d80d79765452a629611e72c35c",
+    "examples/transfer_cases_v1.json": "d3a8ee25d6cb281a75407236483f2057a294b2135eb1eee1352f43e55aa0c086"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "stage": "master_step_37_delivery",
+  "base": "immune_maestro_paso36d_r1",
+  "new_tests_passed": 23,
+  "platform_regression_tests_passed": 23,
+  "syntax_checked": true,
+  "fixed_core_helper_executed": true,
+  "native_cli_without_privileges_tested": false,
+  "native_cli_development_blocker": "runuser cannot set groups in this environment",
+  "real_engine_suite_run": false,
+  "arm_hardware_validated": false,
+  "android_validated": false,
+  "ios_validated": false,
+  "step36d_status": "pending_after_failed_runs",
+  "commercial_release_ready": false
+}

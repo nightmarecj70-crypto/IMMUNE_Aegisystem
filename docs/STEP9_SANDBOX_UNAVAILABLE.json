@@ -1,0 +1,20 @@
+{
+  "case": "control",
+  "trust_auto_added": false,
+  "active_rules_changed": false,
+  "malware_confirmed": false,
+  "zero_day_confirmed": false,
+  "original_user_sample_executed": false,
+  "scope": "fixed_benign_fixture_only",
+  "status": "unavailable",
+  "reason": "bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted\n",
+  "elapsed_seconds": 0.0032,
+  "limits": {
+    "execution_timeout_seconds": 8,
+    "virtual_memory_mb_per_process": 384,
+    "output_bytes": 65536,
+    "trace_read_bytes": 1048576,
+    "network": "new_namespace_requested",
+    "context": "fictitious_files_only"
+  }
+}

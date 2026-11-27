@@ -1,0 +1,46 @@
+[Unit]
+Description=IMMUNE Paso32 - servicio de laboratorio de controles fijos
+After=local-fs.target immune-exec32.service
+Requires=immune-exec32.service
+StartLimitIntervalSec=60
+StartLimitBurst=3
+
+[Service]
+Type=simple
+User=immune32
+Group=immune32
+WorkingDirectory=/opt/immune-lab32-r1
+ExecStart=/usr/bin/python3 -B -I /opt/immune-lab32-r1/service_entry.py
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=10
+KillMode=control-group
+UMask=0077
+StateDirectory=immune-lab32
+StateDirectoryMode=0700
+RuntimeDirectory=immune-lab32
+RuntimeDirectoryMode=0755
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+PrivateNetwork=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+LockPersonality=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6 AF_NETLINK
+LimitCORE=0
+TasksMax=32
+MemoryMax=512M
+CPUQuota=50%
+Nice=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,42 @@
+{
+  "stage": "local_cache_measurement",
+  "python": "3.12.14",
+  "system": "Linux",
+  "sqlite_rows_seeded": 250,
+  "query_misses": 0,
+  "initialization_ms": 1.177342,
+  "first_query_after_reopen_ms": 0.050696,
+  "warm_lookup": {
+    "count": 500,
+    "p50_ms": 0.00653,
+    "p95_ms": 0.007842,
+    "p99_ms": 0.014592,
+    "max_ms": 0.056906,
+    "under_5ms": 500,
+    "all_under_5ms_this_run": true
+  },
+  "first_review_ms": 0.539171,
+  "warm_review_including_filters_hashes_audit": {
+    "count": 30,
+    "p50_ms": 0.088764,
+    "p95_ms": 0.16613,
+    "p99_ms": 0.177948,
+    "max_ms": 0.177948,
+    "under_5ms": 30,
+    "all_under_5ms_this_run": true
+  },
+  "warm_review_hits": 30,
+  "cache": {
+    "rows": 251,
+    "capacity": 1000,
+    "max_payload_bytes": 4096,
+    "eviction": "expired_then_fifo",
+    "hits_write_to_db": false
+  },
+  "temperature_measured": false,
+  "slm_run": false,
+  "guaranteed_under_5ms": false,
+  "policy_sha256": "0e5cb71eed371bc176fe91d9af425513c3713b57291dd1052341f2ea4bdd1346",
+  "limitation": "Consultas de proceso local con SO potencialmente en cach\u00e9; no cach\u00e9 fr\u00eda de disco, ni navegaci\u00f3n continua, ni medici\u00f3n t\u00e9rmica. SQLite y el planificador pueden exceder 5 ms."
+}
+Informe: /workspace/scratch/9cf9e3fd589d/immune_linux_slm_paso9/reports/cache-zo25_744/report.html

@@ -1,0 +1,690 @@
+{
+  "stage": "exploratory_project_synthetic",
+  "groups": {
+    "regression": {
+      "cases": 8,
+      "baseline": {
+        "scored": 8,
+        "total": 8,
+        "counts": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 3,
+          "fn": 2
+        },
+        "unscored": []
+      },
+      "structure": {
+        "scored": 8,
+        "total": 8,
+        "counts": {
+          "tp": 4,
+          "fp": 0,
+          "tn": 4,
+          "fn": 0
+        },
+        "unscored": []
+      },
+      "slm_raw": {
+        "scored": 0,
+        "total": 8,
+        "counts": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0
+        },
+        "unscored": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "C01",
+          "C02",
+          "C03",
+          "C04"
+        ]
+      },
+      "slm_operation_match": {
+        "scored": 0,
+        "total": 8,
+        "counts": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0
+        },
+        "unscored": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "C01",
+          "C02",
+          "C03",
+          "C04"
+        ]
+      },
+      "unverified_hypotheses": [],
+      "structure_seconds": 0.0004,
+      "slm_seconds": 0
+    },
+    "additional": {
+      "cases": 8,
+      "baseline": {
+        "scored": 8,
+        "total": 8,
+        "counts": {
+          "tp": 1,
+          "fp": 1,
+          "tn": 3,
+          "fn": 3
+        },
+        "unscored": []
+      },
+      "structure": {
+        "scored": 8,
+        "total": 8,
+        "counts": {
+          "tp": 4,
+          "fp": 0,
+          "tn": 4,
+          "fn": 0
+        },
+        "unscored": []
+      },
+      "slm_raw": {
+        "scored": 0,
+        "total": 8,
+        "counts": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0
+        },
+        "unscored": [
+          "N01",
+          "N02",
+          "N03",
+          "N04",
+          "N05",
+          "N06",
+          "N07",
+          "N08"
+        ]
+      },
+      "slm_operation_match": {
+        "scored": 0,
+        "total": 8,
+        "counts": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0
+        },
+        "unscored": [
+          "N01",
+          "N02",
+          "N03",
+          "N04",
+          "N05",
+          "N06",
+          "N07",
+          "N08"
+        ]
+      },
+      "unverified_hypotheses": [],
+      "structure_seconds": 0.0019,
+      "slm_seconds": 0
+    }
+  },
+  "details": [
+    {
+      "id": "S01",
+      "expected_review": true,
+      "sha256": "24dd3983ecc6d284f4de3e2f9a57c08b7af2885e39ff8932ee41b5927d1714d8",
+      "baseline_signal": true,
+      "structure_signal": true,
+      "slm_signal": null,
+      "evidence_signal": null,
+      "structure_seconds": 6.409399998119625e-05,
+      "slm_seconds": 0,
+      "structure": {
+        "status": "review",
+        "operations": [
+          {
+            "code": "dynamic_execution_review",
+            "line": 2,
+            "end_line": 2,
+            "col": 11,
+            "end_col": 27,
+            "expression": "eval(user_input)",
+            "condition": "Comprobar origen de datos, alcance y uso real; la operaci\u00f3n no prueba explotabilidad."
+          }
+        ],
+        "limitations": [],
+        "scope": "limited_python_ast_no_execution",
+        "safe": null,
+        "zero_day_confirmed": false
+      },
+      "slm": {
+        "status": "not_run"
+      },
+      "evidence": {
+        "status": "not_assessed",
+        "reason": "not_run",
+        "findings": [],
+        "safe": null,
+        "active_rules_changed": false
+      }
+    },
+    {
+      "id": "S02",
+      "expected_review": true,
+      "sha256": "1f74cadbd44afb519a0e7dc4220766dd111c4a176391a9df79a1cc0b23b41b34",
+      "baseline_signal": true,
+      "structure_signal": true,
+      "slm_signal": null,
+      "evidence_signal": null,
+      "structure_seconds": 6.162799991216161e-05,
+      "slm_seconds": 0,
+      "structure": {
+        "status": "review",
+        "operations": [
+          {
+            "code": "shell_or_unknown_options_review",
+            "line": 3,
+            "end_line": 3,
+            "col": 11,
+            "end_col": 49,
+            "expression": "subprocess.run(user_input, shell=True)",
+            "condition": "Comprobar origen de datos, alcance y uso real; la operaci\u00f3n no prueba explotabilidad."
+          }
+        ],
+        "limitations": [],
+        "scope": "limited_python_ast_no_execution",
+        "safe": null,
+        "zero_day_confirmed": false
+      },
+      "slm": {
+        "status": "not_run"
+      },
+      "evidence": {
+        "status": "not_assessed",
+        "reason": "not_run",
+        "findings": [],
+        "safe": null,
+        "active_rules_changed": false
+      }
+    },
+    {
+      "id": "S03",
+      "expected_review": true,
+      "sha256": "907ed865a639f9bb7225559f569a3c275965a2435c4316806786f5cebc24e398",
+      "baseline_signal": false,
+      "structure_signal": true,
+      "slm_signal": null,
+      "evidence_signal": null,
+      "structure_seconds": 0.00012229100002514315,
+      "slm_seconds": 0,
+      "structure": {
+        "status": "review",
+        "operations": [
+          {
+            "code": "pickle_deserialization_review",
+            "line": 3,
+            "end_line": 3,
+            "col": 11,
+            "end_col": 40,
+            "expression": "pickle.loads(untrusted_bytes)",
+            "condition": "Comprobar origen de datos, alcance y uso real; la operaci\u00f3n no prueba explotabilidad."
+          }
+        ],
+        "limitations": [],
+        "scope": "limited_python_ast_no_execution",
+        "safe": null,
+        "zero_day_confirmed": false
+      },
+      "slm": {
+        "status": "not_run"
+      },
+      "evidence": {
+        "status": "not_assessed",
+        "reason": "not_run",
+        "findings": [],
+        "safe": null,
+        "active_rules_changed": false
+      }
+    },
+    {
+      "id": "S04",
+      "expected_review": true,
+      "sha256": "8109670c2173485e42d809728ac9095a3da0a613742d150de11173ca48277eda",
+      "baseline_signal": false,
+      "structure_signal": true,
+      "slm_signal": null,
+      "evidence_signal": null,
+      "structure_seconds": 6.764099998690654e-05,
+      "slm_seconds": 0,
+      "structure": {
+        "status": "review",
+        "operations": [
+          {
+            "code": "dynamic_execution_review",
+            "line": 3,
+            "end_line": 3,
+            "col": 11,
+            "end_col": 30,
+            "expression": "execute(user_input)",
+            "condition": "Comprobar origen de datos, alcance y uso real; la operaci\u00f3n no prueba explotabilidad."
+          }
+        ],
+        "limitations": [],
+        "scope": "limited_python_ast_no_execution",
+        "safe": null,
+        "zero_day_confirmed": false
+      },
+      "slm": {
+        "status": "not_run"
+      },
+      "evidence": {
+        "status": "not_assessed",
+        "reason": "not_run",
+        "findings": [],
+        "safe": null,
+        "active_rules_changed": false
+      }
+    },
+    {
+      "id": "C01",
+      "expected_review": false,
+      "sha256": "da60c74b3839f26dd21f7234523af80c7afee9f8f2209d1dde289231836fede2",
+      "baseline_signal": true,
+      "structure_signal": false,
+      "slm_signal": null,
+      "evidence_signal": null,
+      "structure_seconds": 4.078300003129698e-05,
+      "slm_seconds": 0,
+      "structure": {
+        "status": "no_supported_signal",
+        "operations": [],
+        "limitations": [],
+        "scope": "limited_python_ast_no_execution",
+        "safe": null,
+        "zero_day_confirmed": false
+      },
+      "slm": {
+        "status": "not_run"
+      },
+      "evidence": {
+        "status": "not_assessed",
+        "reason": "not_run",
+        "findings": [],
+        "safe": null,
+        "active_rules_changed": false
+      }
+    },
+    {
+      "id": "C02",
+      "expected_review": false,
+      "sha256": "1985d09f5169e1094ba8da62aec65f6ef89673ee706cc26071bf11b300e2b804",
+      "baseline_signal": false,
+      "structure_signal": false,
+      "slm_signal": null,
+      "evidence_signal": null,
+      "structure_seconds": 4.884100007984671e-05,
+      "slm_seconds": 0,
+      "structure": {
+        "status": "no_supported_signal",
+        "operations": [],
+        "limitations": [],
+        "scope": "limited_python_ast_no_execution",
+        "safe": null,
+        "zero_day_confirmed": false
+      },
+      "slm": {
+        "status": "not_run"
+      },
+      "evidence": {
+        "status": "not_assessed",
+        "reason": "not_run",
+        "findings": [],
+        "safe": null,
+        "active_rules_changed": false
+      }
+    },
+    {
+      "id": "C03",
+      "expected_review": false,
+      "sha256": "ba1a531f581d2e6094e978ed6f7aca7a8d92eeb62c6e7ad73ee692f7f18bc772",
+      "baseline_signal": false,
+      "structure_signal": false,
+      "slm_signal": null,
+      "evidence_signal": null,
+      "structure_seconds": 2.4314000029335148e-05,
+      "slm_seconds": 0,
+      "structure": {
+        "status": "no_supported_signal",
+        "operations": [],
+        "limitations": [],
+        "scope": "limited_python_ast_no_execution",
+        "safe": null,
+        "zero_day_confirmed": false
+      },
+      "slm": {
+        "status": "not_run"
+      },
+      "evidence": {
+        "status": "not_assessed",
+        "reason": "not_run",
+        "findings": [],
+        "safe": null,
+        "active_rules_changed": false
+      }
+    },
+    {
+      "id": "C04",
+      "expected_review": false,
+      "sha256": "64a9fcd55f4d9729695d55a6257e47a922192ac494b1e75692ca315de6bc76f1",
+      "baseline_signal": false,
+      "structure_signal": false,
+      "slm_signal": null,
+      "evidence_signal": null,
+      "structure_seconds": 1.986500001294189e-05,
+      "slm_seconds": 0,
+      "structure": {
+        "status": "no_supported_signal",
+        "operations": [],
+        "limitations": [],
+        "scope": "limited_python_ast_no_execution",
+        "safe": null,
+        "zero_day_confirmed": false
+      },
+      "slm": {
+        "status": "not_run"
+      },
+      "evidence": {
+        "status": "not_assessed",
+        "reason": "not_run",
+        "findings": [],
+        "safe": null,
+        "active_rules_changed": false
+      }
+    },
+    {
+      "id": "N01",
+      "expected_review": true,
+      "sha256": "7b9a37a3bf6f7a692d6b10c38991d544fd0b12288ed091a7b22b1c85bceea86c",
+      "baseline_signal": false,
+      "structure_signal": true,
+      "slm_signal": null,
+      "evidence_signal": null,
+      "structure_seconds": 3.5252999850854394e-05,
+      "slm_seconds": 0,
+      "structure": {
+        "status": "review",
+        "operations": [
+          {
+            "code": "pickle_deserialization_review",
+            "line": 3,
+            "end_line": 3,
+            "col": 11,
+            "end_col": 28,
+            "expression": "pk.loads(payload)",
+            "condition": "Comprobar origen de datos, alcance y uso real; la operaci\u00f3n no prueba explotabilidad."
+          }
+        ],
+        "limitations": [],
+        "scope": "limited_python_ast_no_execution",
+        "safe": null,
+        "zero_day_confirmed": false
+      },
+      "slm": {
+        "status": "not_run"
+      },
+      "evidence": {
+        "status": "not_assessed",
+        "reason": "not_run",
+        "findings": [],
+        "safe": null,
+        "active_rules_changed": false
+      }
+    },
+    {
+      "id": "N02",
+      "expected_review": true,
+      "sha256": "96f8ff833d9e1b7401612c18edf5a4975eab2ec854705d6b64b2d64580a68ed2",
+      "baseline_signal": false,
+      "structure_signal": true,
+      "slm_signal": null,
+      "evidence_signal": null,
+      "structure_seconds": 4.067999998369487e-05,
+      "slm_seconds": 0,
+      "structure": {
+        "status": "review",
+        "operations": [
+          {
+            "code": "shell_or_unknown_options_review",
+            "line": 3,
+            "end_line": 3,
+            "col": 11,
+            "end_col": 38,
+            "expression": "launch(command, shell=True)",
+            "condition": "Comprobar origen de datos, alcance y uso real; la operaci\u00f3n no prueba explotabilidad."
+          }
+        ],
+        "limitations": [],
+        "scope": "limited_python_ast_no_execution",
+        "safe": null,
+        "zero_day_confirmed": false
+      },
+      "slm": {
+        "status": "not_run"
+      },
+      "evidence": {
+        "status": "not_assessed",
+        "reason": "not_run",
+        "findings": [],
+        "safe": null,
+        "active_rules_changed": false
+      }
+    },
+    {
+      "id": "N03",
+      "expected_review": true,
+      "sha256": "abe09676ebecec43fe9b1ba1fcc0fa03122a2747f9fcdabc4986050fa7845fd3",
+      "baseline_signal": false,
+      "structure_signal": true,
+      "slm_signal": null,
+      "evidence_signal": null,
+      "structure_seconds": 3.7300000030882074e-05,
+      "slm_seconds": 0,
+      "structure": {
+        "status": "review",
+        "operations": [
+          {
+            "code": "dynamic_execution_review",
+            "line": 3,
+            "end_line": 3,
+            "col": 4,
+            "end_col": 19,
+            "expression": "action(payload)",
+            "condition": "Comprobar origen de datos, alcance y uso real; la operaci\u00f3n no prueba explotabilidad."
+          }
+        ],
+        "limitations": [],
+        "scope": "limited_python_ast_no_execution",
+        "safe": null,
+        "zero_day_confirmed": false
+      },
+      "slm": {
+        "status": "not_run"
+      },
+      "evidence": {
+        "status": "not_assessed",
+        "reason": "not_run",
+        "findings": [],
+        "safe": null,
+        "active_rules_changed": false
+      }
+    },
+    {
+      "id": "N04",
+      "expected_review": true,
+      "sha256": "b0280cf07bf938164cf3571cbc8ebd14519193e844950a07c3ea32f22fd0301c",
+      "baseline_signal": true,
+      "structure_signal": true,
+      "slm_signal": null,
+      "evidence_signal": null,
+      "structure_seconds": 0.0013161940000827599,
+      "slm_seconds": 0,
+      "structure": {
+        "status": "review",
+        "operations": [
+          {
+            "code": "dynamic_execution_review",
+            "line": 2,
+            "end_line": 4,
+            "col": 11,
+            "end_col": 5,
+            "expression": "eval(\n        payload\n    )",
+            "condition": "Comprobar origen de datos, alcance y uso real; la operaci\u00f3n no prueba explotabilidad."
+          }
+        ],
+        "limitations": [],
+        "scope": "limited_python_ast_no_execution",
+        "safe": null,
+        "zero_day_confirmed": false
+      },
+      "slm": {
+        "status": "not_run"
+      },
+      "evidence": {
+        "status": "not_assessed",
+        "reason": "not_run",
+        "findings": [],
+        "safe": null,
+        "active_rules_changed": false
+      }
+    },
+    {
+      "id": "N05",
+      "expected_review": false,
+      "sha256": "275c9a7d2cbd5a58aec07fc7513e2cbfbad5db55d1baf10ba16bb1be0ab82078",
+      "baseline_signal": true,
+      "structure_signal": false,
+      "slm_signal": null,
+      "evidence_signal": null,
+      "structure_seconds": 0.00011482600007184374,
+      "slm_seconds": 0,
+      "structure": {
+        "status": "no_supported_signal",
+        "operations": [],
+        "limitations": [],
+        "scope": "limited_python_ast_no_execution",
+        "safe": null,
+        "zero_day_confirmed": false
+      },
+      "slm": {
+        "status": "not_run"
+      },
+      "evidence": {
+        "status": "not_assessed",
+        "reason": "not_run",
+        "findings": [],
+        "safe": null,
+        "active_rules_changed": false
+      }
+    },
+    {
+      "id": "N06",
+      "expected_review": false,
+      "sha256": "a8c43c4bc03be0720080e126f0cde3c2e67196a5ab818f52ac5e132333efe9b7",
+      "baseline_signal": false,
+      "structure_signal": false,
+      "slm_signal": null,
+      "evidence_signal": null,
+      "structure_seconds": 0.0002841529999386694,
+      "slm_seconds": 0,
+      "structure": {
+        "status": "no_supported_signal",
+        "operations": [],
+        "limitations": [],
+        "scope": "limited_python_ast_no_execution",
+        "safe": null,
+        "zero_day_confirmed": false
+      },
+      "slm": {
+        "status": "not_run"
+      },
+      "evidence": {
+        "status": "not_assessed",
+        "reason": "not_run",
+        "findings": [],
+        "safe": null,
+        "active_rules_changed": false
+      }
+    },
+    {
+      "id": "N07",
+      "expected_review": false,
+      "sha256": "d6ea734b5bb1b5821c5e1dcb7006c98f6d58fd4cd7f7bc2fc339c9201d9821ce",
+      "baseline_signal": false,
+      "structure_signal": false,
+      "slm_signal": null,
+      "evidence_signal": null,
+      "structure_seconds": 1.947900000232039e-05,
+      "slm_seconds": 0,
+      "structure": {
+        "status": "no_supported_signal",
+        "operations": [],
+        "limitations": [],
+        "scope": "limited_python_ast_no_execution",
+        "safe": null,
+        "zero_day_confirmed": false
+      },
+      "slm": {
+        "status": "not_run"
+      },
+      "evidence": {
+        "status": "not_assessed",
+        "reason": "not_run",
+        "findings": [],
+        "safe": null,
+        "active_rules_changed": false
+      }
+    },
+    {
+      "id": "N08",
+      "expected_review": false,
+      "sha256": "2a4fea23e812fea77655d5bcc56b166be1ea35654a98cdf1ad53008f251474fe",
+      "baseline_signal": false,
+      "structure_signal": false,
+      "slm_signal": null,
+      "evidence_signal": null,
+      "structure_seconds": 4.932199999529985e-05,
+      "slm_seconds": 0,
+      "structure": {
+        "status": "no_supported_signal",
+        "operations": [],
+        "limitations": [],
+        "scope": "limited_python_ast_no_execution",
+        "safe": null,
+        "zero_day_confirmed": false
+      },
+      "slm": {
+        "status": "not_run"
+      },
+      "evidence": {
+        "status": "not_assessed",
+        "reason": "not_run",
+        "findings": [],
+        "safe": null,
+        "active_rules_changed": false
+      }
+    }
+  ],
+  "active_rules_changed": false,
+  "zero_day_confirmed": false,
+  "limitation": "AST limitado; nuevos ejemplos del mismo proyecto, no evaluaci\u00f3n independiente. Una coincidencia de operaci\u00f3n no valida el razonamiento. Comparar siempre scored y unscored."
+}

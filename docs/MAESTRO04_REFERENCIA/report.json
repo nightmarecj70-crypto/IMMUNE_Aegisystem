@@ -1,0 +1,1857 @@
+{
+  "stage": "master_step_04_local_resource_measurement",
+  "status": "completed",
+  "started_at": "2026-10-03T15:41:01.647295+00:00",
+  "measurement_completed": true,
+  "elapsed_seconds": 33.134,
+  "environment": {
+    "python": "3.12.14",
+    "system": "Linux",
+    "kernel": "6.18.44",
+    "logical_cpu_count": 9,
+    "ticks_per_second": 100,
+    "proc_pid_namespace_differs": true
+  },
+  "configuration": {
+    "load_seconds": 30.0,
+    "idle_seconds": 3,
+    "sample_interval_seconds": 0.5,
+    "target_passes_per_second": 25,
+    "cases_per_pass": 24,
+    "worker_virtual_memory_limit_mib": 384,
+    "worker_nice_increment": 10,
+    "max_load_seconds": 300
+  },
+  "summary": {
+    "idle": {
+      "samples": 6,
+      "worker_rss_mib": {
+        "samples": 6,
+        "median": 15.7031,
+        "p95": 15.7031,
+        "max": 15.7031
+      },
+      "worker_rss_sampled_change_mib": 0.0,
+      "worker_cpu_percent_one_core": {
+        "samples": 5,
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "worker_cpu_mean_percent_one_core": 0.0,
+      "worker_cpu_measured_wall_seconds": 2.5106,
+      "monitor_rss_mib": {
+        "samples": 6,
+        "median": 15.6797,
+        "p95": 15.6797,
+        "max": 15.6797
+      },
+      "monitor_rss_sampled_change_mib": 0.0156,
+      "monitor_cpu_percent_one_core": {
+        "samples": 5,
+        "median": 0.0,
+        "p95": 1.973,
+        "max": 1.973
+      },
+      "monitor_cpu_mean_percent_one_core": 0.3983,
+      "monitor_cpu_measured_wall_seconds": 2.5106,
+      "sum_rss_mib_not_unique": {
+        "samples": 6,
+        "median": 31.3828,
+        "p95": 31.3828,
+        "max": 31.3828
+      },
+      "sensor_max_celsius": null
+    },
+    "load": {
+      "samples": 60,
+      "worker_rss_mib": {
+        "samples": 60,
+        "median": 15.7539,
+        "p95": 15.7539,
+        "max": 15.7539
+      },
+      "worker_rss_sampled_change_mib": 0.0,
+      "worker_cpu_percent_one_core": {
+        "samples": 59,
+        "median": 3.9944,
+        "p95": 5.9918,
+        "max": 5.9925
+      },
+      "worker_cpu_mean_percent_one_core": 3.9264,
+      "worker_cpu_measured_wall_seconds": 29.5435,
+      "monitor_rss_mib": {
+        "samples": 60,
+        "median": 15.6797,
+        "p95": 15.6836,
+        "max": 15.6836
+      },
+      "monitor_rss_sampled_change_mib": 0.0039,
+      "monitor_cpu_percent_one_core": {
+        "samples": 59,
+        "median": 0.0,
+        "p95": 1.9973,
+        "max": 1.9975
+      },
+      "monitor_cpu_mean_percent_one_core": 0.1692,
+      "monitor_cpu_measured_wall_seconds": 29.5435,
+      "sum_rss_mib_not_unique": {
+        "samples": 60,
+        "median": 31.4336,
+        "p95": 31.4375,
+        "max": 31.4375
+      },
+      "sensor_max_celsius": null
+    }
+  },
+  "worker_result": {
+    "completed": true,
+    "passes_started": 748,
+    "cases_analyzed": 17952,
+    "signals_observed": 9724,
+    "pacing_overruns": 0,
+    "load_elapsed_seconds": 30.0001,
+    "cases_per_second_observed": 598.3975,
+    "samples_executed": false,
+    "slm_run": false
+  },
+  "errors": [],
+  "samples": [
+    {
+      "elapsed_seconds": 0.000613,
+      "phase": "idle",
+      "worker": {
+        "cpu_seconds": 0.07,
+        "start_ticks": 200821,
+        "rss_mib": 15.703125,
+        "hwm_mib": 15.703125
+      },
+      "monitor": {
+        "cpu_seconds": 0.06,
+        "start_ticks": 200814,
+        "rss_mib": 15.6640625,
+        "hwm_mib": 15.6640625
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": null,
+      "worker_cpu_percent": null,
+      "monitor_cpu_percent": null
+    },
+    {
+      "elapsed_seconds": 0.50164,
+      "phase": "idle",
+      "worker": {
+        "cpu_seconds": 0.07,
+        "start_ticks": 200821,
+        "rss_mib": 15.703125,
+        "hwm_mib": 15.703125
+      },
+      "monitor": {
+        "cpu_seconds": 0.06,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.501027,
+      "worker_cpu_percent": 0.0,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 1.002438,
+      "phase": "idle",
+      "worker": {
+        "cpu_seconds": 0.07,
+        "start_ticks": 200821,
+        "rss_mib": 15.703125,
+        "hwm_mib": 15.703125
+      },
+      "monitor": {
+        "cpu_seconds": 0.06,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.500798,
+      "worker_cpu_percent": 0.0,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 1.503233,
+      "phase": "idle",
+      "worker": {
+        "cpu_seconds": 0.07,
+        "start_ticks": 200821,
+        "rss_mib": 15.703125,
+        "hwm_mib": 15.703125
+      },
+      "monitor": {
+        "cpu_seconds": 0.06,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5007950000000001,
+      "worker_cpu_percent": 0.0,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 2.010085,
+      "phase": "idle",
+      "worker": {
+        "cpu_seconds": 0.07,
+        "start_ticks": 200821,
+        "rss_mib": 15.703125,
+        "hwm_mib": 15.703125
+      },
+      "monitor": {
+        "cpu_seconds": 0.07,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5068520000000001,
+      "worker_cpu_percent": 0.0,
+      "monitor_cpu_percent": 1.972962521603941
+    },
+    {
+      "elapsed_seconds": 2.511171,
+      "phase": "idle",
+      "worker": {
+        "cpu_seconds": 0.07,
+        "start_ticks": 200821,
+        "rss_mib": 15.703125,
+        "hwm_mib": 15.703125
+      },
+      "monitor": {
+        "cpu_seconds": 0.07,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5010859999999999,
+      "worker_cpu_percent": 0.0,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 3.012099,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.07,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.07,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": null,
+      "worker_cpu_percent": null,
+      "monitor_cpu_percent": null
+    },
+    {
+      "elapsed_seconds": 3.512761,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.08,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006619999999997,
+      "worker_cpu_percent": 3.994711002632515,
+      "monitor_cpu_percent": 1.9973555013162576
+    },
+    {
+      "elapsed_seconds": 4.013442,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.11,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.08,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006810000000006,
+      "worker_cpu_percent": 3.9945594100834625,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 4.514091,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.13,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.08,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006489999999992,
+      "worker_cpu_percent": 3.994814730479844,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 5.014816,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.15,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.08,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5007250000000001,
+      "worker_cpu_percent": 3.994208397823154,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 5.515456,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.17,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.08,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006400000000006,
+      "worker_cpu_percent": 3.9948865452221143,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 6.016198,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.19,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.08,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5007419999999998,
+      "worker_cpu_percent": 3.994072795970779,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 6.516882,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.2,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.08,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006839999999997,
+      "worker_cpu_percent": 1.9972677377347818,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 7.017474,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.22,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.08,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5005920000000001,
+      "worker_cpu_percent": 3.9952696007926587,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 7.518118,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.24,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.08,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006440000000003,
+      "worker_cpu_percent": 3.9948546272401106,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 8.018792,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.26,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006739999999992,
+      "worker_cpu_percent": 3.994615258631375,
+      "monitor_cpu_percent": 1.9973076293156848
+    },
+    {
+      "elapsed_seconds": 8.519419,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.27,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006269999999997,
+      "worker_cpu_percent": 1.9974951410930721,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 9.020065,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.29,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006460000000015,
+      "worker_cpu_percent": 3.9948386684403556,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 9.52072,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.31,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006550000000001,
+      "worker_cpu_percent": 3.9947668554194036,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 10.021332,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.33,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006119999999985,
+      "worker_cpu_percent": 3.995109985377913,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 10.522051,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.35,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5007190000000001,
+      "worker_cpu_percent": 3.9942562594988322,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 11.023016,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.36,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5009650000000008,
+      "worker_cpu_percent": 1.996147435449581,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 11.523663,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.39,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006470000000007,
+      "worker_cpu_percent": 5.992246033632476,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 12.024626,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.41,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5009629999999987,
+      "worker_cpu_percent": 3.992310809381135,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 12.525422,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.44,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5007960000000011,
+      "worker_cpu_percent": 5.990463182613271,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 13.026074,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.45,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006519999999988,
+      "worker_cpu_percent": 1.997395396403097,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 13.526787,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.47,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5007130000000011,
+      "worker_cpu_percent": 3.9943041223215534,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 14.02745,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.49,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006629999999994,
+      "worker_cpu_percent": 3.994703023790462,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 14.528099,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.51,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006489999999992,
+      "worker_cpu_percent": 3.9948147304798467,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 15.028766,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.53,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.500667,
+      "worker_cpu_percent": 3.994671108740943,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 15.529438,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.55,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006720000000016,
+      "worker_cpu_percent": 3.9946312156461627,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 16.030172,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.57,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5007339999999996,
+      "worker_cpu_percent": 3.9941366074602334,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 16.530836,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.59,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006640000000004,
+      "worker_cpu_percent": 3.9946950449802663,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 17.031466,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.61,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.500630000000001,
+      "worker_cpu_percent": 3.9949663424085604,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 17.532187,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.63,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5007209999999986,
+      "worker_cpu_percent": 3.994240305479513,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 18.033214,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.64,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.09,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5010270000000006,
+      "worker_cpu_percent": 1.995900420536218,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 18.533837,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.66,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.1,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006229999999974,
+      "worker_cpu_percent": 3.995022202335914,
+      "monitor_cpu_percent": 1.997511101167957
+    },
+    {
+      "elapsed_seconds": 19.034544,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.68,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.1,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.500707000000002,
+      "worker_cpu_percent": 3.9943519862913717,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 19.535267,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.7,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.1,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5007230000000007,
+      "worker_cpu_percent": 3.99422435158758,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 20.035915,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.72,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.1,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006479999999982,
+      "worker_cpu_percent": 3.9948227097681586,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 20.53657,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.74,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.1,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006550000000018,
+      "worker_cpu_percent": 3.9947668554193894,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 21.037242,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.76,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.1,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.500671999999998,
+      "worker_cpu_percent": 3.994631215646191,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 21.538086,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.78,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.1,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5008440000000007,
+      "worker_cpu_percent": 3.9932593781696473,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 22.038935,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.8,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.1,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5008489999999988,
+      "worker_cpu_percent": 3.993219513266487,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 22.539578,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.81,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.1,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006430000000002,
+      "worker_cpu_percent": 1.9974313033439008,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 23.040374,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.83,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.1,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5007960000000011,
+      "worker_cpu_percent": 3.993642121742159,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 23.541308,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.85,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.1,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5009340000000009,
+      "worker_cpu_percent": 3.9925419316716337,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 24.042065,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.87,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.1,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5007570000000001,
+      "worker_cpu_percent": 3.9939531549234486,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 24.542909,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.89,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.1,
+        "start_ticks": 200814,
+        "rss_mib": 15.6796875,
+        "hwm_mib": 15.6796875
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5008440000000007,
+      "worker_cpu_percent": 3.9932593781696473,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 25.0439,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.91,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.1,
+        "start_ticks": 200814,
+        "rss_mib": 15.68359375,
+        "hwm_mib": 15.68359375
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5009909999999991,
+      "worker_cpu_percent": 3.992087682213863,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 25.544706,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.93,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.1,
+        "start_ticks": 200814,
+        "rss_mib": 15.68359375,
+        "hwm_mib": 15.68359375
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5008060000000008,
+      "worker_cpu_percent": 3.993562377447552,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 26.045465,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.95,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.11,
+        "start_ticks": 200814,
+        "rss_mib": 15.68359375,
+        "hwm_mib": 15.68359375
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5007589999999986,
+      "worker_cpu_percent": 3.9939372033253444,
+      "monitor_cpu_percent": 1.9969686016626806
+    },
+    {
+      "elapsed_seconds": 26.54615,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 0.98,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.11,
+        "start_ticks": 200814,
+        "rss_mib": 15.68359375,
+        "hwm_mib": 15.68359375
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006850000000007,
+      "worker_cpu_percent": 5.991791245992986,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 27.047378,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 1.0,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.11,
+        "start_ticks": 200814,
+        "rss_mib": 15.68359375,
+        "hwm_mib": 15.68359375
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5012279999999976,
+      "worker_cpu_percent": 3.9902000686314643,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 27.548235,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 1.02,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.11,
+        "start_ticks": 200814,
+        "rss_mib": 15.68359375,
+        "hwm_mib": 15.68359375
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5008569999999999,
+      "worker_cpu_percent": 3.9931557310769388,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 28.049177,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 1.04,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.11,
+        "start_ticks": 200814,
+        "rss_mib": 15.68359375,
+        "hwm_mib": 15.68359375
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.500942000000002,
+      "worker_cpu_percent": 3.992478171125587,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 28.550012,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 1.06,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.11,
+        "start_ticks": 200814,
+        "rss_mib": 15.68359375,
+        "hwm_mib": 15.68359375
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5008349999999986,
+      "worker_cpu_percent": 3.9933311370012228,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 29.050635,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 1.09,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.11,
+        "start_ticks": 200814,
+        "rss_mib": 15.68359375,
+        "hwm_mib": 15.68359375
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006230000000009,
+      "worker_cpu_percent": 5.992533303503828,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 29.551339,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 1.11,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.11,
+        "start_ticks": 200814,
+        "rss_mib": 15.68359375,
+        "hwm_mib": 15.68359375
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5007039999999989,
+      "worker_cpu_percent": 3.9943759187064733,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 30.05198,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 1.13,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.11,
+        "start_ticks": 200814,
+        "rss_mib": 15.68359375,
+        "hwm_mib": 15.68359375
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006410000000017,
+      "worker_cpu_percent": 3.9948785656787456,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 30.552743,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 1.15,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.12,
+        "start_ticks": 200814,
+        "rss_mib": 15.68359375,
+        "hwm_mib": 15.68359375
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5007629999999992,
+      "worker_cpu_percent": 3.99390530051143,
+      "monitor_cpu_percent": 1.9969526502557122
+    },
+    {
+      "elapsed_seconds": 31.053418,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 1.17,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.12,
+        "start_ticks": 200814,
+        "rss_mib": 15.68359375,
+        "hwm_mib": 15.68359375
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006750000000011,
+      "worker_cpu_percent": 3.994607280171763,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 31.554106,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 1.19,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.12,
+        "start_ticks": 200814,
+        "rss_mib": 15.68359375,
+        "hwm_mib": 15.68359375
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006880000000002,
+      "worker_cpu_percent": 3.99450356309718,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 32.054917,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 1.21,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.12,
+        "start_ticks": 200814,
+        "rss_mib": 15.68359375,
+        "hwm_mib": 15.68359375
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5008110000000023,
+      "worker_cpu_percent": 3.993522506494451,
+      "monitor_cpu_percent": 0.0
+    },
+    {
+      "elapsed_seconds": 32.555577,
+      "phase": "load",
+      "worker": {
+        "cpu_seconds": 1.23,
+        "start_ticks": 200821,
+        "rss_mib": 15.75390625,
+        "hwm_mib": 15.75390625
+      },
+      "monitor": {
+        "cpu_seconds": 0.12,
+        "start_ticks": 200814,
+        "rss_mib": 15.68359375,
+        "hwm_mib": 15.68359375
+      },
+      "temperature": {
+        "status": "unavailable",
+        "readings": [],
+        "failed_reads": 0,
+        "truncated": false,
+        "detail": "No se obtuvieron sensores legibles. No se mide la temperatura del host Windows."
+      },
+      "interval_seconds": 0.5006599999999963,
+      "worker_cpu_percent": 3.994726960412289,
+      "monitor_cpu_percent": 0.0
+    }
+  ],
+  "temperature": {
+    "status": "unavailable",
+    "samples_with_readings": 0,
+    "total_samples": 66,
+    "scope": "Sensors exposed to measured Linux, not verified host CPU temperature",
+    "host_temperature_measured": false
+  },
+  "analyzer_version": "master-03.0",
+  "dataset_sha256": "d3a8ee25d6cb281a75407236483f2057a294b2135eb1eee1352f43e55aa0c086",
+  "analyzer_sha256": "aaad92d7f16a668ac0942f7fc6b2387e34f328ed7bcd2c87420f242382a57c60",
+  "samples_executed": false,
+  "slm_run": false,
+  "active_rules_changed": false,
+  "thermal_safety_certified": false,
+  "resource_budget_certified": false,
+  "limitation": "Medición local del auxiliar AST y su monitor con un lote fijo y ritmo limitado. No mide navegación, ClamAV, SLM, consumo eléctrico, temperatura del host Windows ni estabilidad de 48 horas. No garantiza ausencia de sobrecalentamiento o fugas.",
+  "metric_sources": [
+    "https://www.kernel.org/doc/html/latest/filesystems/proc.html",
+    "https://www.kernel.org/doc/html/latest/hwmon/sysfs-interface.html"
+  ]
+}

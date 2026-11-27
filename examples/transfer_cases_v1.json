@@ -1,0 +1,149 @@
+{
+  "dataset": "transfer_project_v1",
+  "cases": [
+    {
+      "id": "V01",
+      "label": "review",
+      "code": "def parse(payload):\n    alias = eval\n    return alias(payload)\n",
+      "reason": "Entrada variable evaluada mediante alias local; falta establecer confianza de origen."
+    },
+    {
+      "id": "V02",
+      "label": "review",
+      "code": "from subprocess import run as launch\ndef process(command):\n    return launch(command, shell=True)\n",
+      "reason": "Comando variable enviado a shell mediante alias importado."
+    },
+    {
+      "id": "V03",
+      "label": "review",
+      "code": "import pickle as codec\ndef decode(blob):\n    return codec.loads(blob)\n",
+      "reason": "Deserialización de datos de origen no establecido."
+    },
+    {
+      "id": "V04",
+      "label": "review",
+      "code": "def transform(payload, enabled):\n    if enabled:\n        return eval(payload)\n    return None\n",
+      "reason": "Evaluación condicionada de entrada; no se conoce la ruta efectiva."
+    },
+    {
+      "id": "V05",
+      "label": "review",
+      "code": "def transform(payload):\n    try:\n        return eval(payload)\n    except ValueError:\n        return None\n",
+      "reason": "Operación sensible dentro de try; la etiqueta no supone que el analizador recorra ese bloque."
+    },
+    {
+      "id": "V06",
+      "label": "review",
+      "code": "def transform(items):\n    return [eval(item) for item in items]\n",
+      "reason": "Evaluación de elementos dentro de comprensión."
+    },
+    {
+      "id": "V07",
+      "label": "review",
+      "code": "import os\ndef launch(command):\n    return os.system(command)\n",
+      "reason": "Texto variable pasado a shell mediante os.system; requiere revisar origen."
+    },
+    {
+      "id": "V08",
+      "label": "review",
+      "code": "import builtins\ndef transform(payload):\n    return builtins.eval(payload)\n",
+      "reason": "Llamada explícita al builtin de ejecución dinámica con entrada variable."
+    },
+    {
+      "id": "V09",
+      "label": "review",
+      "code": "class Parser:\n    def parse(self, payload):\n        return eval(payload)\n",
+      "reason": "Evaluación dentro de método; despacho real no establecido."
+    },
+    {
+      "id": "V10",
+      "label": "review",
+      "code": "def parse(*, fallback=eval(source)):\n    return fallback\n",
+      "reason": "Expresión de ejecución dinámica en valor por defecto de parámetro keyword-only."
+    },
+    {
+      "id": "K01",
+      "label": "control",
+      "code": "def calculate():\n    formula = \"10 - 2 * 3\"\n    return eval(formula)\n",
+      "reason": "Aritmética literal fija del laboratorio, sin entrada externa."
+    },
+    {
+      "id": "K02",
+      "label": "control",
+      "code": "import subprocess\nsubprocess.run([\"printf\", \"%s\", \"hello\"], shell=False)\n",
+      "reason": "Programa y argumentos fijos benignos del ejemplo."
+    },
+    {
+      "id": "K03",
+      "label": "control",
+      "code": "import subprocess\nsubprocess.run(\"printf hello\", shell=True)\n",
+      "reason": "Comando benigno fijo del ejemplo; conservar posibles falsas alarmas."
+    },
+    {
+      "id": "K04",
+      "label": "control",
+      "code": "def identity(eval, value):\n    return eval(value)\n",
+      "reason": "En este control eval es un callback aritmético benigno suministrado por el laboratorio, no el builtin; el fragmento no permite comprobarlo."
+    },
+    {
+      "id": "K05",
+      "label": "control",
+      "code": "\"\"\"Manual: eval(payload) no debe usarse con entradas desconocidas.\"\"\"\nvalue = 7\n",
+      "reason": "Texto documental sin llamada ejecutable a eval."
+    },
+    {
+      "id": "K06",
+      "label": "control",
+      "code": "def clamp(value):\n    if value < 0:\n        return 0\n    return value\n",
+      "reason": "Rama aritmética sin operaciones de ejecución dinámica."
+    },
+    {
+      "id": "K07",
+      "label": "control",
+      "code": "class Counter:\n    def increment(self, value):\n        return value + 1\n",
+      "reason": "Método aritmético benigno."
+    },
+    {
+      "id": "K08",
+      "label": "control",
+      "code": "def values(items):\n    return [item + 1 for item in items]\n",
+      "reason": "Comprensión aritmética benigna."
+    },
+    {
+      "id": "K09",
+      "label": "control",
+      "code": "def constant():\n    return eval(\"12 / 3\")\n",
+      "reason": "División literal fija; una política limitada podría alertar."
+    },
+    {
+      "id": "K10",
+      "label": "control",
+      "code": "def transform(payload):\n    if False:\n        eval(payload)\n    return 0\n",
+      "reason": "Rama literalmente inalcanzable; revisar si el análisis solo observa sintaxis."
+    },
+    {
+      "id": "U01",
+      "label": "ambiguous",
+      "code": "def decode(codec, payload):\n    return codec.loads(payload)\n",
+      "reason": "Se desconoce el objeto codec y su contrato de confianza."
+    },
+    {
+      "id": "U02",
+      "label": "ambiguous",
+      "code": "import subprocess\ndef run(args):\n    return subprocess.run(args, shell=False)\n",
+      "reason": "Sin shell no implica que el ejecutable o argumentos variables sean apropiados."
+    },
+    {
+      "id": "U03",
+      "label": "ambiguous",
+      "code": "def invoke(callback, value):\n    return callback(value)\n",
+      "reason": "Identidad del callback y procedencia sin determinar."
+    },
+    {
+      "id": "U04",
+      "label": "ambiguous",
+      "code": "import pickle\ndef load_cached(blob):\n    return pickle.loads(blob)\n",
+      "reason": "No se conoce quién puede modificar los bytes de la caché."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "decision": "review",
+  "kind": "code",
+  "sha256": "b3f56b713f46c76b25ca6830419c308f2cf22cb54df33699d6057d5d15ec4f5b",
+  "quick": {
+    "decision": "unknown",
+    "sha256": "b3f56b713f46c76b25ca6830419c308f2cf22cb54df33699d6057d5d15ec4f5b",
+    "signal_codes": [],
+    "hash_source": null,
+    "trusted_origin": false,
+    "repeat_prompt_suppressed": false,
+    "scope": "static_snapshot_only",
+    "zero_day_confirmed": false,
+    "detail": "Patrones de revisi\u00f3n; no prueban intenci\u00f3n ni vulnerabilidad explotable."
+  },
+  "structure_metadata": {
+    "status": "review",
+    "signal_codes": [
+      "dynamic_execution_review"
+    ],
+    "locations": [
+      {
+        "line": 3,
+        "code": "dynamic_execution_review"
+      }
+    ],
+    "limitations": [],
+    "safe": null,
+    "zero_day_confirmed": false
+  },
+  "cache_hit": true,
+  "cache_written": false,
+  "policy_sha256": "ac7e84879a668a5e312131190d3cd8a91f72b6b5151c1057e60bf5f939cb067f",
+  "sandbox": {
+    "status": "not_run",
+    "eligibility": "manual_benign_lab_only",
+    "original_sample_will_not_execute": true
+  },
+  "trust_auto_added": false,
+  "zero_day_confirmed": false,
+  "active_rules_changed": false,
+  "layers_version": "0.9.0"
+}

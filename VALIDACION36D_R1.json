@@ -1,0 +1,11 @@
+{
+  "tests_passed": 59,
+  "clamav_tests": 27,
+  "scheduled_tests": 9,
+  "integrated_tests": 23,
+  "real_clamav_run": false,
+  "real_combined_vm_run": false,
+  "new_48h_run": false,
+  "previous_gap_cause_verified": false,
+  "commercial_release_ready": false
+}

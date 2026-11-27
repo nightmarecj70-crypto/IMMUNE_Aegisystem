@@ -1,0 +1,53 @@
+test_invalid_cli_returns_error (test_master_resources.IntegrationTests.test_invalid_cli_returns_error) ... ok
+test_live_fixed_workload_completed (test_master_resources.IntegrationTests.test_live_fixed_workload_completed) ... ok
+test_live_load_intervals_recorded (test_master_resources.IntegrationTests.test_live_load_intervals_recorded) ... ok
+test_live_no_sample_execution_or_slm (test_master_resources.IntegrationTests.test_live_no_sample_execution_or_slm) ... ok
+test_live_temperature_truthful (test_master_resources.IntegrationTests.test_live_temperature_truthful) ... ok
+test_monitor_reads_self_alias (test_master_resources.IntegrationTests.test_monitor_reads_self_alias) ... ok
+test_only_worker_and_monitor_sampled (test_master_resources.IntegrationTests.test_only_worker_and_monitor_sampled) ... ok
+test_partial_report_on_cancellation (test_master_resources.IntegrationTests.test_partial_report_on_cancellation) ... ok
+test_report_saved_and_html_safe (test_master_resources.IntegrationTests.test_report_saved_and_html_safe) ... ok
+test_supervisor_deadline_stops_worker (test_master_resources.IntegrationTests.test_supervisor_deadline_stops_worker) ... ok
+test_already_exited_group_cleanup (test_master_resources.MetricTests.test_already_exited_group_cleanup) ... ok
+test_bad_temperature_not_zero (test_master_resources.MetricTests.test_bad_temperature_not_zero) ... ok
+test_bad_ticks_rejected (test_master_resources.MetricTests.test_bad_ticks_rejected) ... ok
+test_cpu_counter_decrease_rejected (test_master_resources.MetricTests.test_cpu_counter_decrease_rejected) ... ok
+test_cpu_mean_weighted_by_time (test_master_resources.MetricTests.test_cpu_mean_weighted_by_time) ... ok
+test_cpu_not_divided_by_machine_cores (test_master_resources.MetricTests.test_cpu_not_divided_by_machine_cores) ... ok
+test_cpu_percent_one_core (test_master_resources.MetricTests.test_cpu_percent_one_core) ... ok
+test_empty_distribution_null (test_master_resources.MetricTests.test_empty_distribution_null) ... ok
+test_exited_worker_not_signalled (test_master_resources.MetricTests.test_exited_worker_not_signalled) ... ok
+test_first_sample_has_no_cpu_interval (test_master_resources.MetricTests.test_first_sample_has_no_cpu_interval) ... ok
+test_fixed_dataset_identity (test_master_resources.MetricTests.test_fixed_dataset_identity) ... ok
+test_hwmon_millidegrees (test_master_resources.MetricTests.test_hwmon_millidegrees) ... ok
+test_invalid_parameters (test_master_resources.MetricTests.test_invalid_parameters) ... ok
+test_missing_peak_is_null (test_master_resources.MetricTests.test_missing_peak_is_null) ... ok
+test_missing_rss_not_zero (test_master_resources.MetricTests.test_missing_rss_not_zero) ... ok
+test_missing_stat_parentheses_rejected (test_master_resources.MetricTests.test_missing_stat_parentheses_rejected) ... ok
+test_modified_dataset_refused (test_master_resources.MetricTests.test_modified_dataset_refused) ... ok
+test_negative_cpu_rejected (test_master_resources.MetricTests.test_negative_cpu_rejected) ... ok
+test_negative_rss_rejected (test_master_resources.MetricTests.test_negative_rss_rejected) ... ok
+test_no_temperature_is_unavailable (test_master_resources.MetricTests.test_no_temperature_is_unavailable) ... ok
+test_nonfinite_metric_rejected (test_master_resources.MetricTests.test_nonfinite_metric_rejected) ... ok
+test_nonpositive_interval_rejected (test_master_resources.MetricTests.test_nonpositive_interval_rejected) ... ok
+test_out_of_range_temperature_excluded (test_master_resources.MetricTests.test_out_of_range_temperature_excluded) ... ok
+test_percentile_nearest_rank (test_master_resources.MetricTests.test_percentile_nearest_rank) ... ok
+test_phases_separated (test_master_resources.MetricTests.test_phases_separated) ... ok
+test_pid_reuse_rejected (test_master_resources.MetricTests.test_pid_reuse_rejected) ... ok
+test_process_reads_only_given_pid (test_master_resources.MetricTests.test_process_reads_only_given_pid) ... ok
+test_rss_sum_is_explicit_not_unique (test_master_resources.MetricTests.test_rss_sum_is_explicit_not_unique) ... ok
+test_sensor_absent_not_zero_in_summary (test_master_resources.MetricTests.test_sensor_absent_not_zero_in_summary) ... ok
+test_short_stat_rejected (test_master_resources.MetricTests.test_short_stat_rejected) ... ok
+test_stat_spaces_and_parentheses (test_master_resources.MetricTests.test_stat_spaces_and_parentheses) ... ok
+test_stat_units (test_master_resources.MetricTests.test_stat_units) ... ok
+test_status_kib_to_mib (test_master_resources.MetricTests.test_status_kib_to_mib) ... ok
+test_status_wrong_unit_rejected (test_master_resources.MetricTests.test_status_wrong_unit_rejected) ... ok
+test_stop_targets_owned_group (test_master_resources.MetricTests.test_stop_targets_owned_group) ... ok
+test_summary_does_not_modify_samples (test_master_resources.MetricTests.test_summary_does_not_modify_samples) ... ok
+test_thermal_zone (test_master_resources.MetricTests.test_thermal_zone) ... ok
+test_valid_bounded_parameters (test_master_resources.MetricTests.test_valid_bounded_parameters) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 1.711s
+
+OK

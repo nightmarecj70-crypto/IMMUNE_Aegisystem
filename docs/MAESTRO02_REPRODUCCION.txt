@@ -1,0 +1,286 @@
+test_all_try_sections_scanned (test_master_coverage.CurrentStructureTests.test_all_try_sections_scanned) ... FAIL
+test_builtins_eval_exec_and_aliases (test_master_coverage.CurrentStructureTests.test_builtins_eval_exec_and_aliases) ... 
+  test_builtins_eval_exec_and_aliases (test_master_coverage.CurrentStructureTests.test_builtins_eval_exec_and_aliases) (text='import builtins\nbuiltins.eval(x)') ... FAIL
+  test_builtins_eval_exec_and_aliases (test_master_coverage.CurrentStructureTests.test_builtins_eval_exec_and_aliases) (text='import builtins as b\nb.eval(x)') ... FAIL
+  test_builtins_eval_exec_and_aliases (test_master_coverage.CurrentStructureTests.test_builtins_eval_exec_and_aliases) (text='from builtins import exec as e\ne(x)') ... FAIL
+  test_builtins_eval_exec_and_aliases (test_master_coverage.CurrentStructureTests.test_builtins_eval_exec_and_aliases) (text='import builtins\ne=builtins.eval\ne(x)') ... FAIL
+test_builtins_shadowing_and_literal_control (test_master_coverage.CurrentStructureTests.test_builtins_shadowing_and_literal_control) ... ok
+test_cache_default_uses_current (test_master_coverage.CurrentStructureTests.test_cache_default_uses_current) ... FAIL
+test_cli_wired_to_current (test_master_coverage.CurrentStructureTests.test_cli_wired_to_current) ... FAIL
+test_comprehension_binding_does_not_leak (test_master_coverage.CurrentStructureTests.test_comprehension_binding_does_not_leak) ... ok
+test_comprehension_control_stays_partial_without_signal (test_master_coverage.CurrentStructureTests.test_comprehension_control_stays_partial_without_signal) ... FAIL
+test_comprehension_forms (test_master_coverage.CurrentStructureTests.test_comprehension_forms) ... 
+  test_comprehension_forms (test_master_coverage.CurrentStructureTests.test_comprehension_forms) (text='[eval(x) for x in xs]') ... FAIL
+  test_comprehension_forms (test_master_coverage.CurrentStructureTests.test_comprehension_forms) (text='{eval(x) for x in xs}') ... FAIL
+  test_comprehension_forms (test_master_coverage.CurrentStructureTests.test_comprehension_forms) (text='{x:eval(x) for x in xs}') ... FAIL
+  test_comprehension_forms (test_master_coverage.CurrentStructureTests.test_comprehension_forms) (text='(eval(x) for x in xs)') ... FAIL
+test_comprehension_initial_iterable_uses_outer_scope (test_master_coverage.CurrentStructureTests.test_comprehension_initial_iterable_uses_outer_scope) ... FAIL
+test_comprehension_iterable_filter_and_body (test_master_coverage.CurrentStructureTests.test_comprehension_iterable_filter_and_body) ... FAIL
+test_comprehension_target_shadows_builtin (test_master_coverage.CurrentStructureTests.test_comprehension_target_shadows_builtin) ... ok
+test_exception_alias_shadows_builtin (test_master_coverage.CurrentStructureTests.test_exception_alias_shadows_builtin) ... FAIL
+test_invalid_or_oversized_not_safe (test_master_coverage.CurrentStructureTests.test_invalid_or_oversized_not_safe) ... ok
+test_known_transfer_omissions_reproduced_and_corrected (test_master_coverage.CurrentStructureTests.test_known_transfer_omissions_reproduced_and_corrected) ... 
+  test_known_transfer_omissions_reproduced_and_corrected (test_master_coverage.CurrentStructureTests.test_known_transfer_omissions_reproduced_and_corrected) (case='V05') ... FAIL
+  test_known_transfer_omissions_reproduced_and_corrected (test_master_coverage.CurrentStructureTests.test_known_transfer_omissions_reproduced_and_corrected) (case='V06') ... FAIL
+  test_known_transfer_omissions_reproduced_and_corrected (test_master_coverage.CurrentStructureTests.test_known_transfer_omissions_reproduced_and_corrected) (case='V07') ... FAIL
+  test_known_transfer_omissions_reproduced_and_corrected (test_master_coverage.CurrentStructureTests.test_known_transfer_omissions_reproduced_and_corrected) (case='V08') ... FAIL
+test_locations_and_utf8_evidence (test_master_coverage.CurrentStructureTests.test_locations_and_utf8_evidence) ... ERROR
+test_os_system_and_aliases (test_master_coverage.CurrentStructureTests.test_os_system_and_aliases) ... 
+  test_os_system_and_aliases (test_master_coverage.CurrentStructureTests.test_os_system_and_aliases) (text='import os\nos.system(command)') ... FAIL
+  test_os_system_and_aliases (test_master_coverage.CurrentStructureTests.test_os_system_and_aliases) (text='import os as platform\nplatform.system(command)') ... FAIL
+  test_os_system_and_aliases (test_master_coverage.CurrentStructureTests.test_os_system_and_aliases) (text='from os import system as launch\nlaunch(command)') ... FAIL
+test_os_system_shadowing (test_master_coverage.CurrentStructureTests.test_os_system_shadowing) ... ok
+test_policy_key_covers_current_analyzer (test_master_coverage.CurrentStructureTests.test_policy_key_covers_current_analyzer) ... FAIL
+test_samples_never_executed (test_master_coverage.CurrentStructureTests.test_samples_never_executed) ... ok
+test_try_body_detected (test_master_coverage.CurrentStructureTests.test_try_body_detected) ... FAIL
+test_try_branch_alias_not_invented (test_master_coverage.CurrentStructureTests.test_try_branch_alias_not_invented) ... FAIL
+test_try_import_alias_locally_seen (test_master_coverage.CurrentStructureTests.test_try_import_alias_locally_seen) ... FAIL
+test_try_star_supported_when_parser_supports_it (test_master_coverage.CurrentStructureTests.test_try_star_supported_when_parser_supports_it) ... FAIL
+test_unsupported_with_still_partial (test_master_coverage.CurrentStructureTests.test_unsupported_with_still_partial) ... ok
+test_walrus_marks_outer_alias_unknown (test_master_coverage.CurrentStructureTests.test_walrus_marks_outer_alias_unknown) ... FAIL
+
+======================================================================
+ERROR: test_locations_and_utf8_evidence (test_master_coverage.CurrentStructureTests.test_locations_and_utf8_evidence)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 91, in test_locations_and_utf8_evidence
+    op=analyze_structure(text)['operations'][0]
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+
+======================================================================
+FAIL: test_all_try_sections_scanned (test_master_coverage.CurrentStructureTests.test_all_try_sections_scanned)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 25, in test_all_try_sections_scanned
+    self.assertEqual(len(analyze_structure(text)['operations']), 5)
+AssertionError: 0 != 5
+
+======================================================================
+FAIL: test_builtins_eval_exec_and_aliases (test_master_coverage.CurrentStructureTests.test_builtins_eval_exec_and_aliases) (text='import builtins\nbuiltins.eval(x)')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 76, in test_builtins_eval_exec_and_aliases
+    with self.subTest(text=text): self.assertIn('dynamic_execution_review', self.codes(text))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'dynamic_execution_review' not found in []
+
+======================================================================
+FAIL: test_builtins_eval_exec_and_aliases (test_master_coverage.CurrentStructureTests.test_builtins_eval_exec_and_aliases) (text='import builtins as b\nb.eval(x)')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 76, in test_builtins_eval_exec_and_aliases
+    with self.subTest(text=text): self.assertIn('dynamic_execution_review', self.codes(text))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'dynamic_execution_review' not found in []
+
+======================================================================
+FAIL: test_builtins_eval_exec_and_aliases (test_master_coverage.CurrentStructureTests.test_builtins_eval_exec_and_aliases) (text='from builtins import exec as e\ne(x)')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 76, in test_builtins_eval_exec_and_aliases
+    with self.subTest(text=text): self.assertIn('dynamic_execution_review', self.codes(text))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'dynamic_execution_review' not found in []
+
+======================================================================
+FAIL: test_builtins_eval_exec_and_aliases (test_master_coverage.CurrentStructureTests.test_builtins_eval_exec_and_aliases) (text='import builtins\ne=builtins.eval\ne(x)')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 76, in test_builtins_eval_exec_and_aliases
+    with self.subTest(text=text): self.assertIn('dynamic_execution_review', self.codes(text))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'dynamic_execution_review' not found in []
+
+======================================================================
+FAIL: test_cache_default_uses_current (test_master_coverage.CurrentStructureTests.test_cache_default_uses_current)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 114, in test_cache_default_uses_current
+    self.assertIn('os_system_review',first['structure_metadata']['signal_codes'])
+AssertionError: 'os_system_review' not found in []
+
+======================================================================
+FAIL: test_cli_wired_to_current (test_master_coverage.CurrentStructureTests.test_cli_wired_to_current)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 126, in test_cli_wired_to_current
+    self.assertIs(cli.analyze_structure, analyze_structure)
+AssertionError: <function analyze_structure at 0x7f69c14d4180> is not <function analyze_structure at 0x7f69c1477100>
+
+======================================================================
+FAIL: test_comprehension_control_stays_partial_without_signal (test_master_coverage.CurrentStructureTests.test_comprehension_control_stays_partial_without_signal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 61, in test_comprehension_control_stays_partial_without_signal
+    self.assertIn('comprehension_flow_not_resolved', result['limitations'])
+AssertionError: 'comprehension_flow_not_resolved' not found in ['expression_scope_not_supported']
+
+======================================================================
+FAIL: test_comprehension_forms (test_master_coverage.CurrentStructureTests.test_comprehension_forms) (text='[eval(x) for x in xs]')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 46, in test_comprehension_forms
+    self.assertEqual(len(result['operations']), 1)
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_comprehension_forms (test_master_coverage.CurrentStructureTests.test_comprehension_forms) (text='{eval(x) for x in xs}')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 46, in test_comprehension_forms
+    self.assertEqual(len(result['operations']), 1)
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_comprehension_forms (test_master_coverage.CurrentStructureTests.test_comprehension_forms) (text='{x:eval(x) for x in xs}')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 46, in test_comprehension_forms
+    self.assertEqual(len(result['operations']), 1)
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_comprehension_forms (test_master_coverage.CurrentStructureTests.test_comprehension_forms) (text='(eval(x) for x in xs)')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 46, in test_comprehension_forms
+    self.assertEqual(len(result['operations']), 1)
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_comprehension_initial_iterable_uses_outer_scope (test_master_coverage.CurrentStructureTests.test_comprehension_initial_iterable_uses_outer_scope)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 55, in test_comprehension_initial_iterable_uses_outer_scope
+    self.assertEqual(len(self.codes('[eval for eval in eval(source)]')), 1)
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_comprehension_iterable_filter_and_body (test_master_coverage.CurrentStructureTests.test_comprehension_iterable_filter_and_body)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 50, in test_comprehension_iterable_filter_and_body
+    self.assertEqual(len(result['operations']), 3)
+AssertionError: 0 != 3
+
+======================================================================
+FAIL: test_exception_alias_shadows_builtin (test_master_coverage.CurrentStructureTests.test_exception_alias_shadows_builtin)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 28, in test_exception_alias_shadows_builtin
+    self.assertFalse(self.codes('def f(x):\n eval(x)\n try:\n  pass\n except ValueError as eval:\n  eval(x)\n'))
+AssertionError: ['dynamic_execution_review'] is not false
+
+======================================================================
+FAIL: test_known_transfer_omissions_reproduced_and_corrected (test_master_coverage.CurrentStructureTests.test_known_transfer_omissions_reproduced_and_corrected) (case='V05')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 106, in test_known_transfer_omissions_reproduced_and_corrected
+    self.assertTrue(analyze_structure(case['code'])['operations'])
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_known_transfer_omissions_reproduced_and_corrected (test_master_coverage.CurrentStructureTests.test_known_transfer_omissions_reproduced_and_corrected) (case='V06')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 106, in test_known_transfer_omissions_reproduced_and_corrected
+    self.assertTrue(analyze_structure(case['code'])['operations'])
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_known_transfer_omissions_reproduced_and_corrected (test_master_coverage.CurrentStructureTests.test_known_transfer_omissions_reproduced_and_corrected) (case='V07')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 106, in test_known_transfer_omissions_reproduced_and_corrected
+    self.assertTrue(analyze_structure(case['code'])['operations'])
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_known_transfer_omissions_reproduced_and_corrected (test_master_coverage.CurrentStructureTests.test_known_transfer_omissions_reproduced_and_corrected) (case='V08')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 106, in test_known_transfer_omissions_reproduced_and_corrected
+    self.assertTrue(analyze_structure(case['code'])['operations'])
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_os_system_and_aliases (test_master_coverage.CurrentStructureTests.test_os_system_and_aliases) (text='import os\nos.system(command)')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 69, in test_os_system_and_aliases
+    with self.subTest(text=text): self.assertIn('os_system_review', self.codes(text))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'os_system_review' not found in []
+
+======================================================================
+FAIL: test_os_system_and_aliases (test_master_coverage.CurrentStructureTests.test_os_system_and_aliases) (text='import os as platform\nplatform.system(command)')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 69, in test_os_system_and_aliases
+    with self.subTest(text=text): self.assertIn('os_system_review', self.codes(text))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'os_system_review' not found in []
+
+======================================================================
+FAIL: test_os_system_and_aliases (test_master_coverage.CurrentStructureTests.test_os_system_and_aliases) (text='from os import system as launch\nlaunch(command)')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 69, in test_os_system_and_aliases
+    with self.subTest(text=text): self.assertIn('os_system_review', self.codes(text))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'os_system_review' not found in []
+
+======================================================================
+FAIL: test_policy_key_covers_current_analyzer (test_master_coverage.CurrentStructureTests.test_policy_key_covers_current_analyzer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 123, in test_policy_key_covers_current_analyzer
+    with patch.object(Path, 'read_bytes', read): self.assertNotEqual(before,policy_key())
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '0e5cb71eed371bc176fe91d9af425513c3713b57291dd1052341f2ea4bdd1346' == '0e5cb71eed371bc176fe91d9af425513c3713b57291dd1052341f2ea4bdd1346'
+
+======================================================================
+FAIL: test_try_body_detected (test_master_coverage.CurrentStructureTests.test_try_body_detected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 20, in test_try_body_detected
+    self.assertEqual(len(result['operations']), 1)
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_try_branch_alias_not_invented (test_master_coverage.CurrentStructureTests.test_try_branch_alias_not_invented)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 32, in test_try_branch_alias_not_invented
+    self.assertIn('exception_flow_not_resolved', result['limitations'])
+AssertionError: 'exception_flow_not_resolved' not found in ['compound_statement_not_resolved']
+
+======================================================================
+FAIL: test_try_import_alias_locally_seen (test_master_coverage.CurrentStructureTests.test_try_import_alias_locally_seen)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 34, in test_try_import_alias_locally_seen
+    self.assertIn('dynamic_execution_review', self.codes('try:\n from builtins import eval as e\n e(x)\nexcept Exception:\n pass\n'))
+AssertionError: 'dynamic_execution_review' not found in []
+
+======================================================================
+FAIL: test_try_star_supported_when_parser_supports_it (test_master_coverage.CurrentStructureTests.test_try_star_supported_when_parser_supports_it)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 40, in test_try_star_supported_when_parser_supports_it
+    self.assertIn('exception_flow_not_resolved', result['limitations'])
+AssertionError: 'exception_flow_not_resolved' not found in []
+
+======================================================================
+FAIL: test_walrus_marks_outer_alias_unknown (test_master_coverage.CurrentStructureTests.test_walrus_marks_outer_alias_unknown)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9cf9e3fd589d/immune_maestro_paso02/tests/test_master_coverage.py", line 64, in test_walrus_marks_outer_alias_unknown
+    self.assertFalse(result['operations'])
+AssertionError: [{'code': 'dynamic_execution_review', 'line': 3, 'end_line': 3, 'col': 0, 'end_col': 11, 'expression': 'alias(data)', 'flow_context': [], 'execution_confirmed': False, 'condition': 'Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad.'}] is not false
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.021s
+
+FAILED (failures=28, errors=1)

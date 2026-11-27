@@ -1,0 +1,5 @@
+# El núcleo usa solo la biblioteca estándar de Python 3.10+.
+# Dependencias de sistema opcionales: clamav, clamav-freshclam, bubblewrap.
+# El SLM requiere llama.cpp y un GGUF local compatible, adquiridos por separado.
+
+# Paso39: OpenSSL3 del sistema para firmas; no agrega paquetes Python.

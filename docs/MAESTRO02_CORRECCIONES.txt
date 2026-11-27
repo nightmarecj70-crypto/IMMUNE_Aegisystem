@@ -1,0 +1,30 @@
+test_all_try_sections_scanned (test_master_coverage.CurrentStructureTests.test_all_try_sections_scanned) ... ok
+test_builtins_eval_exec_and_aliases (test_master_coverage.CurrentStructureTests.test_builtins_eval_exec_and_aliases) ... ok
+test_builtins_shadowing_and_literal_control (test_master_coverage.CurrentStructureTests.test_builtins_shadowing_and_literal_control) ... ok
+test_cache_default_uses_current (test_master_coverage.CurrentStructureTests.test_cache_default_uses_current) ... ok
+test_cli_wired_to_current (test_master_coverage.CurrentStructureTests.test_cli_wired_to_current) ... ok
+test_comprehension_binding_does_not_leak (test_master_coverage.CurrentStructureTests.test_comprehension_binding_does_not_leak) ... ok
+test_comprehension_control_stays_partial_without_signal (test_master_coverage.CurrentStructureTests.test_comprehension_control_stays_partial_without_signal) ... ok
+test_comprehension_forms (test_master_coverage.CurrentStructureTests.test_comprehension_forms) ... ok
+test_comprehension_initial_iterable_uses_outer_scope (test_master_coverage.CurrentStructureTests.test_comprehension_initial_iterable_uses_outer_scope) ... ok
+test_comprehension_iterable_filter_and_body (test_master_coverage.CurrentStructureTests.test_comprehension_iterable_filter_and_body) ... ok
+test_comprehension_target_shadows_builtin (test_master_coverage.CurrentStructureTests.test_comprehension_target_shadows_builtin) ... ok
+test_exception_alias_shadows_builtin (test_master_coverage.CurrentStructureTests.test_exception_alias_shadows_builtin) ... ok
+test_invalid_or_oversized_not_safe (test_master_coverage.CurrentStructureTests.test_invalid_or_oversized_not_safe) ... ok
+test_known_transfer_omissions_reproduced_and_corrected (test_master_coverage.CurrentStructureTests.test_known_transfer_omissions_reproduced_and_corrected) ... ok
+test_locations_and_utf8_evidence (test_master_coverage.CurrentStructureTests.test_locations_and_utf8_evidence) ... ok
+test_os_system_and_aliases (test_master_coverage.CurrentStructureTests.test_os_system_and_aliases) ... ok
+test_os_system_shadowing (test_master_coverage.CurrentStructureTests.test_os_system_shadowing) ... ok
+test_policy_key_covers_current_analyzer (test_master_coverage.CurrentStructureTests.test_policy_key_covers_current_analyzer) ... ok
+test_samples_never_executed (test_master_coverage.CurrentStructureTests.test_samples_never_executed) ... ok
+test_try_body_detected (test_master_coverage.CurrentStructureTests.test_try_body_detected) ... ok
+test_try_branch_alias_not_invented (test_master_coverage.CurrentStructureTests.test_try_branch_alias_not_invented) ... ok
+test_try_import_alias_locally_seen (test_master_coverage.CurrentStructureTests.test_try_import_alias_locally_seen) ... ok
+test_try_star_supported_when_parser_supports_it (test_master_coverage.CurrentStructureTests.test_try_star_supported_when_parser_supports_it) ... ok
+test_unsupported_with_still_partial (test_master_coverage.CurrentStructureTests.test_unsupported_with_still_partial) ... ok
+test_walrus_marks_outer_alias_unknown (test_master_coverage.CurrentStructureTests.test_walrus_marks_outer_alias_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.012s
+
+OK

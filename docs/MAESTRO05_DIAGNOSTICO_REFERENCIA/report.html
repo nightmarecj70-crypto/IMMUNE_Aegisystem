@@ -1,0 +1,18 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IMMUNE · Paso 5</title><style>body{font:16px system-ui;max-width:1100px;margin:30px auto;padding:20px;background:#101925;color:#e8edf3}h1,a{color:#7bddd1}td,th{border:1px solid #405066;padding:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>IMMUNE · Plan maestro · Paso 5</h1><p>Estado: checked</p><p>Verificación del entorno local con tres pruebas benignas fijas y EICAR/control. No certifica protección antivirus, zero-days, aislamiento frente al kernel ni resistencia a root. No instala ni inicia un servicio IMMUNE y no descarga modelos.</p><table><tr><th>Comprobación</th><th>Resultado</th></tr></table><h2>Dependencias</h2><pre>{
+  &quot;bubblewrap&quot;: {
+    &quot;path&quot;: &quot;/usr/bin/bwrap&quot;,
+    &quot;available&quot;: true
+  },
+  &quot;strace&quot;: {
+    &quot;path&quot;: &quot;/usr/bin/strace&quot;,
+    &quot;available&quot;: true
+  },
+  &quot;clamav&quot;: {
+    &quot;path&quot;: &quot;/usr/bin/clamscan&quot;,
+    &quot;available&quot;: false
+  },
+  &quot;freshclam&quot;: {
+    &quot;path&quot;: &quot;/usr/bin/freshclam&quot;,
+    &quot;available&quot;: false
+  }
+}</pre><h2>Errores</h2><pre>[]</pre><p>prepared solo prepara el núcleo; verified requiere todas las comprobaciones de esta ejecución.</p><p><a href="report.json">Evidencia completa</a></p></html>

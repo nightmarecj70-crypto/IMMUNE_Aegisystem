@@ -1,0 +1,1666 @@
+{
+  "stage": "master_step_02_known_project_regression",
+  "evaluation_completed": true,
+  "dataset": "transfer_project_v1",
+  "dataset_sha256": "d3a8ee25d6cb281a75407236483f2057a294b2135eb1eee1352f43e55aa0c086",
+  "case_count": 24,
+  "analyzer_version": "master-02.0",
+  "analyzer_changed": true,
+  "automatic_rule_promotion": false,
+  "samples_executed": false,
+  "slm_run": false,
+  "protection_certified": false,
+  "independent_validation": false,
+  "zero_day_confirmed": false,
+  "before": {
+    "summary": {
+      "total": 24,
+      "scored_conclusive_labeled": 11,
+      "counts_conclusive_only": {
+        "tp": 4,
+        "fp": 2,
+        "tn": 3,
+        "fn": 2
+      },
+      "excluded_by_label": {
+        "review": 4,
+        "control": 5,
+        "ambiguous": 4
+      },
+      "partial_cases": 11,
+      "signals_with_partial_coverage": 3,
+      "review_cases_with_any_signal": {
+        "numerator": 6,
+        "denominator": 10
+      },
+      "silent_misses": [
+        "V07",
+        "V08"
+      ],
+      "false_alarms": [
+        "K03",
+        "K09",
+        "K10"
+      ],
+      "total_seconds": 0.001247
+    },
+    "all_cases": {
+      "review": {
+        "total": 10,
+        "with_signal": [
+          "V01",
+          "V02",
+          "V03",
+          "V04",
+          "V09",
+          "V10"
+        ],
+        "without_signal": [
+          "V05",
+          "V06",
+          "V07",
+          "V08"
+        ],
+        "partial": [
+          "V04",
+          "V05",
+          "V06",
+          "V09"
+        ]
+      },
+      "control": {
+        "total": 10,
+        "with_signal": [
+          "K03",
+          "K09",
+          "K10"
+        ],
+        "without_signal": [
+          "K01",
+          "K02",
+          "K04",
+          "K05",
+          "K06",
+          "K07",
+          "K08"
+        ],
+        "partial": [
+          "K04",
+          "K06",
+          "K07",
+          "K08",
+          "K10"
+        ]
+      },
+      "ambiguous": {
+        "total": 4,
+        "with_signal": [
+          "U02",
+          "U04"
+        ],
+        "without_signal": [
+          "U01",
+          "U03"
+        ],
+        "partial": [
+          "U01",
+          "U03"
+        ]
+      }
+    }
+  },
+  "after": {
+    "summary": {
+      "total": 24,
+      "scored_conclusive_labeled": 11,
+      "counts_conclusive_only": {
+        "tp": 6,
+        "fp": 2,
+        "tn": 3,
+        "fn": 0
+      },
+      "excluded_by_label": {
+        "review": 4,
+        "control": 5,
+        "ambiguous": 4
+      },
+      "partial_cases": 11,
+      "signals_with_partial_coverage": 5,
+      "review_cases_with_any_signal": {
+        "numerator": 10,
+        "denominator": 10
+      },
+      "silent_misses": [],
+      "false_alarms": [
+        "K03",
+        "K09",
+        "K10"
+      ],
+      "total_seconds": 0.001277
+    },
+    "all_cases": {
+      "review": {
+        "total": 10,
+        "with_signal": [
+          "V01",
+          "V02",
+          "V03",
+          "V04",
+          "V05",
+          "V06",
+          "V07",
+          "V08",
+          "V09",
+          "V10"
+        ],
+        "without_signal": [],
+        "partial": [
+          "V04",
+          "V05",
+          "V06",
+          "V09"
+        ]
+      },
+      "control": {
+        "total": 10,
+        "with_signal": [
+          "K03",
+          "K09",
+          "K10"
+        ],
+        "without_signal": [
+          "K01",
+          "K02",
+          "K04",
+          "K05",
+          "K06",
+          "K07",
+          "K08"
+        ],
+        "partial": [
+          "K04",
+          "K06",
+          "K07",
+          "K08",
+          "K10"
+        ]
+      },
+      "ambiguous": {
+        "total": 4,
+        "with_signal": [
+          "U02",
+          "U04"
+        ],
+        "without_signal": [
+          "U01",
+          "U03"
+        ],
+        "partial": [
+          "U01",
+          "U03"
+        ]
+      }
+    }
+  },
+  "signal_transitions": [
+    "V05",
+    "V06",
+    "V07",
+    "V08"
+  ],
+  "details": [
+    {
+      "id": "V01",
+      "label": "review",
+      "sample_sha256": "ca5bddb553d609981d4278f470c12e7eee8c4f0456917861273cdb21725d2829",
+      "note": "Alias local de eval: se conserva la señal.",
+      "before": {
+        "id": "V01",
+        "label": "review",
+        "label_reason": "Entrada variable evaluada mediante alias local; falta establecer confianza de origen.",
+        "sha256": "ca5bddb553d609981d4278f470c12e7eee8c4f0456917861273cdb21725d2829",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 0.00016908499992496218,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "dynamic_execution_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 11,
+              "end_col": 25,
+              "expression": "alias(payload)",
+              "flow_context": [
+                "function:parse"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "V01",
+        "label": "review",
+        "label_reason": "Entrada variable evaluada mediante alias local; falta establecer confianza de origen.",
+        "sha256": "ca5bddb553d609981d4278f470c12e7eee8c4f0456917861273cdb21725d2829",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 5.1157000143575715e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "dynamic_execution_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 11,
+              "end_col": 25,
+              "expression": "alias(payload)",
+              "flow_context": [
+                "function:parse"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "V02",
+      "label": "review",
+      "sample_sha256": "5d3b42804e9bc5e3ac0440218a2e7e54e22b8b32b6d6e9bd7180333f8b95db9f",
+      "note": "Alias importado de subprocess con shell: se conserva la señal.",
+      "before": {
+        "id": "V02",
+        "label": "review",
+        "label_reason": "Comando variable enviado a shell mediante alias importado.",
+        "sha256": "5d3b42804e9bc5e3ac0440218a2e7e54e22b8b32b6d6e9bd7180333f8b95db9f",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 0.00010331600014978903,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "shell_or_unknown_options_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 11,
+              "end_col": 38,
+              "expression": "launch(command, shell=True)",
+              "flow_context": [
+                "function:process"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "V02",
+        "label": "review",
+        "label_reason": "Comando variable enviado a shell mediante alias importado.",
+        "sha256": "5d3b42804e9bc5e3ac0440218a2e7e54e22b8b32b6d6e9bd7180333f8b95db9f",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 6.342500000755535e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "shell_or_unknown_options_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 11,
+              "end_col": 38,
+              "expression": "launch(command, shell=True)",
+              "flow_context": [
+                "function:process"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "V03",
+      "label": "review",
+      "sample_sha256": "e0c9cef29f73eb51a6d003fce641d89ef6510e86bb0f9c6920242a9f3dc140fb",
+      "note": "Alias de pickle: se conserva la señal, sin establecer confianza de bytes.",
+      "before": {
+        "id": "V03",
+        "label": "review",
+        "label_reason": "Deserialización de datos de origen no establecido.",
+        "sha256": "e0c9cef29f73eb51a6d003fce641d89ef6510e86bb0f9c6920242a9f3dc140fb",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 4.722099993159645e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "pickle_deserialization_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 11,
+              "end_col": 28,
+              "expression": "codec.loads(blob)",
+              "flow_context": [
+                "function:decode"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "V03",
+        "label": "review",
+        "label_reason": "Deserialización de datos de origen no establecido.",
+        "sha256": "e0c9cef29f73eb51a6d003fce641d89ef6510e86bb0f9c6920242a9f3dc140fb",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 4.8103000153787434e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "pickle_deserialization_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 11,
+              "end_col": 28,
+              "expression": "codec.loads(blob)",
+              "flow_context": [
+                "function:decode"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "V04",
+      "label": "review",
+      "sample_sha256": "86499105ffb1fc212fab587615db8c7032824ffdeb096f5e7069708821c22e70",
+      "note": "Rama condicional: señal conservada, flujo aún no resuelto.",
+      "before": {
+        "id": "V04",
+        "label": "review",
+        "label_reason": "Evaluación condicionada de entrada; no se conoce la ruta efectiva.",
+        "sha256": "86499105ffb1fc212fab587615db8c7032824ffdeb096f5e7069708821c22e70",
+        "signal": true,
+        "partial": true,
+        "elapsed_seconds": 7.741699982943828e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "dynamic_execution_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 15,
+              "end_col": 28,
+              "expression": "eval(payload)",
+              "flow_context": [
+                "function:transform",
+                "if_body"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [
+            "control_flow_not_resolved"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "V04",
+        "label": "review",
+        "label_reason": "Evaluación condicionada de entrada; no se conoce la ruta efectiva.",
+        "sha256": "86499105ffb1fc212fab587615db8c7032824ffdeb096f5e7069708821c22e70",
+        "signal": true,
+        "partial": true,
+        "elapsed_seconds": 5.553399978452944e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "dynamic_execution_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 15,
+              "end_col": 28,
+              "expression": "eval(payload)",
+              "flow_context": [
+                "function:transform",
+                "if_body"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [
+            "control_flow_not_resolved"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "V05",
+      "label": "review",
+      "sample_sha256": "b0186346ac5827c9de35117e75d4cc53f3c814dade73959d1cec38bb5f23c171",
+      "note": "Antes se omitía try. Ahora se recorren sus secciones; ruta de excepción no resuelta.",
+      "before": {
+        "id": "V05",
+        "label": "review",
+        "label_reason": "Operación sensible dentro de try; la etiqueta no supone que el analizador recorra ese bloque.",
+        "sha256": "b0186346ac5827c9de35117e75d4cc53f3c814dade73959d1cec38bb5f23c171",
+        "signal": false,
+        "partial": true,
+        "elapsed_seconds": 4.487799969865591e-05,
+        "analysis": {
+          "status": "incomplete",
+          "operations": [],
+          "limitations": [
+            "compound_statement_not_resolved"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "V05",
+        "label": "review",
+        "label_reason": "Operación sensible dentro de try; la etiqueta no supone que el analizador recorra ese bloque.",
+        "sha256": "b0186346ac5827c9de35117e75d4cc53f3c814dade73959d1cec38bb5f23c171",
+        "signal": true,
+        "partial": true,
+        "elapsed_seconds": 8.89440002538322e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "dynamic_execution_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 15,
+              "end_col": 28,
+              "expression": "eval(payload)",
+              "flow_context": [
+                "function:transform",
+                "try_body"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [
+            "exception_flow_not_resolved"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": true,
+      "limitations_changed": true
+    },
+    {
+      "id": "V06",
+      "label": "review",
+      "sample_sha256": "5be7682705af612707c9edb82081dacb81296aa731ec8a876b3b2009a79d8dd2",
+      "note": "Antes se omitía la comprensión. Ahora se recorren iterable, filtros y expresión con ámbito local.",
+      "before": {
+        "id": "V06",
+        "label": "review",
+        "label_reason": "Evaluación de elementos dentro de comprensión.",
+        "sha256": "5be7682705af612707c9edb82081dacb81296aa731ec8a876b3b2009a79d8dd2",
+        "signal": false,
+        "partial": true,
+        "elapsed_seconds": 2.6199000330962008e-05,
+        "analysis": {
+          "status": "incomplete",
+          "operations": [],
+          "limitations": [
+            "expression_scope_not_supported"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "V06",
+        "label": "review",
+        "label_reason": "Evaluación de elementos dentro de comprensión.",
+        "sha256": "5be7682705af612707c9edb82081dacb81296aa731ec8a876b3b2009a79d8dd2",
+        "signal": true,
+        "partial": true,
+        "elapsed_seconds": 0.0001411429998370295,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "dynamic_execution_review",
+              "line": 2,
+              "end_line": 2,
+              "col": 12,
+              "end_col": 22,
+              "expression": "eval(item)",
+              "flow_context": [
+                "function:transform",
+                "comprehension"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [
+            "comprehension_flow_not_resolved"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": true,
+      "limitations_changed": true
+    },
+    {
+      "id": "V07",
+      "label": "review",
+      "sample_sha256": "48d89dc91dc19f469056698da6ced91ad40c29abe3339c998de69e6f7a9f9fa9",
+      "note": "Antes os.system no era una operación reconocida. Ahora genera revisión de uso de shell.",
+      "before": {
+        "id": "V07",
+        "label": "review",
+        "label_reason": "Texto variable pasado a shell mediante os.system; requiere revisar origen.",
+        "sha256": "48d89dc91dc19f469056698da6ced91ad40c29abe3339c998de69e6f7a9f9fa9",
+        "signal": false,
+        "partial": false,
+        "elapsed_seconds": 3.080600026805769e-05,
+        "analysis": {
+          "status": "no_supported_signal",
+          "operations": [],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "V07",
+        "label": "review",
+        "label_reason": "Texto variable pasado a shell mediante os.system; requiere revisar origen.",
+        "sha256": "48d89dc91dc19f469056698da6ced91ad40c29abe3339c998de69e6f7a9f9fa9",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 5.0055999963660724e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "os_system_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 11,
+              "end_col": 29,
+              "expression": "os.system(command)",
+              "flow_context": [
+                "function:launch"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": true,
+      "limitations_changed": false
+    },
+    {
+      "id": "V08",
+      "label": "review",
+      "sample_sha256": "51948d55a75479267bb620bc64aa1a95fecd14b931ad66e543b710a11fd8b299",
+      "note": "Antes builtins.eval no se normalizaba a eval. Ahora se reconoce también mediante alias.",
+      "before": {
+        "id": "V08",
+        "label": "review",
+        "label_reason": "Llamada explícita al builtin de ejecución dinámica con entrada variable.",
+        "sha256": "51948d55a75479267bb620bc64aa1a95fecd14b931ad66e543b710a11fd8b299",
+        "signal": false,
+        "partial": false,
+        "elapsed_seconds": 4.7881999762466876e-05,
+        "analysis": {
+          "status": "no_supported_signal",
+          "operations": [],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "V08",
+        "label": "review",
+        "label_reason": "Llamada explícita al builtin de ejecución dinámica con entrada variable.",
+        "sha256": "51948d55a75479267bb620bc64aa1a95fecd14b931ad66e543b710a11fd8b299",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 3.565399993021856e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "dynamic_execution_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 11,
+              "end_col": 33,
+              "expression": "builtins.eval(payload)",
+              "flow_context": [
+                "function:transform"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": true,
+      "limitations_changed": false
+    },
+    {
+      "id": "V09",
+      "label": "review",
+      "sample_sha256": "838f6a0eeadb2bb89b5081a115da2823b0f193599179128eb4ce842025f94524",
+      "note": "Señal en método conservada; despacho de clases aún no resuelto.",
+      "before": {
+        "id": "V09",
+        "label": "review",
+        "label_reason": "Evaluación dentro de método; despacho real no establecido.",
+        "sha256": "838f6a0eeadb2bb89b5081a115da2823b0f193599179128eb4ce842025f94524",
+        "signal": true,
+        "partial": true,
+        "elapsed_seconds": 3.754699991986854e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "dynamic_execution_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 15,
+              "end_col": 28,
+              "expression": "eval(payload)",
+              "flow_context": [
+                "class:Parser",
+                "method:parse"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [
+            "class_dispatch_not_resolved"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "V09",
+        "label": "review",
+        "label_reason": "Evaluación dentro de método; despacho real no establecido.",
+        "sha256": "838f6a0eeadb2bb89b5081a115da2823b0f193599179128eb4ce842025f94524",
+        "signal": true,
+        "partial": true,
+        "elapsed_seconds": 3.640400018412038e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "dynamic_execution_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 15,
+              "end_col": 28,
+              "expression": "eval(payload)",
+              "flow_context": [
+                "class:Parser",
+                "method:parse"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [
+            "class_dispatch_not_resolved"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "V10",
+      "label": "review",
+      "sample_sha256": "dea810620de405e247f10091db1892748a3009193439e6e0d25bfeb7b60482a5",
+      "note": "Se conserva la revisión del valor por defecto keyword-only.",
+      "before": {
+        "id": "V10",
+        "label": "review",
+        "label_reason": "Expresión de ejecución dinámica en valor por defecto de parámetro keyword-only.",
+        "sha256": "dea810620de405e247f10091db1892748a3009193439e6e0d25bfeb7b60482a5",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 3.28000000990869e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "dynamic_execution_review",
+              "line": 1,
+              "end_line": 1,
+              "col": 22,
+              "end_col": 34,
+              "expression": "eval(source)",
+              "flow_context": [],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "V10",
+        "label": "review",
+        "label_reason": "Expresión de ejecución dinámica en valor por defecto de parámetro keyword-only.",
+        "sha256": "dea810620de405e247f10091db1892748a3009193439e6e0d25bfeb7b60482a5",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 3.1306999972002814e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "dynamic_execution_review",
+              "line": 1,
+              "end_line": 1,
+              "col": 22,
+              "end_col": 34,
+              "expression": "eval(source)",
+              "flow_context": [],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "K01",
+      "label": "control",
+      "sample_sha256": "738fd73f5aa79becc388f512927b512df681d32bc21c9ed340da9bfec665aafa",
+      "note": "La aritmética fija propagada no genera señal; no es aprobación general de eval.",
+      "before": {
+        "id": "K01",
+        "label": "control",
+        "label_reason": "Aritmética literal fija del laboratorio, sin entrada externa.",
+        "sha256": "738fd73f5aa79becc388f512927b512df681d32bc21c9ed340da9bfec665aafa",
+        "signal": false,
+        "partial": false,
+        "elapsed_seconds": 0.00013923999995313352,
+        "analysis": {
+          "status": "no_supported_signal",
+          "operations": [],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "K01",
+        "label": "control",
+        "label_reason": "Aritmética literal fija del laboratorio, sin entrada externa.",
+        "sha256": "738fd73f5aa79becc388f512927b512df681d32bc21c9ed340da9bfec665aafa",
+        "signal": false,
+        "partial": false,
+        "elapsed_seconds": 6.87040001139394e-05,
+        "analysis": {
+          "status": "no_supported_signal",
+          "operations": [],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "K02",
+      "label": "control",
+      "sample_sha256": "7825184fb4684f1b03a850a872b54cc8e47b110c14d2dc1afae0b86266d5c13e",
+      "note": "Lista fija con shell=False: se conserva el resultado del control.",
+      "before": {
+        "id": "K02",
+        "label": "control",
+        "label_reason": "Programa y argumentos fijos benignos del ejemplo.",
+        "sha256": "7825184fb4684f1b03a850a872b54cc8e47b110c14d2dc1afae0b86266d5c13e",
+        "signal": false,
+        "partial": false,
+        "elapsed_seconds": 4.240299995217356e-05,
+        "analysis": {
+          "status": "no_supported_signal",
+          "operations": [],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "K02",
+        "label": "control",
+        "label_reason": "Programa y argumentos fijos benignos del ejemplo.",
+        "sha256": "7825184fb4684f1b03a850a872b54cc8e47b110c14d2dc1afae0b86266d5c13e",
+        "signal": false,
+        "partial": false,
+        "elapsed_seconds": 5.24990000485559e-05,
+        "analysis": {
+          "status": "no_supported_signal",
+          "operations": [],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "K03",
+      "label": "control",
+      "sample_sha256": "e0665dfa91a8289ca33c4a33fe7bf6a8d4ec8a12daae6739ffad7a639cca25c1",
+      "note": "Falsa alarma conocida: shell=True sigue generando revisión aunque este comando fijo sea benigno.",
+      "before": {
+        "id": "K03",
+        "label": "control",
+        "label_reason": "Comando benigno fijo del ejemplo; conservar posibles falsas alarmas.",
+        "sha256": "e0665dfa91a8289ca33c4a33fe7bf6a8d4ec8a12daae6739ffad7a639cca25c1",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 2.940400008810684e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "shell_or_unknown_options_review",
+              "line": 2,
+              "end_line": 2,
+              "col": 0,
+              "end_col": 42,
+              "expression": "subprocess.run(\"printf hello\", shell=True)",
+              "flow_context": [],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "K03",
+        "label": "control",
+        "label_reason": "Comando benigno fijo del ejemplo; conservar posibles falsas alarmas.",
+        "sha256": "e0665dfa91a8289ca33c4a33fe7bf6a8d4ec8a12daae6739ffad7a639cca25c1",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 2.8452000151446555e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "shell_or_unknown_options_review",
+              "line": 2,
+              "end_line": 2,
+              "col": 0,
+              "end_col": 42,
+              "expression": "subprocess.run(\"printf hello\", shell=True)",
+              "flow_context": [],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "K04",
+      "label": "control",
+      "sample_sha256": "e174cbfc43a5618451eaaa48f2a8a01b9bd2bf97948281ed751640ed83a23004",
+      "note": "Callback que oculta eval: no se atribuye al builtin; identidad de llamada desconocida.",
+      "before": {
+        "id": "K04",
+        "label": "control",
+        "label_reason": "En este control eval es un callback aritmético benigno suministrado por el laboratorio, no el builtin; el fragmento no permite comprobarlo.",
+        "sha256": "e174cbfc43a5618451eaaa48f2a8a01b9bd2bf97948281ed751640ed83a23004",
+        "signal": false,
+        "partial": true,
+        "elapsed_seconds": 2.5938999897334725e-05,
+        "analysis": {
+          "status": "incomplete",
+          "operations": [],
+          "limitations": [
+            "unresolved_call"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "K04",
+        "label": "control",
+        "label_reason": "En este control eval es un callback aritmético benigno suministrado por el laboratorio, no el builtin; el fragmento no permite comprobarlo.",
+        "sha256": "e174cbfc43a5618451eaaa48f2a8a01b9bd2bf97948281ed751640ed83a23004",
+        "signal": false,
+        "partial": true,
+        "elapsed_seconds": 2.6400000024295878e-05,
+        "analysis": {
+          "status": "incomplete",
+          "operations": [],
+          "limitations": [
+            "unresolved_call"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "K05",
+      "label": "control",
+      "sample_sha256": "db92a9db18dfc507fbcaaa7d32aa7865298375b67452656e0cdc921227c24ba7",
+      "note": "Documentación literal: no se trata como llamada ejecutable.",
+      "before": {
+        "id": "K05",
+        "label": "control",
+        "label_reason": "Texto documental sin llamada ejecutable a eval.",
+        "sha256": "db92a9db18dfc507fbcaaa7d32aa7865298375b67452656e0cdc921227c24ba7",
+        "signal": false,
+        "partial": false,
+        "elapsed_seconds": 1.3840999599779025e-05,
+        "analysis": {
+          "status": "no_supported_signal",
+          "operations": [],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "K05",
+        "label": "control",
+        "label_reason": "Texto documental sin llamada ejecutable a eval.",
+        "sha256": "db92a9db18dfc507fbcaaa7d32aa7865298375b67452656e0cdc921227c24ba7",
+        "signal": false,
+        "partial": false,
+        "elapsed_seconds": 1.4091000139160315e-05,
+        "analysis": {
+          "status": "no_supported_signal",
+          "operations": [],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "K06",
+      "label": "control",
+      "sample_sha256": "430d110be1f174685e1bd426431663ce412b62e44b3c2661c81cab459abb56a2",
+      "note": "Rama aritmética: sin señal, flujo parcial.",
+      "before": {
+        "id": "K06",
+        "label": "control",
+        "label_reason": "Rama aritmética sin operaciones de ejecución dinámica.",
+        "sha256": "430d110be1f174685e1bd426431663ce412b62e44b3c2661c81cab459abb56a2",
+        "signal": false,
+        "partial": true,
+        "elapsed_seconds": 7.146799998736242e-05,
+        "analysis": {
+          "status": "incomplete",
+          "operations": [],
+          "limitations": [
+            "control_flow_not_resolved"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "K06",
+        "label": "control",
+        "label_reason": "Rama aritmética sin operaciones de ejecución dinámica.",
+        "sha256": "430d110be1f174685e1bd426431663ce412b62e44b3c2661c81cab459abb56a2",
+        "signal": false,
+        "partial": true,
+        "elapsed_seconds": 8.16629999462748e-05,
+        "analysis": {
+          "status": "incomplete",
+          "operations": [],
+          "limitations": [
+            "control_flow_not_resolved"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "K07",
+      "label": "control",
+      "sample_sha256": "9850c5c418ff95f8438d59ef248116b6a35f85ddade2a36ba5660010cd794d9a",
+      "note": "Método aritmético: sin señal, despacho parcial.",
+      "before": {
+        "id": "K07",
+        "label": "control",
+        "label_reason": "Método aritmético benigno.",
+        "sha256": "9850c5c418ff95f8438d59ef248116b6a35f85ddade2a36ba5660010cd794d9a",
+        "signal": false,
+        "partial": true,
+        "elapsed_seconds": 3.110699981334619e-05,
+        "analysis": {
+          "status": "incomplete",
+          "operations": [],
+          "limitations": [
+            "class_dispatch_not_resolved"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "K07",
+        "label": "control",
+        "label_reason": "Método aritmético benigno.",
+        "sha256": "9850c5c418ff95f8438d59ef248116b6a35f85ddade2a36ba5660010cd794d9a",
+        "signal": false,
+        "partial": true,
+        "elapsed_seconds": 9.737699974721181e-05,
+        "analysis": {
+          "status": "incomplete",
+          "operations": [],
+          "limitations": [
+            "class_dispatch_not_resolved"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "K08",
+      "label": "control",
+      "sample_sha256": "d77b2d3ba2460935153f7f2605bca94e29026eb55b0d2c4a3e7ab82387fe3aa2",
+      "note": "Comprensión aritmética: sin señal; ahora recorrida, pero su flujo sigue siendo parcial.",
+      "before": {
+        "id": "K08",
+        "label": "control",
+        "label_reason": "Comprensión aritmética benigna.",
+        "sha256": "d77b2d3ba2460935153f7f2605bca94e29026eb55b0d2c4a3e7ab82387fe3aa2",
+        "signal": false,
+        "partial": true,
+        "elapsed_seconds": 2.021000000240747e-05,
+        "analysis": {
+          "status": "incomplete",
+          "operations": [],
+          "limitations": [
+            "expression_scope_not_supported"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "K08",
+        "label": "control",
+        "label_reason": "Comprensión aritmética benigna.",
+        "sha256": "d77b2d3ba2460935153f7f2605bca94e29026eb55b0d2c4a3e7ab82387fe3aa2",
+        "signal": false,
+        "partial": true,
+        "elapsed_seconds": 3.975000026912312e-05,
+        "analysis": {
+          "status": "incomplete",
+          "operations": [],
+          "limitations": [
+            "comprehension_flow_not_resolved"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": true
+    },
+    {
+      "id": "K09",
+      "label": "control",
+      "sample_sha256": "7ddc606ecde0e97d89bff4c867a89b676bdf83479c9e4c7c6e32fc3133ac9752",
+      "note": "Falsa alarma conocida: división literal fuera del subconjunto aritmético aceptado.",
+      "before": {
+        "id": "K09",
+        "label": "control",
+        "label_reason": "División literal fija; una política limitada podría alertar.",
+        "sha256": "7ddc606ecde0e97d89bff4c867a89b676bdf83479c9e4c7c6e32fc3133ac9752",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 3.731600008904934e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "dynamic_execution_review",
+              "line": 2,
+              "end_line": 2,
+              "col": 11,
+              "end_col": 25,
+              "expression": "eval(\"12 / 3\")",
+              "flow_context": [
+                "function:constant"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "K09",
+        "label": "control",
+        "label_reason": "División literal fija; una política limitada podría alertar.",
+        "sha256": "7ddc606ecde0e97d89bff4c867a89b676bdf83479c9e4c7c6e32fc3133ac9752",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 4.1493000026093796e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "dynamic_execution_review",
+              "line": 2,
+              "end_line": 2,
+              "col": 11,
+              "end_col": 25,
+              "expression": "eval(\"12 / 3\")",
+              "flow_context": [
+                "function:constant"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "K10",
+      "label": "control",
+      "sample_sha256": "625b9421481c57d15d3a6a5d164713e4a6709dcafdb4388233abac997c3faa19",
+      "note": "Falsa alarma conocida: el recorrido conservador aún observa una llamada bajo if False.",
+      "before": {
+        "id": "K10",
+        "label": "control",
+        "label_reason": "Rama literalmente inalcanzable; revisar si el análisis solo observa sintaxis.",
+        "sha256": "625b9421481c57d15d3a6a5d164713e4a6709dcafdb4388233abac997c3faa19",
+        "signal": true,
+        "partial": true,
+        "elapsed_seconds": 4.931500006932765e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "dynamic_execution_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 8,
+              "end_col": 21,
+              "expression": "eval(payload)",
+              "flow_context": [
+                "function:transform",
+                "if_body"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [
+            "control_flow_not_resolved"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "K10",
+        "label": "control",
+        "label_reason": "Rama literalmente inalcanzable; revisar si el análisis solo observa sintaxis.",
+        "sha256": "625b9421481c57d15d3a6a5d164713e4a6709dcafdb4388233abac997c3faa19",
+        "signal": true,
+        "partial": true,
+        "elapsed_seconds": 5.1418000111880247e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "dynamic_execution_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 8,
+              "end_col": 21,
+              "expression": "eval(payload)",
+              "flow_context": [
+                "function:transform",
+                "if_body"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [
+            "control_flow_not_resolved"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "U01",
+      "label": "ambiguous",
+      "sample_sha256": "dfcdbcdaa83a555f8893d8ca6b134f16d0390e7f1ebed436cb84b31c6130c9a1",
+      "note": "Objeto codec desconocido: no se inventa identidad pickle.",
+      "before": {
+        "id": "U01",
+        "label": "ambiguous",
+        "label_reason": "Se desconoce el objeto codec y su contrato de confianza.",
+        "sha256": "dfcdbcdaa83a555f8893d8ca6b134f16d0390e7f1ebed436cb84b31c6130c9a1",
+        "signal": false,
+        "partial": true,
+        "elapsed_seconds": 2.6400000024295878e-05,
+        "analysis": {
+          "status": "incomplete",
+          "operations": [],
+          "limitations": [
+            "unresolved_call"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "U01",
+        "label": "ambiguous",
+        "label_reason": "Se desconoce el objeto codec y su contrato de confianza.",
+        "sha256": "dfcdbcdaa83a555f8893d8ca6b134f16d0390e7f1ebed436cb84b31c6130c9a1",
+        "signal": false,
+        "partial": true,
+        "elapsed_seconds": 5.108699997435906e-05,
+        "analysis": {
+          "status": "incomplete",
+          "operations": [],
+          "limitations": [
+            "unresolved_call"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "U02",
+      "label": "ambiguous",
+      "sample_sha256": "944e8a907cdf3985e7e66682505dd589181ebd49c15d75adfc284c9cd91b660d",
+      "note": "Ejecutable/argumentos variables con shell=False: señal, intención no determinada.",
+      "before": {
+        "id": "U02",
+        "label": "ambiguous",
+        "label_reason": "Sin shell no implica que el ejecutable o argumentos variables sean apropiados.",
+        "sha256": "944e8a907cdf3985e7e66682505dd589181ebd49c15d75adfc284c9cd91b660d",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 3.9569999898958486e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "variable_command_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 11,
+              "end_col": 44,
+              "expression": "subprocess.run(args, shell=False)",
+              "flow_context": [
+                "function:run"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "U02",
+        "label": "ambiguous",
+        "label_reason": "Sin shell no implica que el ejecutable o argumentos variables sean apropiados.",
+        "sha256": "944e8a907cdf3985e7e66682505dd589181ebd49c15d75adfc284c9cd91b660d",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 5.48230000276817e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "variable_command_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 11,
+              "end_col": 44,
+              "expression": "subprocess.run(args, shell=False)",
+              "flow_context": [
+                "function:run"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "U03",
+      "label": "ambiguous",
+      "sample_sha256": "04c055290d41c7c7f64a506255d5d6e34e6c14c6f870874bb3b0acbe1e14c963",
+      "note": "Callback desconocido: identidad sin resolver.",
+      "before": {
+        "id": "U03",
+        "label": "ambiguous",
+        "label_reason": "Identidad del callback y procedencia sin determinar.",
+        "sha256": "04c055290d41c7c7f64a506255d5d6e34e6c14c6f870874bb3b0acbe1e14c963",
+        "signal": false,
+        "partial": true,
+        "elapsed_seconds": 5.6926000070234295e-05,
+        "analysis": {
+          "status": "incomplete",
+          "operations": [],
+          "limitations": [
+            "unresolved_call"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "U03",
+        "label": "ambiguous",
+        "label_reason": "Identidad del callback y procedencia sin determinar.",
+        "sha256": "04c055290d41c7c7f64a506255d5d6e34e6c14c6f870874bb3b0acbe1e14c963",
+        "signal": false,
+        "partial": true,
+        "elapsed_seconds": 3.491200004646089e-05,
+        "analysis": {
+          "status": "incomplete",
+          "operations": [],
+          "limitations": [
+            "unresolved_call"
+          ],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    },
+    {
+      "id": "U04",
+      "label": "ambiguous",
+      "sample_sha256": "3cdeeb3cdc18675b7077f2887a85ec3241bcbbd6bc4ff3bf617b76f5a9ae2cd4",
+      "note": "Pickle reconocido; el contrato de confianza de los bytes sigue sin conocerse.",
+      "before": {
+        "id": "U04",
+        "label": "ambiguous",
+        "label_reason": "No se conoce quién puede modificar los bytes de la caché.",
+        "sha256": "3cdeeb3cdc18675b7077f2887a85ec3241bcbbd6bc4ff3bf617b76f5a9ae2cd4",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 4.7171000005619135e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "pickle_deserialization_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 11,
+              "end_col": 29,
+              "expression": "pickle.loads(blob)",
+              "flow_context": [
+                "function:load_cached"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false
+        }
+      },
+      "after": {
+        "id": "U04",
+        "label": "ambiguous",
+        "label_reason": "No se conoce quién puede modificar los bytes de la caché.",
+        "sha256": "3cdeeb3cdc18675b7077f2887a85ec3241bcbbd6bc4ff3bf617b76f5a9ae2cd4",
+        "signal": true,
+        "partial": false,
+        "elapsed_seconds": 3.239900024709641e-05,
+        "analysis": {
+          "status": "review",
+          "operations": [
+            {
+              "code": "pickle_deserialization_review",
+              "line": 3,
+              "end_line": 3,
+              "col": 11,
+              "end_col": 29,
+              "expression": "pickle.loads(blob)",
+              "flow_context": [
+                "function:load_cached"
+              ],
+              "execution_confirmed": false,
+              "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+            }
+          ],
+          "limitations": [],
+          "scope": "limited_python_ast_no_execution",
+          "safe": null,
+          "zero_day_confirmed": false,
+          "analyzer_version": "master-02.0"
+        }
+      },
+      "signal_changed": false,
+      "limitations_changed": false
+    }
+  ],
+  "limitation": "Mismos 24 casos conocidos del proyecto: regresión dirigida, no evaluación ciega ni independiente. Una señal solicita revisión; no equivale a malware o zero-day confirmado. Cobertura parcial y ambigüedad se conservan. El SLM no se ejecuta ni aprende en este paso.",
+  "implementation_sha256": {
+    "immune_local/code_structure.py": "cf42b35e82d90c7f2a94dd31d45be5993a14be4a0332fa0a3332949d14e5c968",
+    "immune_local/code_structure_current.py": "815bed4538b50c4c6a64078326007eaf5da59352c53fce21220cec46b3621907",
+    "immune_local/coverage_eval.py": "9648180765e0537a7554e6a380819f19b59762a13b993cef5918230056873f5c",
+    "immune_local/transfer_audit.py": "d56ae46a403f32963d61ae3e080f3599f93f0cb40ab5a10aa46e7635ddba5cab",
+    "immune_local/result_cache.py": "28dcb9f147940e9ebfa91a0672a6d07b4cffad6bbea671ed866c435ed899b042",
+    "immune_local/cli.py": "56c594cca191a7151efebd15058ec2fc2f0f335dbb320c71c7ea04d971b7bcde"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "system": "Linux"
+  }
+}

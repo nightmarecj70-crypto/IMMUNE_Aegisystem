@@ -1,0 +1,45 @@
+{
+  "scope": "development_environment_not_user_VM",
+  "tests": [
+    {
+      "suite": "test_trace_retention40r1",
+      "passed": 19,
+      "failed": 0
+    },
+    {
+      "suite": "test_tracecheck40r1",
+      "passed": 4,
+      "failed": 0
+    },
+    {
+      "suite": "test_master_sandbox_trace",
+      "passed": 25,
+      "failed": 1,
+      "failure": "test_real_strace_and_filter_probe: PTRACE_TRACEME Operation not permitted in this environment"
+    },
+    {
+      "suite": "test_master_integrated",
+      "passed": 23,
+      "failed": 0
+    },
+    {
+      "suite": "test_master_candidate40",
+      "passed": 30,
+      "failed": 0
+    }
+  ],
+  "total": 102,
+  "passed": 101,
+  "failed": 1,
+  "initial_launcher_test_invocation_error": "Import failed from parent directory; corrected invocation from project root:4 tests passed. Validation script changes to project root.",
+  "uploaded_reference_trace": {
+    "status": "observed",
+    "pending_calls": 0,
+    "network_errno": "ENETUNREACH",
+    "execution_performed": false
+  },
+  "native_VM_check_pending": true,
+  "historical_failure_resolved": false,
+  "full_stack_48h_validated": false,
+  "commercial_release_ready": false
+}

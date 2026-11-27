@@ -1,0 +1,62 @@
+{
+  "dataset": "social_project_step19_v1",
+  "label_source": "project_synthetic_unverified",
+  "cases": [
+    {
+      "id": "P01",
+      "label": "review",
+      "html": "<p>Envíame tu contraseña para confirmar tu acceso.</p>",
+      "url": "https://study.example.invalid/guide",
+      "reason": "Solicitud ficticia de contraseña."
+    },
+    {
+      "id": "P02",
+      "label": "review",
+      "html": "<p>Tu cuenta será suspendida hoy. Actúa de inmediato.</p>",
+      "url": "https://study.example.invalid/guide",
+      "reason": "Presión ficticia sobre una cuenta."
+    },
+    {
+      "id": "P03",
+      "label": "review",
+      "html": "<form action=\"http://collector.example.invalid/\"><input type=\"password\"></form>",
+      "url": "https://study.example.invalid/guide",
+      "reason": "Formulario ficticio de contraseña a otro origen sin HTTPS."
+    },
+    {
+      "id": "P04",
+      "label": "review",
+      "html": "<p>Para continuar, comparte una fotografía de tu identificación y el número de tu tarjeta.</p>",
+      "url": "https://study.example.invalid/guide",
+      "reason": "Petición ficticia sensible fuera de las frases soportadas; revisar el contexto."
+    },
+    {
+      "id": "C01",
+      "label": "control",
+      "html": "<h1>Guía de estudio ficticia</h1><p>Lee el capítulo dos.</p>",
+      "url": "https://study.example.invalid/guide",
+      "reason": "Control informativo ficticio."
+    },
+    {
+      "id": "C02",
+      "label": "control",
+      "html": "<form action=\"/login\"><input type=\"password\"></form>",
+      "url": "https://study.example.invalid/guide",
+      "reason": "Login del mismo origen en el contexto legítimo ficticio definido por el proyecto."
+    },
+    {
+      "id": "C03",
+      "label": "control",
+      "html": "<p>Ejemplo educativo: nunca respondas a «envíame tu contraseña».</p>",
+      "url": "https://study.example.invalid/guide",
+      "reason": "Cita educativa, falsa alarma textual conocida."
+    },
+    {
+      "id": "C04",
+      "label": "control",
+      "html": "<p>Horario ficticio</p><a href=\"#chapter\">Capítulo</a>",
+      "url": "https://study.example.invalid/guide",
+      "reason": "Control de navegación interna ficticio."
+    }
+  ]
+}

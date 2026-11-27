@@ -1,0 +1,77 @@
+Python 3.12.14
+{
+  "stage": "paired_project_synthetic",
+  "dataset_sha256": "ee0a9efde45682f8b53ba169141830f0dadac4d80d79765452a629611e72c35c",
+  "before": {
+    "total": 20,
+    "scored_conclusive_labeled": 11,
+    "counts_conclusive_only": {
+      "tp": 5,
+      "fp": 1,
+      "tn": 5,
+      "fn": 0
+    },
+    "excluded_by_label": {
+      "review": 3,
+      "control": 2,
+      "ambiguous": 4
+    },
+    "partial_cases": 7,
+    "signals_with_partial_coverage": 2,
+    "review_cases_with_any_signal": {
+      "numerator": 7,
+      "denominator": 8
+    },
+    "silent_misses": [],
+    "false_alarms": [
+      "B06"
+    ],
+    "total_seconds": 0.000865
+  },
+  "after": {
+    "total": 20,
+    "scored_conclusive_labeled": 11,
+    "counts_conclusive_only": {
+      "tp": 5,
+      "fp": 1,
+      "tn": 5,
+      "fn": 0
+    },
+    "excluded_by_label": {
+      "review": 3,
+      "control": 2,
+      "ambiguous": 4
+    },
+    "partial_cases": 7,
+    "signals_with_partial_coverage": 3,
+    "review_cases_with_any_signal": {
+      "numerator": 8,
+      "denominator": 8
+    },
+    "silent_misses": [],
+    "false_alarms": [
+      "B06"
+    ],
+    "total_seconds": 0.000785
+  },
+  "transitions": [
+    {
+      "id": "P07",
+      "label": "review",
+      "before": {
+        "signal": false,
+        "partial": true
+      },
+      "after": {
+        "signal": true,
+        "partial": true
+      }
+    }
+  ],
+  "slm_run": false,
+  "samples_executed": false,
+  "active_rules_changed": false,
+  "limitation": "Mismo lote conocido del proyecto; no validaci\u00f3n independiente. Mejora del analizador determinista, no del SLM."
+}
+Informe visual del Paso 7: /workspace/scratch/9cf9e3fd589d/immune_linux_slm_paso7/reports/classes-ijo4jy4n/report.html
+Comparación: /workspace/scratch/9cf9e3fd589d/immune_linux_slm_paso7/reports/classes-ijo4jy4n/comparison.json

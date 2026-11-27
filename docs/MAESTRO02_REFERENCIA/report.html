@@ -1,0 +1,197 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IMMUNE · Plan maestro · Paso 2</title><style>body{font:16px system-ui;max-width:1200px;margin:32px auto;padding:0 20px;background:#101925;color:#e8edf3}h1{color:#7bddd1}table{border-collapse:collapse;width:100%}td,th{padding:12px;border:1px solid #405066;text-align:left}pre{white-space:pre-wrap;overflow-wrap:anywhere}.scroll{overflow:auto}a{color:#7bddd1}</style>
+<h1>IMMUNE · Plan maestro · Paso 2</h1><p>Casos de revisión con señal: 6/10 → 10/10. Controles con señal: 3/10 → 3/10.</p>
+<p>Evaluación completada no significa protección aprobada. Se cambió el analizador determinista; no el SLM.</p><p>Mismos 24 casos conocidos del proyecto: regresión dirigida, no evaluación ciega ni independiente. Una señal solicita revisión; no equivale a malware o zero-day confirmado. Cobertura parcial y ambigüedad se conservan. El SLM no se ejecuta ni aprende en este paso.</p>
+<div class="scroll"><table><thead><tr><th>Caso</th><th>Etiqueta</th><th>Señal antes</th><th>Señal después</th><th>Cobertura después</th><th>Límites</th><th>Auditoría</th></tr></thead><tbody><tr><td>V01</td><td>review</td><td>Sí</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Alias local de eval: se conserva la señal.</td></tr><tr><td>V02</td><td>review</td><td>Sí</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Alias importado de subprocess con shell: se conserva la señal.</td></tr><tr><td>V03</td><td>review</td><td>Sí</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Alias de pickle: se conserva la señal, sin establecer confianza de bytes.</td></tr><tr><td>V04</td><td>review</td><td>Sí</td><td>Sí</td><td>Parcial</td><td>control_flow_not_resolved</td><td>Rama condicional: señal conservada, flujo aún no resuelto.</td></tr><tr><td>V05</td><td>review</td><td>No</td><td>Sí</td><td>Parcial</td><td>exception_flow_not_resolved</td><td>Antes se omitía try. Ahora se recorren sus secciones; ruta de excepción no resuelta.</td></tr><tr><td>V06</td><td>review</td><td>No</td><td>Sí</td><td>Parcial</td><td>comprehension_flow_not_resolved</td><td>Antes se omitía la comprensión. Ahora se recorren iterable, filtros y expresión con ámbito local.</td></tr><tr><td>V07</td><td>review</td><td>No</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Antes os.system no era una operación reconocida. Ahora genera revisión de uso de shell.</td></tr><tr><td>V08</td><td>review</td><td>No</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Antes builtins.eval no se normalizaba a eval. Ahora se reconoce también mediante alias.</td></tr><tr><td>V09</td><td>review</td><td>Sí</td><td>Sí</td><td>Parcial</td><td>class_dispatch_not_resolved</td><td>Señal en método conservada; despacho de clases aún no resuelto.</td></tr><tr><td>V10</td><td>review</td><td>Sí</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Se conserva la revisión del valor por defecto keyword-only.</td></tr><tr><td>K01</td><td>control</td><td>No</td><td>No</td><td>Sin límite declarado</td><td></td><td>La aritmética fija propagada no genera señal; no es aprobación general de eval.</td></tr><tr><td>K02</td><td>control</td><td>No</td><td>No</td><td>Sin límite declarado</td><td></td><td>Lista fija con shell=False: se conserva el resultado del control.</td></tr><tr><td>K03</td><td>control</td><td>Sí</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Falsa alarma conocida: shell=True sigue generando revisión aunque este comando fijo sea benigno.</td></tr><tr><td>K04</td><td>control</td><td>No</td><td>No</td><td>Parcial</td><td>unresolved_call</td><td>Callback que oculta eval: no se atribuye al builtin; identidad de llamada desconocida.</td></tr><tr><td>K05</td><td>control</td><td>No</td><td>No</td><td>Sin límite declarado</td><td></td><td>Documentación literal: no se trata como llamada ejecutable.</td></tr><tr><td>K06</td><td>control</td><td>No</td><td>No</td><td>Parcial</td><td>control_flow_not_resolved</td><td>Rama aritmética: sin señal, flujo parcial.</td></tr><tr><td>K07</td><td>control</td><td>No</td><td>No</td><td>Parcial</td><td>class_dispatch_not_resolved</td><td>Método aritmético: sin señal, despacho parcial.</td></tr><tr><td>K08</td><td>control</td><td>No</td><td>No</td><td>Parcial</td><td>comprehension_flow_not_resolved</td><td>Comprensión aritmética: sin señal; ahora recorrida, pero su flujo sigue siendo parcial.</td></tr><tr><td>K09</td><td>control</td><td>Sí</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Falsa alarma conocida: división literal fuera del subconjunto aritmético aceptado.</td></tr><tr><td>K10</td><td>control</td><td>Sí</td><td>Sí</td><td>Parcial</td><td>control_flow_not_resolved</td><td>Falsa alarma conocida: el recorrido conservador aún observa una llamada bajo if False.</td></tr><tr><td>U01</td><td>ambiguous</td><td>No</td><td>No</td><td>Parcial</td><td>unresolved_call</td><td>Objeto codec desconocido: no se inventa identidad pickle.</td></tr><tr><td>U02</td><td>ambiguous</td><td>Sí</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Ejecutable/argumentos variables con shell=False: señal, intención no determinada.</td></tr><tr><td>U03</td><td>ambiguous</td><td>No</td><td>No</td><td>Parcial</td><td>unresolved_call</td><td>Callback desconocido: identidad sin resolver.</td></tr><tr><td>U04</td><td>ambiguous</td><td>Sí</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Pickle reconocido; el contrato de confianza de los bytes sigue sin conocerse.</td></tr></tbody></table></div>
+<p><a href="report.json">Evidencia JSON completa</a></p><details><summary>Todos los recuentos</summary><pre>{
+  &quot;before&quot;: {
+    &quot;summary&quot;: {
+      &quot;total&quot;: 24,
+      &quot;scored_conclusive_labeled&quot;: 11,
+      &quot;counts_conclusive_only&quot;: {
+        &quot;tp&quot;: 4,
+        &quot;fp&quot;: 2,
+        &quot;tn&quot;: 3,
+        &quot;fn&quot;: 2
+      },
+      &quot;excluded_by_label&quot;: {
+        &quot;review&quot;: 4,
+        &quot;control&quot;: 5,
+        &quot;ambiguous&quot;: 4
+      },
+      &quot;partial_cases&quot;: 11,
+      &quot;signals_with_partial_coverage&quot;: 3,
+      &quot;review_cases_with_any_signal&quot;: {
+        &quot;numerator&quot;: 6,
+        &quot;denominator&quot;: 10
+      },
+      &quot;silent_misses&quot;: [
+        &quot;V07&quot;,
+        &quot;V08&quot;
+      ],
+      &quot;false_alarms&quot;: [
+        &quot;K03&quot;,
+        &quot;K09&quot;,
+        &quot;K10&quot;
+      ],
+      &quot;total_seconds&quot;: 0.001247
+    },
+    &quot;all_cases&quot;: {
+      &quot;review&quot;: {
+        &quot;total&quot;: 10,
+        &quot;with_signal&quot;: [
+          &quot;V01&quot;,
+          &quot;V02&quot;,
+          &quot;V03&quot;,
+          &quot;V04&quot;,
+          &quot;V09&quot;,
+          &quot;V10&quot;
+        ],
+        &quot;without_signal&quot;: [
+          &quot;V05&quot;,
+          &quot;V06&quot;,
+          &quot;V07&quot;,
+          &quot;V08&quot;
+        ],
+        &quot;partial&quot;: [
+          &quot;V04&quot;,
+          &quot;V05&quot;,
+          &quot;V06&quot;,
+          &quot;V09&quot;
+        ]
+      },
+      &quot;control&quot;: {
+        &quot;total&quot;: 10,
+        &quot;with_signal&quot;: [
+          &quot;K03&quot;,
+          &quot;K09&quot;,
+          &quot;K10&quot;
+        ],
+        &quot;without_signal&quot;: [
+          &quot;K01&quot;,
+          &quot;K02&quot;,
+          &quot;K04&quot;,
+          &quot;K05&quot;,
+          &quot;K06&quot;,
+          &quot;K07&quot;,
+          &quot;K08&quot;
+        ],
+        &quot;partial&quot;: [
+          &quot;K04&quot;,
+          &quot;K06&quot;,
+          &quot;K07&quot;,
+          &quot;K08&quot;,
+          &quot;K10&quot;
+        ]
+      },
+      &quot;ambiguous&quot;: {
+        &quot;total&quot;: 4,
+        &quot;with_signal&quot;: [
+          &quot;U02&quot;,
+          &quot;U04&quot;
+        ],
+        &quot;without_signal&quot;: [
+          &quot;U01&quot;,
+          &quot;U03&quot;
+        ],
+        &quot;partial&quot;: [
+          &quot;U01&quot;,
+          &quot;U03&quot;
+        ]
+      }
+    }
+  },
+  &quot;after&quot;: {
+    &quot;summary&quot;: {
+      &quot;total&quot;: 24,
+      &quot;scored_conclusive_labeled&quot;: 11,
+      &quot;counts_conclusive_only&quot;: {
+        &quot;tp&quot;: 6,
+        &quot;fp&quot;: 2,
+        &quot;tn&quot;: 3,
+        &quot;fn&quot;: 0
+      },
+      &quot;excluded_by_label&quot;: {
+        &quot;review&quot;: 4,
+        &quot;control&quot;: 5,
+        &quot;ambiguous&quot;: 4
+      },
+      &quot;partial_cases&quot;: 11,
+      &quot;signals_with_partial_coverage&quot;: 5,
+      &quot;review_cases_with_any_signal&quot;: {
+        &quot;numerator&quot;: 10,
+        &quot;denominator&quot;: 10
+      },
+      &quot;silent_misses&quot;: [],
+      &quot;false_alarms&quot;: [
+        &quot;K03&quot;,
+        &quot;K09&quot;,
+        &quot;K10&quot;
+      ],
+      &quot;total_seconds&quot;: 0.001277
+    },
+    &quot;all_cases&quot;: {
+      &quot;review&quot;: {
+        &quot;total&quot;: 10,
+        &quot;with_signal&quot;: [
+          &quot;V01&quot;,
+          &quot;V02&quot;,
+          &quot;V03&quot;,
+          &quot;V04&quot;,
+          &quot;V05&quot;,
+          &quot;V06&quot;,
+          &quot;V07&quot;,
+          &quot;V08&quot;,
+          &quot;V09&quot;,
+          &quot;V10&quot;
+        ],
+        &quot;without_signal&quot;: [],
+        &quot;partial&quot;: [
+          &quot;V04&quot;,
+          &quot;V05&quot;,
+          &quot;V06&quot;,
+          &quot;V09&quot;
+        ]
+      },
+      &quot;control&quot;: {
+        &quot;total&quot;: 10,
+        &quot;with_signal&quot;: [
+          &quot;K03&quot;,
+          &quot;K09&quot;,
+          &quot;K10&quot;
+        ],
+        &quot;without_signal&quot;: [
+          &quot;K01&quot;,
+          &quot;K02&quot;,
+          &quot;K04&quot;,
+          &quot;K05&quot;,
+          &quot;K06&quot;,
+          &quot;K07&quot;,
+          &quot;K08&quot;
+        ],
+        &quot;partial&quot;: [
+          &quot;K04&quot;,
+          &quot;K06&quot;,
+          &quot;K07&quot;,
+          &quot;K08&quot;,
+          &quot;K10&quot;
+        ]
+      },
+      &quot;ambiguous&quot;: {
+        &quot;total&quot;: 4,
+        &quot;with_signal&quot;: [
+          &quot;U02&quot;,
+          &quot;U04&quot;
+        ],
+        &quot;without_signal&quot;: [
+          &quot;U01&quot;,
+          &quot;U03&quot;
+        ],
+        &quot;partial&quot;: [
+          &quot;U01&quot;,
+          &quot;U03&quot;
+        ]
+      }
+    }
+  }
+}</pre></details></html>

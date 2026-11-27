@@ -1,0 +1,42 @@
+[
+  {
+    "id": "operational_malware_containment",
+    "status": "partial",
+    "reason": "Pasos31/33: puerta cooperativa e inode benigno propio; sin contención global ni cierre seguro ante caída del vigilante."
+  },
+  {
+    "id": "production_service_self_defense",
+    "status": "partial",
+    "reason": "Paso32: broker y ejecutor separados y controles fijos aprobados según operador. Recuperación del servicio de producción y sabotaje pendientes; no resistencia a root."
+  },
+  {
+    "id": "real_browser_protection",
+    "status": "partial",
+    "reason": "Firefox y extensión probados con controles loopback propios. No valida navegación general por sitios externos."
+  },
+  {
+    "id": "independent_benchmark",
+    "status": "pending",
+    "reason": "Banco sintético del desarrollador y herramientas de separación; falta evaluación ciega por curador externo y auditoría independiente."
+  },
+  {
+    "id": "full_stack_long_run",
+    "status": "pending",
+    "reason": "Último intento aportado:143 ciclos completos,86023.985 segundos,sin discontinuidades. Falló el sandbox de cycle-0143 por una llamada pendiente en la traza externa. La traza original se descartó.100 controles cortos no reprodujeron el fallo. Esta revisión conserva evidencia inconclusa; causa histórica y nueva ejecución48h pendientes."
+  },
+  {
+    "id": "arm_mobile_hardware",
+    "status": "partial",
+    "reason": "Paso37 aprobado en Linux x86_64 para controles fijos. ARM físico no probado; Android e iOS sin backend implementado."
+  },
+  {
+    "id": "thermal_validation",
+    "status": "pending",
+    "reason": "Paso38 completó12.0024 segundos y5 auxiliares AST sin sensor. No valida temperatura del host ni térmica de todos los motores."
+  },
+  {
+    "id": "redistribution_review",
+    "status": "partial",
+    "reason": "Paso39 verificó firmas, rotación y reversión sobre textos benignos. Pendientes licencias, identidad del distribuidor, migraciones reales, fallos eléctricos y actualización de producción."
+  }
+]

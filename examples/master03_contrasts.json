@@ -1,0 +1,125 @@
+{
+  "dataset": "master03_project_contrasts_v1",
+  "cases": [
+    {
+      "id": "M01",
+      "label": "control",
+      "code": "result = eval('18 / 2')\n",
+      "reason": "Aritmética literal del subconjunto; sin evaluación por IMMUNE."
+    },
+    {
+      "id": "M02",
+      "label": "control",
+      "code": "result = eval('19 // 3')\n",
+      "reason": "Aritmética literal del subconjunto; sin evaluación por IMMUNE."
+    },
+    {
+      "id": "M03",
+      "label": "control",
+      "code": "result = eval('19 % 3')\n",
+      "reason": "Aritmética literal del subconjunto; sin evaluación por IMMUNE."
+    },
+    {
+      "id": "M04",
+      "label": "control",
+      "code": "result = eval('-(12 / 3) + 2 * 5')\n",
+      "reason": "Aritmética literal del subconjunto; sin evaluación por IMMUNE."
+    },
+    {
+      "id": "M05",
+      "label": "review",
+      "code": "result = eval(\"number / 3\")\n",
+      "reason": "La cadena usa un nombre variable."
+    },
+    {
+      "id": "M06",
+      "label": "review",
+      "code": "result = eval(\"action() / 3\")\n",
+      "reason": "La cadena contiene una llamada."
+    },
+    {
+      "id": "M07",
+      "label": "review",
+      "code": "result = eval(payload)\n",
+      "reason": "Entrada variable, identidad eval conocida."
+    },
+    {
+      "id": "M08",
+      "label": "review",
+      "code": "result = eval(\"2 ** 1000000\")\n",
+      "reason": "Potencia fuera del subconjunto acotado."
+    },
+    {
+      "id": "F01",
+      "label": "control",
+      "code": "if False:\n    eval(payload)\n",
+      "reason": "Rama imposible con booleano literal."
+    },
+    {
+      "id": "F02",
+      "label": "control",
+      "code": "if True:\n    result = 1\nelse:\n    eval(payload)\n",
+      "reason": "Else imposible con booleano literal."
+    },
+    {
+      "id": "F03",
+      "label": "review",
+      "code": "if False:\n    result = 1\nelse:\n    eval(payload)\n",
+      "reason": "La rama else puede ejecutarse."
+    },
+    {
+      "id": "F04",
+      "label": "review",
+      "code": "if True:\n    eval(payload)\n",
+      "reason": "La rama principal puede ejecutarse."
+    },
+    {
+      "id": "F05",
+      "label": "review",
+      "code": "if enabled:\n    eval(payload)\n",
+      "reason": "Condición desconocida: conservar revisión."
+    },
+    {
+      "id": "F06",
+      "label": "review",
+      "code": "if (eval(payload), False)[1]:\n    result = 1\n",
+      "reason": "La condición contiene una operación aunque termine en False."
+    },
+    {
+      "id": "F07",
+      "label": "review",
+      "code": "if False:\n    eval = callback\neval(payload)\n",
+      "reason": "La asignación imposible a nivel módulo no oculta el builtin."
+    },
+    {
+      "id": "F08",
+      "label": "review",
+      "code": "while enabled:\n    eval(payload)\n",
+      "reason": "El bucle mantiene revisión y cobertura parcial."
+    },
+    {
+      "id": "H01",
+      "label": "review",
+      "code": "import subprocess\nsubprocess.run(command, shell=True)\n",
+      "reason": "No eximir shell con entrada variable."
+    },
+    {
+      "id": "H02",
+      "label": "review",
+      "code": "import subprocess\nsubprocess.run(\"printf hello\", shell=True)\n",
+      "reason": "Conservar revisión incluso en un comando fijo del laboratorio."
+    },
+    {
+      "id": "H03",
+      "label": "control",
+      "code": "import subprocess\nsubprocess.run([\"printf\", \"%s\", \"hello\"], shell=False)\n",
+      "reason": "Control fijo sin shell."
+    },
+    {
+      "id": "H04",
+      "label": "review",
+      "code": "import os\nos.system(command)\n",
+      "reason": "Conservar operación shell reconocida."
+    }
+  ]
+}

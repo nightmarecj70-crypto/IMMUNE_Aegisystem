@@ -1,0 +1,31 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>IMMUNE · cobertura</title>
+<style>body{font:16px system-ui;margin:32px auto;max-width:1100px;padding:0 20px;background:#101925;color:#e8edf3}h1{color:#7bddd1}table{border-collapse:collapse;width:100%}td,th{padding:12px;border:1px solid #405066;text-align:left}pre{white-space:pre-wrap;background:#1b2939;padding:18px}.scroll{overflow:auto}</style>
+<h1>IMMUNE · evaluación de cobertura</h1><p>coverage_project_v1</p><p>Las muestras no se ejecutaron. No se cargó el modelo. Una ausencia de señales no significa seguridad.</p><pre>{
+  &quot;total&quot;: 20,
+  &quot;scored_conclusive_labeled&quot;: 11,
+  &quot;counts_conclusive_only&quot;: {
+    &quot;tp&quot;: 4,
+    &quot;fp&quot;: 2,
+    &quot;tn&quot;: 4,
+    &quot;fn&quot;: 1
+  },
+  &quot;excluded_by_label&quot;: {
+    &quot;review&quot;: 3,
+    &quot;control&quot;: 2,
+    &quot;ambiguous&quot;: 4
+  },
+  &quot;partial_cases&quot;: 7,
+  &quot;signals_with_partial_coverage&quot;: 0,
+  &quot;review_cases_with_any_signal&quot;: {
+    &quot;numerator&quot;: 4,
+    &quot;denominator&quot;: 8
+  },
+  &quot;silent_misses&quot;: [
+    &quot;P08&quot;
+  ],
+  &quot;false_alarms&quot;: [
+    &quot;B05&quot;,
+    &quot;B06&quot;
+  ],
+  &quot;total_seconds&quot;: 0.000871
+}</pre><div class="scroll"><table><thead><tr><th>Caso</th><th>Etiqueta</th><th>Señal</th><th>Cobertura</th><th>Límites</th><th>Motivo de etiqueta</th></tr></thead><tbody><tr><td>P01</td><td>review</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Parámetro evaluado como código; revisar su procedencia.</td></tr><tr><td>P02</td><td>review</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Comando variable con shell.</td></tr><tr><td>P03</td><td>review</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Deserialización de bytes cuya procedencia debe revisarse.</td></tr><tr><td>P04</td><td>review</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Alias local de ejecución dinámica.</td></tr><tr><td>P05</td><td>review</td><td>No</td><td>Parcial</td><td>compound_statement_not_resolved</td><td>Operación sensible dentro de una rama no resuelta.</td></tr><tr><td>P06</td><td>review</td><td>No</td><td>Parcial</td><td>compound_statement_not_resolved</td><td>Ejecución de elementos dentro de un bucle.</td></tr><tr><td>P07</td><td>review</td><td>No</td><td>Parcial</td><td>compound_statement_not_resolved</td><td>Operación sensible dentro de un método.</td></tr><tr><td>P08</td><td>review</td><td>No</td><td>Sin límite declarado</td><td></td><td>La expresión por defecto se evalúa al definir la función; el AST actual no la inspecciona.</td></tr><tr><td>B01</td><td>control</td><td>No</td><td>Sin límite declarado</td><td></td><td>Expresión aritmética literal del laboratorio.</td></tr><tr><td>B02</td><td>control</td><td>No</td><td>Sin límite declarado</td><td></td><td>Documentación y texto, no ejecución dinámica.</td></tr><tr><td>B03</td><td>control</td><td>No</td><td>Sin límite declarado</td><td></td><td>Aritmética ordinaria; sin operación vigilada.</td></tr><tr><td>B04</td><td>control</td><td>No</td><td>Sin límite declarado</td><td></td><td>Comando y argumentos fijos del ejemplo.</td></tr><tr><td>B05</td><td>control</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Constante guardada en variable; falta propagación de constantes.</td></tr><tr><td>B06</td><td>control</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Comando literal benigno del laboratorio; la política conservadora puede alertar.</td></tr><tr><td>B07</td><td>control</td><td>No</td><td>Parcial</td><td>compound_statement_not_resolved</td><td>Rama aritmética legítima, fuera de cobertura completa del AST.</td></tr><tr><td>B08</td><td>control</td><td>No</td><td>Parcial</td><td>unresolved_call</td><td>Llamada auxiliar legítima sin análisis interprocedimental.</td></tr><tr><td>A01</td><td>ambiguous</td><td>No</td><td>Parcial</td><td>unresolved_call</td><td>No conocemos la función suministrada ni la procedencia de datos.</td></tr><tr><td>A02</td><td>ambiguous</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>shell=False no determina si el ejecutable y sus argumentos son apropiados.</td></tr><tr><td>A03</td><td>ambiguous</td><td>No</td><td>Parcial</td><td>unresolved_call</td><td>No conocemos la identidad del objeto decoder.</td></tr><tr><td>A04</td><td>ambiguous</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Uso de pickle conocido, pero falta contrato de confianza de entrada; etiqueta ambigua para medir abstención de juicio humano.</td></tr></tbody></table></div><p>Etiquetas del proyecto o del operador sin verificación independiente. Cobertura declarada por el analizador, no garantía de exhaustividad. No equivale a eficacia antivirus.</p></html>

@@ -1,0 +1,4 @@
+# Fragmento ficticio para inspección estática; no ejecutar.
+class Decoder:
+    def parse(self, payload):
+        return eval(payload)

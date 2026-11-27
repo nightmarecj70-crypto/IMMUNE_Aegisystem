@@ -1,0 +1,10 @@
+{
+  "stage": "panel_demo_fictitious",
+  "status": "demo_only",
+  "samples_executed": false,
+  "slm_run": false,
+  "active_rules_changed": false,
+  "zero_day_confirmed": false,
+  "protection_certified": false,
+  "limitation": "Informe ficticio para verificar la interfaz. No representa pruebas ejecutadas ni el estado de protección."
+}

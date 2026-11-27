@@ -1,0 +1,8 @@
+{
+  "tests_passed": 10,
+  "fixtures": "project_test_doubles",
+  "existing_python_changed": [],
+  "external_evaluation_completed": false,
+  "independence_verified": false,
+  "commercial_release_ready": false
+}

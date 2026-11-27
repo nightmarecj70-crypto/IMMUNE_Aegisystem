@@ -1,0 +1,2 @@
+def transform(payload):
+    return eval(payload)

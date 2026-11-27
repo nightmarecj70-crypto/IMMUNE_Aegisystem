@@ -1,0 +1,3019 @@
+{
+  "stage": "master_step_03_project_calibration",
+  "evaluation_completed": true,
+  "regression_check": "passed",
+  "analyzer_version": "master-03.0",
+  "groups": {
+    "known": {
+      "dataset": "transfer_project_v1",
+      "case_count": 24,
+      "before": {
+        "summary": {
+          "total": 24,
+          "scored_conclusive_labeled": 11,
+          "counts_conclusive_only": {
+            "tp": 6,
+            "fp": 2,
+            "tn": 3,
+            "fn": 0
+          },
+          "excluded_by_label": {
+            "review": 4,
+            "control": 5,
+            "ambiguous": 4
+          },
+          "partial_cases": 11,
+          "signals_with_partial_coverage": 5,
+          "review_cases_with_any_signal": {
+            "numerator": 10,
+            "denominator": 10
+          },
+          "silent_misses": [],
+          "false_alarms": [
+            "K03",
+            "K09",
+            "K10"
+          ],
+          "total_seconds": 0.0014
+        },
+        "all_cases": {
+          "review": {
+            "total": 10,
+            "with_signal": [
+              "V01",
+              "V02",
+              "V03",
+              "V04",
+              "V05",
+              "V06",
+              "V07",
+              "V08",
+              "V09",
+              "V10"
+            ],
+            "without_signal": [],
+            "partial": [
+              "V04",
+              "V05",
+              "V06",
+              "V09"
+            ]
+          },
+          "control": {
+            "total": 10,
+            "with_signal": [
+              "K03",
+              "K09",
+              "K10"
+            ],
+            "without_signal": [
+              "K01",
+              "K02",
+              "K04",
+              "K05",
+              "K06",
+              "K07",
+              "K08"
+            ],
+            "partial": [
+              "K04",
+              "K06",
+              "K07",
+              "K08",
+              "K10"
+            ]
+          },
+          "ambiguous": {
+            "total": 4,
+            "with_signal": [
+              "U02",
+              "U04"
+            ],
+            "without_signal": [
+              "U01",
+              "U03"
+            ],
+            "partial": [
+              "U01",
+              "U03"
+            ]
+          }
+        }
+      },
+      "after": {
+        "summary": {
+          "total": 24,
+          "scored_conclusive_labeled": 11,
+          "counts_conclusive_only": {
+            "tp": 6,
+            "fp": 1,
+            "tn": 4,
+            "fn": 0
+          },
+          "excluded_by_label": {
+            "review": 4,
+            "control": 5,
+            "ambiguous": 4
+          },
+          "partial_cases": 11,
+          "signals_with_partial_coverage": 4,
+          "review_cases_with_any_signal": {
+            "numerator": 10,
+            "denominator": 10
+          },
+          "silent_misses": [],
+          "false_alarms": [
+            "K03"
+          ],
+          "total_seconds": 0.001266
+        },
+        "all_cases": {
+          "review": {
+            "total": 10,
+            "with_signal": [
+              "V01",
+              "V02",
+              "V03",
+              "V04",
+              "V05",
+              "V06",
+              "V07",
+              "V08",
+              "V09",
+              "V10"
+            ],
+            "without_signal": [],
+            "partial": [
+              "V04",
+              "V05",
+              "V06",
+              "V09"
+            ]
+          },
+          "control": {
+            "total": 10,
+            "with_signal": [
+              "K03"
+            ],
+            "without_signal": [
+              "K01",
+              "K02",
+              "K04",
+              "K05",
+              "K06",
+              "K07",
+              "K08",
+              "K09",
+              "K10"
+            ],
+            "partial": [
+              "K04",
+              "K06",
+              "K07",
+              "K08",
+              "K10"
+            ]
+          },
+          "ambiguous": {
+            "total": 4,
+            "with_signal": [
+              "U02",
+              "U04"
+            ],
+            "without_signal": [
+              "U01",
+              "U03"
+            ],
+            "partial": [
+              "U01",
+              "U03"
+            ]
+          }
+        }
+      },
+      "transitions": [
+        "K09",
+        "K10"
+      ],
+      "details": [
+        {
+          "id": "V01",
+          "label": "review",
+          "before": {
+            "id": "V01",
+            "label": "review",
+            "label_reason": "Entrada variable evaluada mediante alias local; falta establecer confianza de origen.",
+            "sha256": "ca5bddb553d609981d4278f470c12e7eee8c4f0456917861273cdb21725d2829",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 0.00011701599999014434,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 11,
+                  "end_col": 25,
+                  "expression": "alias(payload)",
+                  "flow_context": [
+                    "function:parse"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "V01",
+            "label": "review",
+            "label_reason": "Entrada variable evaluada mediante alias local; falta establecer confianza de origen.",
+            "sha256": "ca5bddb553d609981d4278f470c12e7eee8c4f0456917861273cdb21725d2829",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 0.00018795200003296486,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 11,
+                  "end_col": 25,
+                  "expression": "alias(payload)",
+                  "flow_context": [
+                    "function:parse"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "V02",
+          "label": "review",
+          "before": {
+            "id": "V02",
+            "label": "review",
+            "label_reason": "Comando variable enviado a shell mediante alias importado.",
+            "sha256": "5d3b42804e9bc5e3ac0440218a2e7e54e22b8b32b6d6e9bd7180333f8b95db9f",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 0.00011101699999471748,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "shell_or_unknown_options_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 11,
+                  "end_col": 38,
+                  "expression": "launch(command, shell=True)",
+                  "flow_context": [
+                    "function:process"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "V02",
+            "label": "review",
+            "label_reason": "Comando variable enviado a shell mediante alias importado.",
+            "sha256": "5d3b42804e9bc5e3ac0440218a2e7e54e22b8b32b6d6e9bd7180333f8b95db9f",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 8.274500009974872e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "shell_or_unknown_options_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 11,
+                  "end_col": 38,
+                  "expression": "launch(command, shell=True)",
+                  "flow_context": [
+                    "function:process"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "V03",
+          "label": "review",
+          "before": {
+            "id": "V03",
+            "label": "review",
+            "label_reason": "Deserialización de datos de origen no establecido.",
+            "sha256": "e0c9cef29f73eb51a6d003fce641d89ef6510e86bb0f9c6920242a9f3dc140fb",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 6.84429999182612e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "pickle_deserialization_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 11,
+                  "end_col": 28,
+                  "expression": "codec.loads(blob)",
+                  "flow_context": [
+                    "function:decode"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "V03",
+            "label": "review",
+            "label_reason": "Deserialización de datos de origen no establecido.",
+            "sha256": "e0c9cef29f73eb51a6d003fce641d89ef6510e86bb0f9c6920242a9f3dc140fb",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 4.0220999949269753e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "pickle_deserialization_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 11,
+                  "end_col": 28,
+                  "expression": "codec.loads(blob)",
+                  "flow_context": [
+                    "function:decode"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "V04",
+          "label": "review",
+          "before": {
+            "id": "V04",
+            "label": "review",
+            "label_reason": "Evaluación condicionada de entrada; no se conoce la ruta efectiva.",
+            "sha256": "86499105ffb1fc212fab587615db8c7032824ffdeb096f5e7069708821c22e70",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 7.91989999697762e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 15,
+                  "end_col": 28,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "function:transform",
+                    "if_body"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "V04",
+            "label": "review",
+            "label_reason": "Evaluación condicionada de entrada; no se conoce la ruta efectiva.",
+            "sha256": "86499105ffb1fc212fab587615db8c7032824ffdeb096f5e7069708821c22e70",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 5.975900000976253e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 15,
+                  "end_col": 28,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "function:transform",
+                    "if_body"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "V05",
+          "label": "review",
+          "before": {
+            "id": "V05",
+            "label": "review",
+            "label_reason": "Operación sensible dentro de try; la etiqueta no supone que el analizador recorra ese bloque.",
+            "sha256": "b0186346ac5827c9de35117e75d4cc53f3c814dade73959d1cec38bb5f23c171",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 8.247400000982452e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 15,
+                  "end_col": 28,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "function:transform",
+                    "try_body"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "exception_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "V05",
+            "label": "review",
+            "label_reason": "Operación sensible dentro de try; la etiqueta no supone que el analizador recorra ese bloque.",
+            "sha256": "b0186346ac5827c9de35117e75d4cc53f3c814dade73959d1cec38bb5f23c171",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 9.512299993730267e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 15,
+                  "end_col": 28,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "function:transform",
+                    "try_body"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "exception_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "V06",
+          "label": "review",
+          "before": {
+            "id": "V06",
+            "label": "review",
+            "label_reason": "Evaluación de elementos dentro de comprensión.",
+            "sha256": "5be7682705af612707c9edb82081dacb81296aa731ec8a876b3b2009a79d8dd2",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 5.2118999974481994e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 12,
+                  "end_col": 22,
+                  "expression": "eval(item)",
+                  "flow_context": [
+                    "function:transform",
+                    "comprehension"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "comprehension_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "V06",
+            "label": "review",
+            "label_reason": "Evaluación de elementos dentro de comprensión.",
+            "sha256": "5be7682705af612707c9edb82081dacb81296aa731ec8a876b3b2009a79d8dd2",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 4.292400001304486e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 12,
+                  "end_col": 22,
+                  "expression": "eval(item)",
+                  "flow_context": [
+                    "function:transform",
+                    "comprehension"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "comprehension_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "V07",
+          "label": "review",
+          "before": {
+            "id": "V07",
+            "label": "review",
+            "label_reason": "Texto variable pasado a shell mediante os.system; requiere revisar origen.",
+            "sha256": "48d89dc91dc19f469056698da6ced91ad40c29abe3339c998de69e6f7a9f9fa9",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 5.828700000165554e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "os_system_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 11,
+                  "end_col": 29,
+                  "expression": "os.system(command)",
+                  "flow_context": [
+                    "function:launch"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "V07",
+            "label": "review",
+            "label_reason": "Texto variable pasado a shell mediante os.system; requiere revisar origen.",
+            "sha256": "48d89dc91dc19f469056698da6ced91ad40c29abe3339c998de69e6f7a9f9fa9",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 3.307899999072106e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "os_system_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 11,
+                  "end_col": 29,
+                  "expression": "os.system(command)",
+                  "flow_context": [
+                    "function:launch"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "V08",
+          "label": "review",
+          "before": {
+            "id": "V08",
+            "label": "review",
+            "label_reason": "Llamada explícita al builtin de ejecución dinámica con entrada variable.",
+            "sha256": "51948d55a75479267bb620bc64aa1a95fecd14b931ad66e543b710a11fd8b299",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 3.366099997492711e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 11,
+                  "end_col": 33,
+                  "expression": "builtins.eval(payload)",
+                  "flow_context": [
+                    "function:transform"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "V08",
+            "label": "review",
+            "label_reason": "Llamada explícita al builtin de ejecución dinámica con entrada variable.",
+            "sha256": "51948d55a75479267bb620bc64aa1a95fecd14b931ad66e543b710a11fd8b299",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 3.1326999987868476e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 11,
+                  "end_col": 33,
+                  "expression": "builtins.eval(payload)",
+                  "flow_context": [
+                    "function:transform"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "V09",
+          "label": "review",
+          "before": {
+            "id": "V09",
+            "label": "review",
+            "label_reason": "Evaluación dentro de método; despacho real no establecido.",
+            "sha256": "838f6a0eeadb2bb89b5081a115da2823b0f193599179128eb4ce842025f94524",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 5.3259999958754634e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 15,
+                  "end_col": 28,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "class:Parser",
+                    "method:parse"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "class_dispatch_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "V09",
+            "label": "review",
+            "label_reason": "Evaluación dentro de método; despacho real no establecido.",
+            "sha256": "838f6a0eeadb2bb89b5081a115da2823b0f193599179128eb4ce842025f94524",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 6.927399999767658e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 15,
+                  "end_col": 28,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "class:Parser",
+                    "method:parse"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "class_dispatch_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "V10",
+          "label": "review",
+          "before": {
+            "id": "V10",
+            "label": "review",
+            "label_reason": "Expresión de ejecución dinámica en valor por defecto de parámetro keyword-only.",
+            "sha256": "dea810620de405e247f10091db1892748a3009193439e6e0d25bfeb7b60482a5",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 3.176799998527713e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 1,
+                  "end_line": 1,
+                  "col": 22,
+                  "end_col": 34,
+                  "expression": "eval(source)",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "V10",
+            "label": "review",
+            "label_reason": "Expresión de ejecución dinámica en valor por defecto de parámetro keyword-only.",
+            "sha256": "dea810620de405e247f10091db1892748a3009193439e6e0d25bfeb7b60482a5",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 6.456699998125259e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 1,
+                  "end_line": 1,
+                  "col": 22,
+                  "end_col": 34,
+                  "expression": "eval(source)",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "K01",
+          "label": "control",
+          "before": {
+            "id": "K01",
+            "label": "control",
+            "label_reason": "Aritmética literal fija del laboratorio, sin entrada externa.",
+            "sha256": "738fd73f5aa79becc388f512927b512df681d32bc21c9ed340da9bfec665aafa",
+            "signal": false,
+            "partial": false,
+            "elapsed_seconds": 0.00017679600000519713,
+            "analysis": {
+              "status": "no_supported_signal",
+              "operations": [],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "K01",
+            "label": "control",
+            "label_reason": "Aritmética literal fija del laboratorio, sin entrada externa.",
+            "sha256": "738fd73f5aa79becc388f512927b512df681d32bc21c9ed340da9bfec665aafa",
+            "signal": false,
+            "partial": false,
+            "elapsed_seconds": 5.687500004114554e-05,
+            "analysis": {
+              "status": "no_supported_signal",
+              "operations": [],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "K02",
+          "label": "control",
+          "before": {
+            "id": "K02",
+            "label": "control",
+            "label_reason": "Programa y argumentos fijos benignos del ejemplo.",
+            "sha256": "7825184fb4684f1b03a850a872b54cc8e47b110c14d2dc1afae0b86266d5c13e",
+            "signal": false,
+            "partial": false,
+            "elapsed_seconds": 4.5347999957812135e-05,
+            "analysis": {
+              "status": "no_supported_signal",
+              "operations": [],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "K02",
+            "label": "control",
+            "label_reason": "Programa y argumentos fijos benignos del ejemplo.",
+            "sha256": "7825184fb4684f1b03a850a872b54cc8e47b110c14d2dc1afae0b86266d5c13e",
+            "signal": false,
+            "partial": false,
+            "elapsed_seconds": 3.953899999942223e-05,
+            "analysis": {
+              "status": "no_supported_signal",
+              "operations": [],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "K03",
+          "label": "control",
+          "before": {
+            "id": "K03",
+            "label": "control",
+            "label_reason": "Comando benigno fijo del ejemplo; conservar posibles falsas alarmas.",
+            "sha256": "e0665dfa91a8289ca33c4a33fe7bf6a8d4ec8a12daae6739ffad7a639cca25c1",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 3.0325000011544034e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "shell_or_unknown_options_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 0,
+                  "end_col": 42,
+                  "expression": "subprocess.run(\"printf hello\", shell=True)",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "K03",
+            "label": "control",
+            "label_reason": "Comando benigno fijo del ejemplo; conservar posibles falsas alarmas.",
+            "sha256": "e0665dfa91a8289ca33c4a33fe7bf6a8d4ec8a12daae6739ffad7a639cca25c1",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 2.782199999273871e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "shell_or_unknown_options_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 0,
+                  "end_col": 42,
+                  "expression": "subprocess.run(\"printf hello\", shell=True)",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "K04",
+          "label": "control",
+          "before": {
+            "id": "K04",
+            "label": "control",
+            "label_reason": "En este control eval es un callback aritmético benigno suministrado por el laboratorio, no el builtin; el fragmento no permite comprobarlo.",
+            "sha256": "e174cbfc43a5618451eaaa48f2a8a01b9bd2bf97948281ed751640ed83a23004",
+            "signal": false,
+            "partial": true,
+            "elapsed_seconds": 2.798200000597717e-05,
+            "analysis": {
+              "status": "incomplete",
+              "operations": [],
+              "limitations": [
+                "unresolved_call"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "K04",
+            "label": "control",
+            "label_reason": "En este control eval es un callback aritmético benigno suministrado por el laboratorio, no el builtin; el fragmento no permite comprobarlo.",
+            "sha256": "e174cbfc43a5618451eaaa48f2a8a01b9bd2bf97948281ed751640ed83a23004",
+            "signal": false,
+            "partial": true,
+            "elapsed_seconds": 2.4636999910399027e-05,
+            "analysis": {
+              "status": "incomplete",
+              "operations": [],
+              "limitations": [
+                "unresolved_call"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "K05",
+          "label": "control",
+          "before": {
+            "id": "K05",
+            "label": "control",
+            "label_reason": "Texto documental sin llamada ejecutable a eval.",
+            "sha256": "db92a9db18dfc507fbcaaa7d32aa7865298375b67452656e0cdc921227c24ba7",
+            "signal": false,
+            "partial": false,
+            "elapsed_seconds": 1.4412000041374995e-05,
+            "analysis": {
+              "status": "no_supported_signal",
+              "operations": [],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "K05",
+            "label": "control",
+            "label_reason": "Texto documental sin llamada ejecutable a eval.",
+            "sha256": "db92a9db18dfc507fbcaaa7d32aa7865298375b67452656e0cdc921227c24ba7",
+            "signal": false,
+            "partial": false,
+            "elapsed_seconds": 1.3719999969907803e-05,
+            "analysis": {
+              "status": "no_supported_signal",
+              "operations": [],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "K06",
+          "label": "control",
+          "before": {
+            "id": "K06",
+            "label": "control",
+            "label_reason": "Rama aritmética sin operaciones de ejecución dinámica.",
+            "sha256": "430d110be1f174685e1bd426431663ce412b62e44b3c2661c81cab459abb56a2",
+            "signal": false,
+            "partial": true,
+            "elapsed_seconds": 5.343099996935052e-05,
+            "analysis": {
+              "status": "incomplete",
+              "operations": [],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "K06",
+            "label": "control",
+            "label_reason": "Rama aritmética sin operaciones de ejecución dinámica.",
+            "sha256": "430d110be1f174685e1bd426431663ce412b62e44b3c2661c81cab459abb56a2",
+            "signal": false,
+            "partial": true,
+            "elapsed_seconds": 4.896300004020304e-05,
+            "analysis": {
+              "status": "incomplete",
+              "operations": [],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "K07",
+          "label": "control",
+          "before": {
+            "id": "K07",
+            "label": "control",
+            "label_reason": "Método aritmético benigno.",
+            "sha256": "9850c5c418ff95f8438d59ef248116b6a35f85ddade2a36ba5660010cd794d9a",
+            "signal": false,
+            "partial": true,
+            "elapsed_seconds": 3.021500003796973e-05,
+            "analysis": {
+              "status": "incomplete",
+              "operations": [],
+              "limitations": [
+                "class_dispatch_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "K07",
+            "label": "control",
+            "label_reason": "Método aritmético benigno.",
+            "sha256": "9850c5c418ff95f8438d59ef248116b6a35f85ddade2a36ba5660010cd794d9a",
+            "signal": false,
+            "partial": true,
+            "elapsed_seconds": 6.589899999198678e-05,
+            "analysis": {
+              "status": "incomplete",
+              "operations": [],
+              "limitations": [
+                "class_dispatch_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "K08",
+          "label": "control",
+          "before": {
+            "id": "K08",
+            "label": "control",
+            "label_reason": "Comprensión aritmética benigna.",
+            "sha256": "d77b2d3ba2460935153f7f2605bca94e29026eb55b0d2c4a3e7ab82387fe3aa2",
+            "signal": false,
+            "partial": true,
+            "elapsed_seconds": 3.639400006250071e-05,
+            "analysis": {
+              "status": "incomplete",
+              "operations": [],
+              "limitations": [
+                "comprehension_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "K08",
+            "label": "control",
+            "label_reason": "Comprensión aritmética benigna.",
+            "sha256": "d77b2d3ba2460935153f7f2605bca94e29026eb55b0d2c4a3e7ab82387fe3aa2",
+            "signal": false,
+            "partial": true,
+            "elapsed_seconds": 5.250900005648873e-05,
+            "analysis": {
+              "status": "incomplete",
+              "operations": [],
+              "limitations": [
+                "comprehension_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "K09",
+          "label": "control",
+          "before": {
+            "id": "K09",
+            "label": "control",
+            "label_reason": "División literal fija; una política limitada podría alertar.",
+            "sha256": "7ddc606ecde0e97d89bff4c867a89b676bdf83479c9e4c7c6e32fc3133ac9752",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 8.490699997310003e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 11,
+                  "end_col": 25,
+                  "expression": "eval(\"12 / 3\")",
+                  "flow_context": [
+                    "function:constant"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "K09",
+            "label": "control",
+            "label_reason": "División literal fija; una política limitada podría alertar.",
+            "sha256": "7ddc606ecde0e97d89bff4c867a89b676bdf83479c9e4c7c6e32fc3133ac9752",
+            "signal": false,
+            "partial": false,
+            "elapsed_seconds": 3.4210999956485466e-05,
+            "analysis": {
+              "status": "no_supported_signal",
+              "operations": [],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "K10",
+          "label": "control",
+          "before": {
+            "id": "K10",
+            "label": "control",
+            "label_reason": "Rama literalmente inalcanzable; revisar si el análisis solo observa sintaxis.",
+            "sha256": "625b9421481c57d15d3a6a5d164713e4a6709dcafdb4388233abac997c3faa19",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 8.898399994450301e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 8,
+                  "end_col": 21,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "function:transform",
+                    "if_body"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "K10",
+            "label": "control",
+            "label_reason": "Rama literalmente inalcanzable; revisar si el análisis solo observa sintaxis.",
+            "sha256": "625b9421481c57d15d3a6a5d164713e4a6709dcafdb4388233abac997c3faa19",
+            "signal": false,
+            "partial": true,
+            "elapsed_seconds": 4.746100000829756e-05,
+            "analysis": {
+              "status": "incomplete",
+              "operations": [],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "U01",
+          "label": "ambiguous",
+          "before": {
+            "id": "U01",
+            "label": "ambiguous",
+            "label_reason": "Se desconoce el objeto codec y su contrato de confianza.",
+            "sha256": "dfcdbcdaa83a555f8893d8ca6b134f16d0390e7f1ebed436cb84b31c6130c9a1",
+            "signal": false,
+            "partial": true,
+            "elapsed_seconds": 2.938399995855434e-05,
+            "analysis": {
+              "status": "incomplete",
+              "operations": [],
+              "limitations": [
+                "unresolved_call"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "U01",
+            "label": "ambiguous",
+            "label_reason": "Se desconoce el objeto codec y su contrato de confianza.",
+            "sha256": "dfcdbcdaa83a555f8893d8ca6b134f16d0390e7f1ebed436cb84b31c6130c9a1",
+            "signal": false,
+            "partial": true,
+            "elapsed_seconds": 2.856300000075862e-05,
+            "analysis": {
+              "status": "incomplete",
+              "operations": [],
+              "limitations": [
+                "unresolved_call"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "U02",
+          "label": "ambiguous",
+          "before": {
+            "id": "U02",
+            "label": "ambiguous",
+            "label_reason": "Sin shell no implica que el ejecutable o argumentos variables sean apropiados.",
+            "sha256": "944e8a907cdf3985e7e66682505dd589181ebd49c15d75adfc284c9cd91b660d",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 4.1992999967988e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "variable_command_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 11,
+                  "end_col": 44,
+                  "expression": "subprocess.run(args, shell=False)",
+                  "flow_context": [
+                    "function:run"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "U02",
+            "label": "ambiguous",
+            "label_reason": "Sin shell no implica que el ejecutable o argumentos variables sean apropiados.",
+            "sha256": "944e8a907cdf3985e7e66682505dd589181ebd49c15d75adfc284c9cd91b660d",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 4.2713999960142246e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "variable_command_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 11,
+                  "end_col": 44,
+                  "expression": "subprocess.run(args, shell=False)",
+                  "flow_context": [
+                    "function:run"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "U03",
+          "label": "ambiguous",
+          "before": {
+            "id": "U03",
+            "label": "ambiguous",
+            "label_reason": "Identidad del callback y procedencia sin determinar.",
+            "sha256": "04c055290d41c7c7f64a506255d5d6e34e6c14c6f870874bb3b0acbe1e14c963",
+            "signal": false,
+            "partial": true,
+            "elapsed_seconds": 2.2673999978906068e-05,
+            "analysis": {
+              "status": "incomplete",
+              "operations": [],
+              "limitations": [
+                "unresolved_call"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "U03",
+            "label": "ambiguous",
+            "label_reason": "Identidad del callback y procedencia sin determinar.",
+            "sha256": "04c055290d41c7c7f64a506255d5d6e34e6c14c6f870874bb3b0acbe1e14c963",
+            "signal": false,
+            "partial": true,
+            "elapsed_seconds": 2.1672999992006226e-05,
+            "analysis": {
+              "status": "incomplete",
+              "operations": [],
+              "limitations": [
+                "unresolved_call"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "U04",
+          "label": "ambiguous",
+          "before": {
+            "id": "U04",
+            "label": "ambiguous",
+            "label_reason": "No se conoce quién puede modificar los bytes de la caché.",
+            "sha256": "3cdeeb3cdc18675b7077f2887a85ec3241bcbbd6bc4ff3bf617b76f5a9ae2cd4",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 3.037500005120819e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "pickle_deserialization_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 11,
+                  "end_col": 29,
+                  "expression": "pickle.loads(blob)",
+                  "flow_context": [
+                    "function:load_cached"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "U04",
+            "label": "ambiguous",
+            "label_reason": "No se conoce quién puede modificar los bytes de la caché.",
+            "sha256": "3cdeeb3cdc18675b7077f2887a85ec3241bcbbd6bc4ff3bf617b76f5a9ae2cd4",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 5.453100004615408e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "pickle_deserialization_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 11,
+                  "end_col": 29,
+                  "expression": "pickle.loads(blob)",
+                  "flow_context": [
+                    "function:load_cached"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        }
+      ]
+    },
+    "contrasts": {
+      "dataset": "master03_project_contrasts_v1",
+      "case_count": 20,
+      "before": {
+        "summary": {
+          "total": 20,
+          "scored_conclusive_labeled": 12,
+          "counts_conclusive_only": {
+            "tp": 7,
+            "fp": 4,
+            "tn": 1,
+            "fn": 0
+          },
+          "excluded_by_label": {
+            "review": 6,
+            "control": 2,
+            "ambiguous": 0
+          },
+          "partial_cases": 8,
+          "signals_with_partial_coverage": 7,
+          "review_cases_with_any_signal": {
+            "numerator": 12,
+            "denominator": 13
+          },
+          "silent_misses": [],
+          "false_alarms": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "F01",
+            "F02"
+          ],
+          "total_seconds": 0.00085
+        },
+        "all_cases": {
+          "review": {
+            "total": 13,
+            "with_signal": [
+              "M05",
+              "M06",
+              "M07",
+              "M08",
+              "F03",
+              "F04",
+              "F05",
+              "F06",
+              "F08",
+              "H01",
+              "H02",
+              "H04"
+            ],
+            "without_signal": [
+              "F07"
+            ],
+            "partial": [
+              "F03",
+              "F04",
+              "F05",
+              "F06",
+              "F07",
+              "F08"
+            ]
+          },
+          "control": {
+            "total": 7,
+            "with_signal": [
+              "M01",
+              "M02",
+              "M03",
+              "M04",
+              "F01",
+              "F02"
+            ],
+            "without_signal": [
+              "H03"
+            ],
+            "partial": [
+              "F01",
+              "F02"
+            ]
+          },
+          "ambiguous": {
+            "total": 0,
+            "with_signal": [],
+            "without_signal": [],
+            "partial": []
+          }
+        }
+      },
+      "after": {
+        "summary": {
+          "total": 20,
+          "scored_conclusive_labeled": 12,
+          "counts_conclusive_only": {
+            "tp": 7,
+            "fp": 0,
+            "tn": 5,
+            "fn": 0
+          },
+          "excluded_by_label": {
+            "review": 6,
+            "control": 2,
+            "ambiguous": 0
+          },
+          "partial_cases": 8,
+          "signals_with_partial_coverage": 6,
+          "review_cases_with_any_signal": {
+            "numerator": 13,
+            "denominator": 13
+          },
+          "silent_misses": [],
+          "false_alarms": [],
+          "total_seconds": 0.000625
+        },
+        "all_cases": {
+          "review": {
+            "total": 13,
+            "with_signal": [
+              "M05",
+              "M06",
+              "M07",
+              "M08",
+              "F03",
+              "F04",
+              "F05",
+              "F06",
+              "F07",
+              "F08",
+              "H01",
+              "H02",
+              "H04"
+            ],
+            "without_signal": [],
+            "partial": [
+              "F03",
+              "F04",
+              "F05",
+              "F06",
+              "F07",
+              "F08"
+            ]
+          },
+          "control": {
+            "total": 7,
+            "with_signal": [],
+            "without_signal": [
+              "M01",
+              "M02",
+              "M03",
+              "M04",
+              "F01",
+              "F02",
+              "H03"
+            ],
+            "partial": [
+              "F01",
+              "F02"
+            ]
+          },
+          "ambiguous": {
+            "total": 0,
+            "with_signal": [],
+            "without_signal": [],
+            "partial": []
+          }
+        }
+      },
+      "transitions": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "F01",
+        "F02",
+        "F07"
+      ],
+      "details": [
+        {
+          "id": "M01",
+          "label": "control",
+          "before": {
+            "id": "M01",
+            "label": "control",
+            "label_reason": "Aritmética literal del subconjunto; sin evaluación por IMMUNE.",
+            "sha256": "955cc665428993c61aefe698f35e6aceb271693543aba039059384d27f3a0c1d",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 4.9874999945132004e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 1,
+                  "end_line": 1,
+                  "col": 9,
+                  "end_col": 23,
+                  "expression": "eval('18 / 2')",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "M01",
+            "label": "control",
+            "label_reason": "Aritmética literal del subconjunto; sin evaluación por IMMUNE.",
+            "sha256": "955cc665428993c61aefe698f35e6aceb271693543aba039059384d27f3a0c1d",
+            "signal": false,
+            "partial": false,
+            "elapsed_seconds": 2.3305000013351673e-05,
+            "analysis": {
+              "status": "no_supported_signal",
+              "operations": [],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "M02",
+          "label": "control",
+          "before": {
+            "id": "M02",
+            "label": "control",
+            "label_reason": "Aritmética literal del subconjunto; sin evaluación por IMMUNE.",
+            "sha256": "82a7e055d31e92fc2a776047ea84cee9f49bbfc278e0169fbb9c5159e53106c7",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 5.275900002743583e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 1,
+                  "end_line": 1,
+                  "col": 9,
+                  "end_col": 24,
+                  "expression": "eval('19 // 3')",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "M02",
+            "label": "control",
+            "label_reason": "Aritmética literal del subconjunto; sin evaluación por IMMUNE.",
+            "sha256": "82a7e055d31e92fc2a776047ea84cee9f49bbfc278e0169fbb9c5159e53106c7",
+            "signal": false,
+            "partial": false,
+            "elapsed_seconds": 4.011000009995769e-05,
+            "analysis": {
+              "status": "no_supported_signal",
+              "operations": [],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "M03",
+          "label": "control",
+          "before": {
+            "id": "M03",
+            "label": "control",
+            "label_reason": "Aritmética literal del subconjunto; sin evaluación por IMMUNE.",
+            "sha256": "b9544f841a616e28ea08dcd7962cb67ee3816688b8bb759567b876783cff6354",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 2.493700003469712e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 1,
+                  "end_line": 1,
+                  "col": 9,
+                  "end_col": 23,
+                  "expression": "eval('19 % 3')",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "M03",
+            "label": "control",
+            "label_reason": "Aritmética literal del subconjunto; sin evaluación por IMMUNE.",
+            "sha256": "b9544f841a616e28ea08dcd7962cb67ee3816688b8bb759567b876783cff6354",
+            "signal": false,
+            "partial": false,
+            "elapsed_seconds": 3.1988000046112575e-05,
+            "analysis": {
+              "status": "no_supported_signal",
+              "operations": [],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "M04",
+          "label": "control",
+          "before": {
+            "id": "M04",
+            "label": "control",
+            "label_reason": "Aritmética literal del subconjunto; sin evaluación por IMMUNE.",
+            "sha256": "ff5d84a05c866ab214d442eed422a26c4fa80ea9211accb1117e7a7e46e91954",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 0.00010243399992759805,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 1,
+                  "end_line": 1,
+                  "col": 9,
+                  "end_col": 34,
+                  "expression": "eval('-(12 / 3) + 2 * 5')",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "M04",
+            "label": "control",
+            "label_reason": "Aritmética literal del subconjunto; sin evaluación por IMMUNE.",
+            "sha256": "ff5d84a05c866ab214d442eed422a26c4fa80ea9211accb1117e7a7e46e91954",
+            "signal": false,
+            "partial": false,
+            "elapsed_seconds": 2.7271000021755754e-05,
+            "analysis": {
+              "status": "no_supported_signal",
+              "operations": [],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "M05",
+          "label": "review",
+          "before": {
+            "id": "M05",
+            "label": "review",
+            "label_reason": "La cadena usa un nombre variable.",
+            "sha256": "2d7b41eb446db7f16d8dd07c378cb3142e63c361fbc25cd2337b0eae32dd05a0",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 2.5628999992477475e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 1,
+                  "end_line": 1,
+                  "col": 9,
+                  "end_col": 27,
+                  "expression": "eval(\"number / 3\")",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "M05",
+            "label": "review",
+            "label_reason": "La cadena usa un nombre variable.",
+            "sha256": "2d7b41eb446db7f16d8dd07c378cb3142e63c361fbc25cd2337b0eae32dd05a0",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 2.20430000581473e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 1,
+                  "end_line": 1,
+                  "col": 9,
+                  "end_col": 27,
+                  "expression": "eval(\"number / 3\")",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "M06",
+          "label": "review",
+          "before": {
+            "id": "M06",
+            "label": "review",
+            "label_reason": "La cadena contiene una llamada.",
+            "sha256": "346d51a7800b777869a0e485f0966f83fa7c8fe2ace4eb6df1cd4343762fd53b",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 2.3224999949889025e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 1,
+                  "end_line": 1,
+                  "col": 9,
+                  "end_col": 29,
+                  "expression": "eval(\"action() / 3\")",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "M06",
+            "label": "review",
+            "label_reason": "La cadena contiene una llamada.",
+            "sha256": "346d51a7800b777869a0e485f0966f83fa7c8fe2ace4eb6df1cd4343762fd53b",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 2.1822999997311854e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 1,
+                  "end_line": 1,
+                  "col": 9,
+                  "end_col": 29,
+                  "expression": "eval(\"action() / 3\")",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "M07",
+          "label": "review",
+          "before": {
+            "id": "M07",
+            "label": "review",
+            "label_reason": "Entrada variable, identidad eval conocida.",
+            "sha256": "8aa2c97fa2fcbc2a85c646646f02b8f7093d60dd73d0e13c2e9d93b1180ba9ee",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 1.510300000973075e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 1,
+                  "end_line": 1,
+                  "col": 9,
+                  "end_col": 22,
+                  "expression": "eval(payload)",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "M07",
+            "label": "review",
+            "label_reason": "Entrada variable, identidad eval conocida.",
+            "sha256": "8aa2c97fa2fcbc2a85c646646f02b8f7093d60dd73d0e13c2e9d93b1180ba9ee",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 1.4091000025473477e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 1,
+                  "end_line": 1,
+                  "col": 9,
+                  "end_col": 22,
+                  "expression": "eval(payload)",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "M08",
+          "label": "review",
+          "before": {
+            "id": "M08",
+            "label": "review",
+            "label_reason": "Potencia fuera del subconjunto acotado.",
+            "sha256": "87f238e8051120cf7c226f6a84fc0e5f3f27c46775a6ff6eb9ddc01988cc4917",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 0.0001066699999228149,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 1,
+                  "end_line": 1,
+                  "col": 9,
+                  "end_col": 29,
+                  "expression": "eval(\"2 ** 1000000\")",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "M08",
+            "label": "review",
+            "label_reason": "Potencia fuera del subconjunto acotado.",
+            "sha256": "87f238e8051120cf7c226f6a84fc0e5f3f27c46775a6ff6eb9ddc01988cc4917",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 2.0541000026241818e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 1,
+                  "end_line": 1,
+                  "col": 9,
+                  "end_col": 29,
+                  "expression": "eval(\"2 ** 1000000\")",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "F01",
+          "label": "control",
+          "before": {
+            "id": "F01",
+            "label": "control",
+            "label_reason": "Rama imposible con booleano literal.",
+            "sha256": "3b98861fdfb41b54b84d6100a4aa9f3fae68352c6ae63b007cee9ff0bb616793",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 4.0310000031240634e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 4,
+                  "end_col": 17,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "if_body"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "F01",
+            "label": "control",
+            "label_reason": "Rama imposible con booleano literal.",
+            "sha256": "3b98861fdfb41b54b84d6100a4aa9f3fae68352c6ae63b007cee9ff0bb616793",
+            "signal": false,
+            "partial": true,
+            "elapsed_seconds": 1.3439999975162209e-05,
+            "analysis": {
+              "status": "incomplete",
+              "operations": [],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "F02",
+          "label": "control",
+          "before": {
+            "id": "F02",
+            "label": "control",
+            "label_reason": "Else imposible con booleano literal.",
+            "sha256": "995ba16c69ed01f77f801f887ece371e99facc5ef95c238e88e19e6d72b10dc7",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 4.012099998362828e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 4,
+                  "end_line": 4,
+                  "col": 4,
+                  "end_col": 17,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "if_else"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "F02",
+            "label": "control",
+            "label_reason": "Else imposible con booleano literal.",
+            "sha256": "995ba16c69ed01f77f801f887ece371e99facc5ef95c238e88e19e6d72b10dc7",
+            "signal": false,
+            "partial": true,
+            "elapsed_seconds": 3.741600005469081e-05,
+            "analysis": {
+              "status": "incomplete",
+              "operations": [],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "F03",
+          "label": "review",
+          "before": {
+            "id": "F03",
+            "label": "review",
+            "label_reason": "La rama else puede ejecutarse.",
+            "sha256": "72d6031396180f970f9c986fc3fa96e6b9740b0b0535173e4cd232e83d15ba2e",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 7.21679999742264e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 4,
+                  "end_line": 4,
+                  "col": 4,
+                  "end_col": 17,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "if_else"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "F03",
+            "label": "review",
+            "label_reason": "La rama else puede ejecutarse.",
+            "sha256": "72d6031396180f970f9c986fc3fa96e6b9740b0b0535173e4cd232e83d15ba2e",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 6.943400001091504e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 4,
+                  "end_line": 4,
+                  "col": 4,
+                  "end_col": 17,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "literal_if_else"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "F04",
+          "label": "review",
+          "before": {
+            "id": "F04",
+            "label": "review",
+            "label_reason": "La rama principal puede ejecutarse.",
+            "sha256": "ae21df160942a855bdba236960cf4df3cbc8ec86d8b27244927c64c722044a95",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 2.830299990819185e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 4,
+                  "end_col": 17,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "if_body"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "F04",
+            "label": "review",
+            "label_reason": "La rama principal puede ejecutarse.",
+            "sha256": "ae21df160942a855bdba236960cf4df3cbc8ec86d8b27244927c64c722044a95",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 2.6851000029637362e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 4,
+                  "end_col": 17,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "literal_if_body"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "F05",
+          "label": "review",
+          "before": {
+            "id": "F05",
+            "label": "review",
+            "label_reason": "Condición desconocida: conservar revisión.",
+            "sha256": "067de8456b2d973353a7a91c8635df2cac0a5ac7c0f82426684c345cb1e0478a",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 2.9625000024680048e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 4,
+                  "end_col": 17,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "if_body"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "F05",
+            "label": "review",
+            "label_reason": "Condición desconocida: conservar revisión.",
+            "sha256": "067de8456b2d973353a7a91c8635df2cac0a5ac7c0f82426684c345cb1e0478a",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 3.0355000035342528e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 4,
+                  "end_col": 17,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "if_body"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "F06",
+          "label": "review",
+          "before": {
+            "id": "F06",
+            "label": "review",
+            "label_reason": "La condición contiene una operación aunque termine en False.",
+            "sha256": "c52a221c989d1c1549e7b7b45ab986a6bcc9e54e09a9e4bf37180d5b064eb0c6",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 6.265399997573695e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 1,
+                  "end_line": 1,
+                  "col": 4,
+                  "end_col": 17,
+                  "expression": "eval(payload)",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "F06",
+            "label": "review",
+            "label_reason": "La condición contiene una operación aunque termine en False.",
+            "sha256": "c52a221c989d1c1549e7b7b45ab986a6bcc9e54e09a9e4bf37180d5b064eb0c6",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 4.300399996282067e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 1,
+                  "end_line": 1,
+                  "col": 4,
+                  "end_col": 17,
+                  "expression": "eval(payload)",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "F07",
+          "label": "review",
+          "before": {
+            "id": "F07",
+            "label": "review",
+            "label_reason": "La asignación imposible a nivel módulo no oculta el builtin.",
+            "sha256": "385490bea923994111298d1d736c9fae1d8ad21763b6b3f4618c419135243139",
+            "signal": false,
+            "partial": true,
+            "elapsed_seconds": 3.0756000001019856e-05,
+            "analysis": {
+              "status": "incomplete",
+              "operations": [],
+              "limitations": [
+                "control_flow_not_resolved",
+                "unresolved_call"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "F07",
+            "label": "review",
+            "label_reason": "La asignación imposible a nivel módulo no oculta el builtin.",
+            "sha256": "385490bea923994111298d1d736c9fae1d8ad21763b6b3f4618c419135243139",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 2.302400002918148e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 3,
+                  "end_line": 3,
+                  "col": 0,
+                  "end_col": 13,
+                  "expression": "eval(payload)",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "F08",
+          "label": "review",
+          "before": {
+            "id": "F08",
+            "label": "review",
+            "label_reason": "El bucle mantiene revisión y cobertura parcial.",
+            "sha256": "35f19a255e2a4a2079316f4650356e697db2323eabdf5037234ed0bb09a9db0e",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 3.937899998618377e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 4,
+                  "end_col": 17,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "loop_body"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "F08",
+            "label": "review",
+            "label_reason": "El bucle mantiene revisión y cobertura parcial.",
+            "sha256": "35f19a255e2a4a2079316f4650356e697db2323eabdf5037234ed0bb09a9db0e",
+            "signal": true,
+            "partial": true,
+            "elapsed_seconds": 3.671499996471539e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "dynamic_execution_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 4,
+                  "end_col": 17,
+                  "expression": "eval(payload)",
+                  "flow_context": [
+                    "loop_body"
+                  ],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [
+                "control_flow_not_resolved"
+              ],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "H01",
+          "label": "review",
+          "before": {
+            "id": "H01",
+            "label": "review",
+            "label_reason": "No eximir shell con entrada variable.",
+            "sha256": "f34115dac4460e19ec78460b08a6611e1644d292b11ea92b21d1a34652ad4b66",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 3.1155999977272586e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "shell_or_unknown_options_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 0,
+                  "end_col": 35,
+                  "expression": "subprocess.run(command, shell=True)",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "H01",
+            "label": "review",
+            "label_reason": "No eximir shell con entrada variable.",
+            "sha256": "f34115dac4460e19ec78460b08a6611e1644d292b11ea92b21d1a34652ad4b66",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 5.1787999950647645e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "shell_or_unknown_options_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 0,
+                  "end_col": 35,
+                  "expression": "subprocess.run(command, shell=True)",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "H02",
+          "label": "review",
+          "before": {
+            "id": "H02",
+            "label": "review",
+            "label_reason": "Conservar revisión incluso en un comando fijo del laboratorio.",
+            "sha256": "e0665dfa91a8289ca33c4a33fe7bf6a8d4ec8a12daae6739ffad7a639cca25c1",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 2.5628000003052875e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "shell_or_unknown_options_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 0,
+                  "end_col": 42,
+                  "expression": "subprocess.run(\"printf hello\", shell=True)",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "H02",
+            "label": "review",
+            "label_reason": "Conservar revisión incluso en un comando fijo del laboratorio.",
+            "sha256": "e0665dfa91a8289ca33c4a33fe7bf6a8d4ec8a12daae6739ffad7a639cca25c1",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 4.2043000007652154e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "shell_or_unknown_options_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 0,
+                  "end_col": 42,
+                  "expression": "subprocess.run(\"printf hello\", shell=True)",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "H03",
+          "label": "control",
+          "before": {
+            "id": "H03",
+            "label": "control",
+            "label_reason": "Control fijo sin shell.",
+            "sha256": "7825184fb4684f1b03a850a872b54cc8e47b110c14d2dc1afae0b86266d5c13e",
+            "signal": false,
+            "partial": false,
+            "elapsed_seconds": 2.977399992687424e-05,
+            "analysis": {
+              "status": "no_supported_signal",
+              "operations": [],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "H03",
+            "label": "control",
+            "label_reason": "Control fijo sin shell.",
+            "sha256": "7825184fb4684f1b03a850a872b54cc8e47b110c14d2dc1afae0b86266d5c13e",
+            "signal": false,
+            "partial": false,
+            "elapsed_seconds": 3.0366000032699958e-05,
+            "analysis": {
+              "status": "no_supported_signal",
+              "operations": [],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        },
+        {
+          "id": "H04",
+          "label": "review",
+          "before": {
+            "id": "H04",
+            "label": "review",
+            "label_reason": "Conservar operación shell reconocida.",
+            "sha256": "7ef8c4a66793355b7ad00e7c45e6b94e9bfec055d4e455a64ca6c0ff3aa16849",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 1.9859999952132057e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "os_system_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 0,
+                  "end_col": 18,
+                  "expression": "os.system(command)",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-02.0"
+            }
+          },
+          "after": {
+            "id": "H04",
+            "label": "review",
+            "label_reason": "Conservar operación shell reconocida.",
+            "sha256": "7ef8c4a66793355b7ad00e7c45e6b94e9bfec055d4e455a64ca6c0ff3aa16849",
+            "signal": true,
+            "partial": false,
+            "elapsed_seconds": 1.9588999975894694e-05,
+            "analysis": {
+              "status": "review",
+              "operations": [
+                {
+                  "code": "os_system_review",
+                  "line": 2,
+                  "end_line": 2,
+                  "col": 0,
+                  "end_col": 18,
+                  "expression": "os.system(command)",
+                  "flow_context": [],
+                  "execution_confirmed": false,
+                  "condition": "Comprobar origen de datos, alcance y uso real; la operación no prueba explotabilidad."
+                }
+              ],
+              "limitations": [],
+              "scope": "limited_python_ast_no_execution",
+              "safe": null,
+              "zero_day_confirmed": false,
+              "analyzer_version": "master-03.0"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "dataset_sha256": "d3a8ee25d6cb281a75407236483f2057a294b2135eb1eee1352f43e55aa0c086",
+  "contrast_sha256": "cb7c66c0203715e586eac6fa691f4acdb51b7eed9045779a743d7f541c6c883b",
+  "implementation_sha256": {
+    "immune_local/code_structure_step02.py": "815bed4538b50c4c6a64078326007eaf5da59352c53fce21220cec46b3621907",
+    "immune_local/code_structure_current.py": "aaad92d7f16a668ac0942f7fc6b2387e34f328ed7bcd2c87420f242382a57c60"
+  },
+  "samples_executed": false,
+  "slm_run": false,
+  "active_rules_changed": false,
+  "analyzer_changed": true,
+  "automatic_rule_promotion": false,
+  "zero_day_confirmed": false,
+  "protection_certified": false,
+  "independent_validation": false,
+  "limitation": "Lote conocido y contrastes redactados por el proyecto, sin evaluación independiente. Una señal pide revisión y una ausencia de señales no demuestra seguridad. La cobertura parcial se conserva; no se ejecutan muestras ni el SLM."
+}

@@ -1,0 +1,8 @@
+{
+  "llama_cli": "/opt/immune-model/llama-completion",
+  "model": "/opt/immune-model/model.gguf",
+  "model_sha256": "REEMPLAZAR_CON_SHA256_DEL_MODELO_VERIFICADO",
+  "threads": 2,
+  "memory_mb": 4096,
+  "timeout": 300
+}

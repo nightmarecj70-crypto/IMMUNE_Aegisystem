@@ -1,0 +1,209 @@
+{
+  "stage": "pre_vm_project_baseline",
+  "evaluation_completed": true,
+  "protection_certified": false,
+  "independent_validation": false,
+  "analyzer_changed": false,
+  "slm_run": false,
+  "samples_executed": false,
+  "active_rules_changed": false,
+  "zero_day_confirmed": false,
+  "file_sha256": {
+    "immune_local/code_structure.py": "cf42b35e82d90c7f2a94dd31d45be5993a14be4a0332fa0a3332949d14e5c968",
+    "immune_local/coverage_eval.py": "9648180765e0537a7554e6a380819f19b59762a13b993cef5918230056873f5c",
+    "examples/coverage_cases_v1.json": "ee0a9efde45682f8b53ba169141830f0dadac4d80d79765452a629611e72c35c",
+    "examples/transfer_cases_v1.json": "d3a8ee25d6cb281a75407236483f2057a294b2135eb1eee1352f43e55aa0c086"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "system": "Linux",
+    "release": "6.18.44"
+  },
+  "next_activity": "benign_linux_vm_tests",
+  "limitation": "Ejemplos nuevos redactados por el mismo proyecto, no una prueba ciega ni independiente. Etiquetas de revisi\u00f3n no equivalen a malware. La VM debe prepararse y verificarse por separado; este informe no certifica su aislamiento.",
+  "groups": {
+    "known": {
+      "summary": {
+        "total": 20,
+        "scored_conclusive_labeled": 11,
+        "counts_conclusive_only": {
+          "tp": 5,
+          "fp": 1,
+          "tn": 5,
+          "fn": 0
+        },
+        "excluded_by_label": {
+          "review": 3,
+          "control": 2,
+          "ambiguous": 4
+        },
+        "partial_cases": 7,
+        "signals_with_partial_coverage": 3,
+        "review_cases_with_any_signal": {
+          "numerator": 8,
+          "denominator": 8
+        },
+        "silent_misses": [],
+        "false_alarms": [
+          "B06"
+        ],
+        "total_seconds": 0.000911
+      },
+      "all_labels_accounting": {
+        "review": {
+          "total": 8,
+          "with_signal": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08"
+          ],
+          "without_signal": [],
+          "partial": [
+            "P05",
+            "P06",
+            "P07"
+          ]
+        },
+        "control": {
+          "total": 8,
+          "with_signal": [
+            "B06"
+          ],
+          "without_signal": [
+            "B01",
+            "B02",
+            "B03",
+            "B04",
+            "B05",
+            "B07",
+            "B08"
+          ],
+          "partial": [
+            "B07",
+            "B08"
+          ]
+        },
+        "ambiguous": {
+          "total": 4,
+          "with_signal": [
+            "A02",
+            "A04"
+          ],
+          "without_signal": [
+            "A01",
+            "A03"
+          ],
+          "partial": [
+            "A01",
+            "A03"
+          ]
+        }
+      }
+    },
+    "new_project_cases": {
+      "summary": {
+        "total": 24,
+        "scored_conclusive_labeled": 11,
+        "counts_conclusive_only": {
+          "tp": 4,
+          "fp": 2,
+          "tn": 3,
+          "fn": 2
+        },
+        "excluded_by_label": {
+          "review": 4,
+          "control": 5,
+          "ambiguous": 4
+        },
+        "partial_cases": 11,
+        "signals_with_partial_coverage": 3,
+        "review_cases_with_any_signal": {
+          "numerator": 6,
+          "denominator": 10
+        },
+        "silent_misses": [
+          "V07",
+          "V08"
+        ],
+        "false_alarms": [
+          "K03",
+          "K09",
+          "K10"
+        ],
+        "total_seconds": 0.000883
+      },
+      "all_labels_accounting": {
+        "review": {
+          "total": 10,
+          "with_signal": [
+            "V01",
+            "V02",
+            "V03",
+            "V04",
+            "V09",
+            "V10"
+          ],
+          "without_signal": [
+            "V05",
+            "V06",
+            "V07",
+            "V08"
+          ],
+          "partial": [
+            "V04",
+            "V05",
+            "V06",
+            "V09"
+          ]
+        },
+        "control": {
+          "total": 10,
+          "with_signal": [
+            "K03",
+            "K09",
+            "K10"
+          ],
+          "without_signal": [
+            "K01",
+            "K02",
+            "K04",
+            "K05",
+            "K06",
+            "K07",
+            "K08"
+          ],
+          "partial": [
+            "K04",
+            "K06",
+            "K07",
+            "K08",
+            "K10"
+          ]
+        },
+        "ambiguous": {
+          "total": 4,
+          "with_signal": [
+            "U02",
+            "U04"
+          ],
+          "without_signal": [
+            "U01",
+            "U03"
+          ],
+          "partial": [
+            "U01",
+            "U03"
+          ]
+        }
+      }
+    }
+  }
+}
+Informe visual: /workspace/scratch/9cf9e3fd589d/immune_linux_slm_paso8/reports/pre-vm-3iqyy1g0/report.html
+Evidencia: /workspace/scratch/9cf9e3fd589d/immune_linux_slm_paso8/reports/pre-vm-3iqyy1g0/report.json
+Siguiente actividad: pruebas benignas en una VM Linux; no certificación antivirus.

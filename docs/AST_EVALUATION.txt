@@ -1,0 +1,177 @@
+S01: AST review
+S01: SLM not_run; evidencia not_assessed
+S02: AST review
+S02: SLM not_run; evidencia not_assessed
+S03: AST review
+S03: SLM not_run; evidencia not_assessed
+S04: AST review
+S04: SLM not_run; evidencia not_assessed
+C01: AST no_supported_signal
+C01: SLM not_run; evidencia not_assessed
+C02: AST no_supported_signal
+C02: SLM not_run; evidencia not_assessed
+C03: AST no_supported_signal
+C03: SLM not_run; evidencia not_assessed
+C04: AST no_supported_signal
+C04: SLM not_run; evidencia not_assessed
+N01: AST review
+N01: SLM not_run; evidencia not_assessed
+N02: AST review
+N02: SLM not_run; evidencia not_assessed
+N03: AST review
+N03: SLM not_run; evidencia not_assessed
+N04: AST review
+N04: SLM not_run; evidencia not_assessed
+N05: AST no_supported_signal
+N05: SLM not_run; evidencia not_assessed
+N06: AST no_supported_signal
+N06: SLM not_run; evidencia not_assessed
+N07: AST no_supported_signal
+N07: SLM not_run; evidencia not_assessed
+N08: AST no_supported_signal
+N08: SLM not_run; evidencia not_assessed
+{
+  "stage": "exploratory_project_synthetic",
+  "groups": {
+    "regression": {
+      "cases": 8,
+      "baseline": {
+        "scored": 8,
+        "total": 8,
+        "counts": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 3,
+          "fn": 2
+        },
+        "unscored": []
+      },
+      "structure": {
+        "scored": 8,
+        "total": 8,
+        "counts": {
+          "tp": 4,
+          "fp": 0,
+          "tn": 4,
+          "fn": 0
+        },
+        "unscored": []
+      },
+      "slm_raw": {
+        "scored": 0,
+        "total": 8,
+        "counts": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0
+        },
+        "unscored": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "C01",
+          "C02",
+          "C03",
+          "C04"
+        ]
+      },
+      "slm_operation_match": {
+        "scored": 0,
+        "total": 8,
+        "counts": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0
+        },
+        "unscored": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "C01",
+          "C02",
+          "C03",
+          "C04"
+        ]
+      },
+      "unverified_hypotheses": [],
+      "structure_seconds": 0.0004,
+      "slm_seconds": 0
+    },
+    "additional": {
+      "cases": 8,
+      "baseline": {
+        "scored": 8,
+        "total": 8,
+        "counts": {
+          "tp": 1,
+          "fp": 1,
+          "tn": 3,
+          "fn": 3
+        },
+        "unscored": []
+      },
+      "structure": {
+        "scored": 8,
+        "total": 8,
+        "counts": {
+          "tp": 4,
+          "fp": 0,
+          "tn": 4,
+          "fn": 0
+        },
+        "unscored": []
+      },
+      "slm_raw": {
+        "scored": 0,
+        "total": 8,
+        "counts": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0
+        },
+        "unscored": [
+          "N01",
+          "N02",
+          "N03",
+          "N04",
+          "N05",
+          "N06",
+          "N07",
+          "N08"
+        ]
+      },
+      "slm_operation_match": {
+        "scored": 0,
+        "total": 8,
+        "counts": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0
+        },
+        "unscored": [
+          "N01",
+          "N02",
+          "N03",
+          "N04",
+          "N05",
+          "N06",
+          "N07",
+          "N08"
+        ]
+      },
+      "unverified_hypotheses": [],
+      "structure_seconds": 0.0019,
+      "slm_seconds": 0
+    }
+  },
+  "active_rules_changed": false,
+  "zero_day_confirmed": false,
+  "limitation": "AST limitado; nuevos ejemplos del mismo proyecto, no evaluaci\u00f3n independiente. Una coincidencia de operaci\u00f3n no valida el razonamiento. Comparar siempre scored y unscored."
+}
+Informe: /tmp/immune-code-precision-rz3ohuw0/report.json

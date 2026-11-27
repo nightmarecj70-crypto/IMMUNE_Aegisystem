@@ -1,0 +1,11 @@
+{
+  "python_tests_passed": 7,
+  "javascript_mock_contrasts_passed": 7,
+  "javascript_syntax_checked": true,
+  "real_firefox_tested": false,
+  "contextual_memory_implemented": false,
+  "isolated_continuation_implemented": false,
+  "step34_complete": false,
+  "previous_python_changes": [],
+  "commercial_release_ready": false
+}

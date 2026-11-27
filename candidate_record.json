@@ -1,0 +1,95 @@
+{
+  "schema": "immune-lab-rc-v1",
+  "candidate_id": "IMMUNE-Linux-lab-rc1",
+  "core_version": "0.8.0",
+  "distribution": "laboratory_candidate",
+  "commercial_release_ready": false,
+  "evidence": [
+    {
+      "step": 26,
+      "source": "operator_report",
+      "status": "completed_48h_in_scope",
+      "seconds": 172800.0223,
+      "errors": 0,
+      "rss_final_mib": 26.83984375,
+      "scope": "synthetic_auxiliary_only"
+    },
+    {
+      "step": 27,
+      "source": "operator_report",
+      "cases": 8,
+      "scored": 6,
+      "tp": 2,
+      "fp": 1,
+      "tn": 3,
+      "fn": 0,
+      "independence_verified": false
+    },
+    {
+      "step": 28,
+      "source": "operator_report",
+      "listed_files": 329,
+      "errors": [],
+      "authorship_authenticated": false
+    },
+    {
+      "step": 29,
+      "source": "operator_uploaded_report",
+      "status": "completed_requested_fixtures",
+      "passed_components": [
+        "static",
+        "clamav",
+        "sandbox",
+        "slm"
+      ],
+      "seconds": 60.44,
+      "monitor_samples": 61,
+      "sampled_rss_sum_peak_mib": 1851.5391,
+      "temperature_available": false,
+      "full_stack_validated": false,
+      "slm_reasoning_verified": false
+    }
+  ],
+  "blockers": [
+    {
+      "id": "independent_benchmark",
+      "status": "pending",
+      "reason": "Evaluación externa ciega pendiente; Paso 27 es una demostración propia."
+    },
+    {
+      "id": "real_browser_protection",
+      "status": "pending",
+      "reason": "Vista textual aislada y HTML estático; interceptación de navegación real no implementada ni validada."
+    },
+    {
+      "id": "operational_malware_containment",
+      "status": "partial",
+      "reason": "Retener una copia no impide ejecutar el original; falta contención operativa verificable."
+    },
+    {
+      "id": "production_service_self_defense",
+      "status": "partial",
+      "reason": "Servicio auditado como plantilla; aislamiento activo con cuenta dedicada pendiente. No resiste root ni señales del mismo UID."
+    },
+    {
+      "id": "full_stack_long_run",
+      "status": "partial",
+      "reason": "48 horas de auxiliar sintético; la prueba combinada de motores duró 60.44 segundos."
+    },
+    {
+      "id": "arm_mobile_hardware",
+      "status": "partial",
+      "reason": "Linux x86 nativo probado parcialmente; ARM y plataformas móviles requieren implementación y pruebas propias."
+    },
+    {
+      "id": "thermal_validation",
+      "status": "pending",
+      "reason": "Temperatura no disponible; no se ha validado consumo térmico del host."
+    },
+    {
+      "id": "redistribution_review",
+      "status": "pending",
+      "reason": "Revisión de licencias de dependencias/modelos, procedencia, firma y canal de actualización pendiente."
+    }
+  ]
+}

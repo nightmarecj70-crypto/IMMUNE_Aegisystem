@@ -1,0 +1,179 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>IMMUNE · Paso 8 · referencia para VM</title><style>
+body{font:16px system-ui;max-width:1100px;margin:32px auto;padding:0 20px;background:#101925;color:#e8edf3}
+h1,h2{color:#7bddd1}table{border-collapse:collapse;width:100%}td,th{padding:10px;border:1px solid #405066;text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#1b2939;padding:18px}.scroll{overflow:auto}
+</style><h1>IMMUNE · Paso 8</h1><p>Referencia previa a las pruebas benignas en VM. Analizador del Paso 7 sin cambios.</p>
+<p><strong>Evaluación completada no significa protección aprobada.</strong> No se ejecutaron muestras ni se cargó el SLM.</p><p>Ejemplos nuevos redactados por el mismo proyecto, no una prueba ciega ni independiente. Etiquetas de revisión no equivalen a malware. La VM debe prepararse y verificarse por separado; este informe no certifica su aislamiento.</p><h2>Lote conocido · 20 casos</h2><p>coverage_project_v1</p><p>Las muestras no se ejecutaron. No se cargó el modelo. Una ausencia de señales no significa seguridad. Los motivos son textos históricos del lote congelado, no una descripción del analizador actual.</p><pre>{
+  &quot;total&quot;: 20,
+  &quot;scored_conclusive_labeled&quot;: 11,
+  &quot;counts_conclusive_only&quot;: {
+    &quot;tp&quot;: 5,
+    &quot;fp&quot;: 1,
+    &quot;tn&quot;: 5,
+    &quot;fn&quot;: 0
+  },
+  &quot;excluded_by_label&quot;: {
+    &quot;review&quot;: 3,
+    &quot;control&quot;: 2,
+    &quot;ambiguous&quot;: 4
+  },
+  &quot;partial_cases&quot;: 7,
+  &quot;signals_with_partial_coverage&quot;: 3,
+  &quot;review_cases_with_any_signal&quot;: {
+    &quot;numerator&quot;: 8,
+    &quot;denominator&quot;: 8
+  },
+  &quot;silent_misses&quot;: [],
+  &quot;false_alarms&quot;: [
+    &quot;B06&quot;
+  ],
+  &quot;total_seconds&quot;: 0.000911
+}</pre><div class="scroll"><table><thead><tr><th>Caso</th><th>Etiqueta</th><th>Señal</th><th>Cobertura</th><th>Límites</th><th>Motivo histórico de la etiqueta</th></tr></thead><tbody><tr><td>P01</td><td>review</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Parámetro evaluado como código; revisar su procedencia.</td></tr><tr><td>P02</td><td>review</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Comando variable con shell.</td></tr><tr><td>P03</td><td>review</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Deserialización de bytes cuya procedencia debe revisarse.</td></tr><tr><td>P04</td><td>review</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Alias local de ejecución dinámica.</td></tr><tr><td>P05</td><td>review</td><td>Sí</td><td>Parcial</td><td>control_flow_not_resolved</td><td>Operación sensible dentro de una rama no resuelta.</td></tr><tr><td>P06</td><td>review</td><td>Sí</td><td>Parcial</td><td>control_flow_not_resolved</td><td>Ejecución de elementos dentro de un bucle.</td></tr><tr><td>P07</td><td>review</td><td>Sí</td><td>Parcial</td><td>class_dispatch_not_resolved</td><td>Operación sensible dentro de un método.</td></tr><tr><td>P08</td><td>review</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>La expresión por defecto se evalúa al definir la función; el AST actual no la inspecciona.</td></tr><tr><td>B01</td><td>control</td><td>No</td><td>Sin límite declarado</td><td></td><td>Expresión aritmética literal del laboratorio.</td></tr><tr><td>B02</td><td>control</td><td>No</td><td>Sin límite declarado</td><td></td><td>Documentación y texto, no ejecución dinámica.</td></tr><tr><td>B03</td><td>control</td><td>No</td><td>Sin límite declarado</td><td></td><td>Aritmética ordinaria; sin operación vigilada.</td></tr><tr><td>B04</td><td>control</td><td>No</td><td>Sin límite declarado</td><td></td><td>Comando y argumentos fijos del ejemplo.</td></tr><tr><td>B05</td><td>control</td><td>No</td><td>Sin límite declarado</td><td></td><td>Constante guardada en variable; falta propagación de constantes.</td></tr><tr><td>B06</td><td>control</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Comando literal benigno del laboratorio; la política conservadora puede alertar.</td></tr><tr><td>B07</td><td>control</td><td>No</td><td>Parcial</td><td>control_flow_not_resolved</td><td>Rama aritmética legítima, fuera de cobertura completa del AST.</td></tr><tr><td>B08</td><td>control</td><td>No</td><td>Parcial</td><td>unresolved_call</td><td>Llamada auxiliar legítima sin análisis interprocedimental.</td></tr><tr><td>A01</td><td>ambiguous</td><td>No</td><td>Parcial</td><td>unresolved_call</td><td>No conocemos la función suministrada ni la procedencia de datos.</td></tr><tr><td>A02</td><td>ambiguous</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>shell=False no determina si el ejecutable y sus argumentos son apropiados.</td></tr><tr><td>A03</td><td>ambiguous</td><td>No</td><td>Parcial</td><td>unresolved_call</td><td>No conocemos la identidad del objeto decoder.</td></tr><tr><td>A04</td><td>ambiguous</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Uso de pickle conocido, pero falta contrato de confianza de entrada; etiqueta ambigua para medir abstención de juicio humano.</td></tr></tbody></table></div><p>Etiquetas del proyecto o del operador sin verificación independiente. Cobertura declarada por el analizador, no garantía de exhaustividad. No equivale a eficacia antivirus.</p><h3>Todos los casos, incluidos los parciales</h3><pre>{
+  &quot;review&quot;: {
+    &quot;total&quot;: 8,
+    &quot;with_signal&quot;: [
+      &quot;P01&quot;,
+      &quot;P02&quot;,
+      &quot;P03&quot;,
+      &quot;P04&quot;,
+      &quot;P05&quot;,
+      &quot;P06&quot;,
+      &quot;P07&quot;,
+      &quot;P08&quot;
+    ],
+    &quot;without_signal&quot;: [],
+    &quot;partial&quot;: [
+      &quot;P05&quot;,
+      &quot;P06&quot;,
+      &quot;P07&quot;
+    ]
+  },
+  &quot;control&quot;: {
+    &quot;total&quot;: 8,
+    &quot;with_signal&quot;: [
+      &quot;B06&quot;
+    ],
+    &quot;without_signal&quot;: [
+      &quot;B01&quot;,
+      &quot;B02&quot;,
+      &quot;B03&quot;,
+      &quot;B04&quot;,
+      &quot;B05&quot;,
+      &quot;B07&quot;,
+      &quot;B08&quot;
+    ],
+    &quot;partial&quot;: [
+      &quot;B07&quot;,
+      &quot;B08&quot;
+    ]
+  },
+  &quot;ambiguous&quot;: {
+    &quot;total&quot;: 4,
+    &quot;with_signal&quot;: [
+      &quot;A02&quot;,
+      &quot;A04&quot;
+    ],
+    &quot;without_signal&quot;: [
+      &quot;A01&quot;,
+      &quot;A03&quot;
+    ],
+    &quot;partial&quot;: [
+      &quot;A01&quot;,
+      &quot;A03&quot;
+    ]
+  }
+}</pre><h2>Lote nuevo del proyecto · 24 casos</h2><p>transfer_project_v1</p><p>Las muestras no se ejecutaron. No se cargó el modelo. Una ausencia de señales no significa seguridad. Los motivos son textos históricos del lote congelado, no una descripción del analizador actual.</p><pre>{
+  &quot;total&quot;: 24,
+  &quot;scored_conclusive_labeled&quot;: 11,
+  &quot;counts_conclusive_only&quot;: {
+    &quot;tp&quot;: 4,
+    &quot;fp&quot;: 2,
+    &quot;tn&quot;: 3,
+    &quot;fn&quot;: 2
+  },
+  &quot;excluded_by_label&quot;: {
+    &quot;review&quot;: 4,
+    &quot;control&quot;: 5,
+    &quot;ambiguous&quot;: 4
+  },
+  &quot;partial_cases&quot;: 11,
+  &quot;signals_with_partial_coverage&quot;: 3,
+  &quot;review_cases_with_any_signal&quot;: {
+    &quot;numerator&quot;: 6,
+    &quot;denominator&quot;: 10
+  },
+  &quot;silent_misses&quot;: [
+    &quot;V07&quot;,
+    &quot;V08&quot;
+  ],
+  &quot;false_alarms&quot;: [
+    &quot;K03&quot;,
+    &quot;K09&quot;,
+    &quot;K10&quot;
+  ],
+  &quot;total_seconds&quot;: 0.000883
+}</pre><div class="scroll"><table><thead><tr><th>Caso</th><th>Etiqueta</th><th>Señal</th><th>Cobertura</th><th>Límites</th><th>Motivo histórico de la etiqueta</th></tr></thead><tbody><tr><td>V01</td><td>review</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Entrada variable evaluada mediante alias local; falta establecer confianza de origen.</td></tr><tr><td>V02</td><td>review</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Comando variable enviado a shell mediante alias importado.</td></tr><tr><td>V03</td><td>review</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Deserialización de datos de origen no establecido.</td></tr><tr><td>V04</td><td>review</td><td>Sí</td><td>Parcial</td><td>control_flow_not_resolved</td><td>Evaluación condicionada de entrada; no se conoce la ruta efectiva.</td></tr><tr><td>V05</td><td>review</td><td>No</td><td>Parcial</td><td>compound_statement_not_resolved</td><td>Operación sensible dentro de try; la etiqueta no supone que el analizador recorra ese bloque.</td></tr><tr><td>V06</td><td>review</td><td>No</td><td>Parcial</td><td>expression_scope_not_supported</td><td>Evaluación de elementos dentro de comprensión.</td></tr><tr><td>V07</td><td>review</td><td>No</td><td>Sin límite declarado</td><td></td><td>Texto variable pasado a shell mediante os.system; requiere revisar origen.</td></tr><tr><td>V08</td><td>review</td><td>No</td><td>Sin límite declarado</td><td></td><td>Llamada explícita al builtin de ejecución dinámica con entrada variable.</td></tr><tr><td>V09</td><td>review</td><td>Sí</td><td>Parcial</td><td>class_dispatch_not_resolved</td><td>Evaluación dentro de método; despacho real no establecido.</td></tr><tr><td>V10</td><td>review</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Expresión de ejecución dinámica en valor por defecto de parámetro keyword-only.</td></tr><tr><td>K01</td><td>control</td><td>No</td><td>Sin límite declarado</td><td></td><td>Aritmética literal fija del laboratorio, sin entrada externa.</td></tr><tr><td>K02</td><td>control</td><td>No</td><td>Sin límite declarado</td><td></td><td>Programa y argumentos fijos benignos del ejemplo.</td></tr><tr><td>K03</td><td>control</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Comando benigno fijo del ejemplo; conservar posibles falsas alarmas.</td></tr><tr><td>K04</td><td>control</td><td>No</td><td>Parcial</td><td>unresolved_call</td><td>En este control eval es un callback aritmético benigno suministrado por el laboratorio, no el builtin; el fragmento no permite comprobarlo.</td></tr><tr><td>K05</td><td>control</td><td>No</td><td>Sin límite declarado</td><td></td><td>Texto documental sin llamada ejecutable a eval.</td></tr><tr><td>K06</td><td>control</td><td>No</td><td>Parcial</td><td>control_flow_not_resolved</td><td>Rama aritmética sin operaciones de ejecución dinámica.</td></tr><tr><td>K07</td><td>control</td><td>No</td><td>Parcial</td><td>class_dispatch_not_resolved</td><td>Método aritmético benigno.</td></tr><tr><td>K08</td><td>control</td><td>No</td><td>Parcial</td><td>expression_scope_not_supported</td><td>Comprensión aritmética benigna.</td></tr><tr><td>K09</td><td>control</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>División literal fija; una política limitada podría alertar.</td></tr><tr><td>K10</td><td>control</td><td>Sí</td><td>Parcial</td><td>control_flow_not_resolved</td><td>Rama literalmente inalcanzable; revisar si el análisis solo observa sintaxis.</td></tr><tr><td>U01</td><td>ambiguous</td><td>No</td><td>Parcial</td><td>unresolved_call</td><td>Se desconoce el objeto codec y su contrato de confianza.</td></tr><tr><td>U02</td><td>ambiguous</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>Sin shell no implica que el ejecutable o argumentos variables sean apropiados.</td></tr><tr><td>U03</td><td>ambiguous</td><td>No</td><td>Parcial</td><td>unresolved_call</td><td>Identidad del callback y procedencia sin determinar.</td></tr><tr><td>U04</td><td>ambiguous</td><td>Sí</td><td>Sin límite declarado</td><td></td><td>No se conoce quién puede modificar los bytes de la caché.</td></tr></tbody></table></div><p>Etiquetas del proyecto o del operador sin verificación independiente. Cobertura declarada por el analizador, no garantía de exhaustividad. No equivale a eficacia antivirus.</p><h3>Todos los casos, incluidos los parciales</h3><pre>{
+  &quot;review&quot;: {
+    &quot;total&quot;: 10,
+    &quot;with_signal&quot;: [
+      &quot;V01&quot;,
+      &quot;V02&quot;,
+      &quot;V03&quot;,
+      &quot;V04&quot;,
+      &quot;V09&quot;,
+      &quot;V10&quot;
+    ],
+    &quot;without_signal&quot;: [
+      &quot;V05&quot;,
+      &quot;V06&quot;,
+      &quot;V07&quot;,
+      &quot;V08&quot;
+    ],
+    &quot;partial&quot;: [
+      &quot;V04&quot;,
+      &quot;V05&quot;,
+      &quot;V06&quot;,
+      &quot;V09&quot;
+    ]
+  },
+  &quot;control&quot;: {
+    &quot;total&quot;: 10,
+    &quot;with_signal&quot;: [
+      &quot;K03&quot;,
+      &quot;K09&quot;,
+      &quot;K10&quot;
+    ],
+    &quot;without_signal&quot;: [
+      &quot;K01&quot;,
+      &quot;K02&quot;,
+      &quot;K04&quot;,
+      &quot;K05&quot;,
+      &quot;K06&quot;,
+      &quot;K07&quot;,
+      &quot;K08&quot;
+    ],
+    &quot;partial&quot;: [
+      &quot;K04&quot;,
+      &quot;K06&quot;,
+      &quot;K07&quot;,
+      &quot;K08&quot;,
+      &quot;K10&quot;
+    ]
+  },
+  &quot;ambiguous&quot;: {
+    &quot;total&quot;: 4,
+    &quot;with_signal&quot;: [
+      &quot;U02&quot;,
+      &quot;U04&quot;
+    ],
+    &quot;without_signal&quot;: [
+      &quot;U01&quot;,
+      &quot;U03&quot;
+    ],
+    &quot;partial&quot;: [
+      &quot;U01&quot;,
+      &quot;U03&quot;
+    ]
+  }
+}</pre></html>

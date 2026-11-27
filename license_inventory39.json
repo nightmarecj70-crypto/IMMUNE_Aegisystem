@@ -1,0 +1,82 @@
+{
+  "stage": "master_step_39_dependency_inventory",
+  "components": [
+    {
+      "name": "IMMUNE Python sources",
+      "included": true,
+      "local_license_file": "LICENSE",
+      "license_file_sha256": "4ac00a01dd3eaf5500c2697ae328c3128c7d4fda5dda57e2badce7e10e678de7",
+      "rights_review": "pending"
+    },
+    {
+      "name": "Python",
+      "included": false,
+      "development_version_observed": "3.12.14",
+      "redistribution_review": "pending"
+    },
+    {
+      "name": "SQLite",
+      "included": false,
+      "development_version_observed": "3.53.1",
+      "redistribution_review": "pending"
+    },
+    {
+      "name": "OpenSSL",
+      "included": false,
+      "development_version_observed": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)",
+      "redistribution_review": "pending"
+    },
+    {
+      "name": "ClamAV and official signatures",
+      "engine_or_model_included": false,
+      "version_observed_this_step": false,
+      "redistribution_review": "pending"
+    },
+    {
+      "name": "bubblewrap",
+      "engine_or_model_included": false,
+      "version_observed_this_step": false,
+      "redistribution_review": "pending"
+    },
+    {
+      "name": "libseccomp",
+      "engine_or_model_included": false,
+      "version_observed_this_step": false,
+      "redistribution_review": "pending"
+    },
+    {
+      "name": "strace",
+      "engine_or_model_included": false,
+      "version_observed_this_step": false,
+      "redistribution_review": "pending"
+    },
+    {
+      "name": "llama.cpp",
+      "engine_or_model_included": false,
+      "version_observed_this_step": false,
+      "redistribution_review": "pending"
+    },
+    {
+      "name": "Qwen GGUF",
+      "engine_or_model_included": false,
+      "version_observed_this_step": false,
+      "redistribution_review": "pending"
+    },
+    {
+      "name": "Firefox",
+      "engine_or_model_included": false,
+      "version_observed_this_step": false,
+      "redistribution_review": "pending"
+    },
+    {
+      "name": "Selenium",
+      "engine_or_model_included": false,
+      "version_observed_this_step": false,
+      "redistribution_review": "pending"
+    }
+  ],
+  "license_review_completed": false,
+  "publisher_provenance_authenticated": false,
+  "commercial_redistribution_approved": false,
+  "limitation": "Inventario inicial y evidencia local; no es dictamen jur\u00eddico ni acredita derechos, licencias de todos los archivos o procedencia independiente."
+}

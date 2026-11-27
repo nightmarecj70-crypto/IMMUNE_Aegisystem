@@ -1,0 +1,9 @@
+{
+  "tests_passed": 5,
+  "real_helper_demo": "passed_fixed_recovery",
+  "real_timeout_seconds": 0.3016,
+  "previous_python_changed": [],
+  "installed_services_stopped": false,
+  "production_worker_crash_recovery_validated": false,
+  "commercial_release_ready": false
+}

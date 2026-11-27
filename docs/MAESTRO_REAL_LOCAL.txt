@@ -1,0 +1,8 @@
+EICAR benigno y control: análisis local; no ejecución ni eliminación.
+control: unavailable | unavailable | No está instalado /usr/bin/clamscan. Instala clamav y actualiza sus bases.
+eicar: unavailable | unavailable | No está instalado /usr/bin/clamscan. Instala clamav y actualiza sus bases.
+Resultado: unavailable
+Informe visual: /tmp/immune-master-validation/clamav-qqdck02v/report.html
+Evidencia: /tmp/immune-master-validation/clamav-qqdck02v/report.json
+Auditoría: /tmp/immune-master-validation/clamav-qqdck02v/audit.jsonl
+NO APROBADO: revisa el informe. No se ocultan errores ni se omite el motor.

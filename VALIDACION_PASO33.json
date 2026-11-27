@@ -1,0 +1,8 @@
+{
+  "unit_tests": 14,
+  "unit_status": "passed",
+  "native_attempt": "unavailable",
+  "reason": "fanotify_init: Operation not permitted",
+  "previous_python_changes": [],
+  "commercial_release_ready": false
+}

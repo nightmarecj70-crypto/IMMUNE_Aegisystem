@@ -1,0 +1,8 @@
+{
+  "base": "immune_linux_slm_paso8",
+  "base_files_changed_except_readme": [],
+  "overlay_version": "0.9.0",
+  "baseline_version": "0.8.0",
+  "verification": "byte_comparison",
+  "manifest_step8_unchanged": true
+}

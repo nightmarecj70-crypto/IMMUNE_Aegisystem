@@ -1,0 +1,66 @@
+{
+  "source": "operator_messages_summary",
+  "independently_authenticated": false,
+  "original_reports_embedded": false,
+  "core_version": "0.8.0",
+  "step26": {
+    "status": "completed_48h_in_scope",
+    "scope": "synthetic_auxiliary_only",
+    "full_stack_validated": false
+  },
+  "step36d": {
+    "status": "pending_after_failed_runs",
+    "latest_job": "scheduled36d-vep1v770",
+    "latest_cycles": 143,
+    "latest_seconds": 86023.985,
+    "latest_observation_gaps": 0,
+    "failed_cycle": "cycle-0143",
+    "latest_cycle_failure": "sandbox_network_trace_pending_call",
+    "pending_calls": 1,
+    "raw_trace_retained": false,
+    "root_cause_verified": false,
+    "historical_failure_resolved": false
+  },
+  "step37": {
+    "tests": 23,
+    "status": "x86_fixed_checks_passed_arm_pending",
+    "elapsed_seconds": 0.0971,
+    "arm_hardware_validated": false,
+    "mobile_validated": false
+  },
+  "step38": {
+    "tests": 31,
+    "status": "short_scope_completed_temperature_unavailable",
+    "elapsed_seconds": 12.0024,
+    "completed_jobs": 5,
+    "monitor_peak_rss_mib": 25.293,
+    "own_cpu_peak_percent_one_core": 6.4474,
+    "host_temperature_validated": false
+  },
+  "step39": {
+    "tests": 43,
+    "status": "passed_fixed_laboratory_demo",
+    "signature_algorithm": "Ed25519_OpenSSL",
+    "checks_passed": 12,
+    "installed_services_modified": false,
+    "payload_executed": false,
+    "production_update_validated": false
+  },
+  "commercial_release_ready": false,
+  "limitation": "Síntesis de mensajes del operador; no copia ni autenticación de informes originales. Cifras históricas no son pruebas nuevas del Paso40.",
+  "step36d_previous_summary": {
+    "status": "pending_after_failed_runs",
+    "failed_attempts": 3,
+    "latest_cycles": 25,
+    "latest_seconds": 15262.237,
+    "latest_observation_gaps": 1,
+    "latest_cycle_failure_cause": "unknown_until_original_cycle_report_reviewed",
+    "wall_monotonic_discrepancy_cause_verified": false
+  },
+  "diagnostic_trace": {
+    "status": "not_reproduced_in_short_probe",
+    "attempts_completed": 100,
+    "elapsed_seconds": 34.703,
+    "historical_failure_resolved": false
+  }
+}

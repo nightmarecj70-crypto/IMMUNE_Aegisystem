@@ -1,0 +1,125 @@
+{
+  "dataset": "coverage_project_v1",
+  "cases": [
+    {
+      "id": "P01",
+      "label": "review",
+      "code": "def calculate(expression):\n return eval(expression)\n",
+      "reason": "Parámetro evaluado como código; revisar su procedencia."
+    },
+    {
+      "id": "P02",
+      "label": "review",
+      "code": "import subprocess as sp\ndef launch(command):\n sp.run(command, shell=True)\n",
+      "reason": "Comando variable con shell."
+    },
+    {
+      "id": "P03",
+      "label": "review",
+      "code": "from pickle import loads\ndef unpack(payload):\n return loads(payload)\n",
+      "reason": "Deserialización de bytes cuya procedencia debe revisarse."
+    },
+    {
+      "id": "P04",
+      "label": "review",
+      "code": "def action(text):\n run=exec\n run(text)\n",
+      "reason": "Alias local de ejecución dinámica."
+    },
+    {
+      "id": "P05",
+      "label": "review",
+      "code": "def action(text, enabled):\n if enabled:\n  return eval(text)\n",
+      "reason": "Operación sensible dentro de una rama no resuelta."
+    },
+    {
+      "id": "P06",
+      "label": "review",
+      "code": "def action(items):\n for text in items:\n  exec(text)\n",
+      "reason": "Ejecución de elementos dentro de un bucle."
+    },
+    {
+      "id": "P07",
+      "label": "review",
+      "code": "class Decoder:\n def parse(self, payload):\n  return eval(payload)\n",
+      "reason": "Operación sensible dentro de un método."
+    },
+    {
+      "id": "P08",
+      "label": "review",
+      "code": "def action(value=eval(external_text)):\n return value\n",
+      "reason": "La expresión por defecto se evalúa al definir la función; el AST actual no la inspecciona."
+    },
+    {
+      "id": "B01",
+      "label": "control",
+      "code": "def constant():\n return eval(\"7 + 4\")\n",
+      "reason": "Expresión aritmética literal del laboratorio."
+    },
+    {
+      "id": "B02",
+      "label": "control",
+      "code": "\"\"\"Descripción de exec(payload), sin llamada real.\"\"\"\nx=\"eval(data)\"\n",
+      "reason": "Documentación y texto, no ejecución dinámica."
+    },
+    {
+      "id": "B03",
+      "label": "control",
+      "code": "def multiply(a,b):\n return a*b\n",
+      "reason": "Aritmética ordinaria; sin operación vigilada."
+    },
+    {
+      "id": "B04",
+      "label": "control",
+      "code": "import subprocess\nsubprocess.run([\"printf\",\"%s\",\"demo\"], shell=False)\n",
+      "reason": "Comando y argumentos fijos del ejemplo."
+    },
+    {
+      "id": "B05",
+      "label": "control",
+      "code": "expression=\"7 + 4\"\nvalue=eval(expression)\n",
+      "reason": "Constante guardada en variable; falta propagación de constantes."
+    },
+    {
+      "id": "B06",
+      "label": "control",
+      "code": "import subprocess\nsubprocess.run(\"printf demo\", shell=True)\n",
+      "reason": "Comando literal benigno del laboratorio; la política conservadora puede alertar."
+    },
+    {
+      "id": "B07",
+      "label": "control",
+      "code": "def choose(x):\n if x:\n  return 1\n return 0\n",
+      "reason": "Rama aritmética legítima, fuera de cobertura completa del AST."
+    },
+    {
+      "id": "B08",
+      "label": "control",
+      "code": "def identity(x):\n return x\nresult=identity(2)\n",
+      "reason": "Llamada auxiliar legítima sin análisis interprocedimental."
+    },
+    {
+      "id": "A01",
+      "label": "ambiguous",
+      "code": "def process(callback, payload):\n return callback(payload)\n",
+      "reason": "No conocemos la función suministrada ni la procedencia de datos."
+    },
+    {
+      "id": "A02",
+      "label": "ambiguous",
+      "code": "import subprocess\ndef launch(args):\n return subprocess.run(args, shell=False)\n",
+      "reason": "shell=False no determina si el ejecutable y sus argumentos son apropiados."
+    },
+    {
+      "id": "A03",
+      "label": "ambiguous",
+      "code": "def parse(value):\n return decoder.loads(value)\n",
+      "reason": "No conocemos la identidad del objeto decoder."
+    },
+    {
+      "id": "A04",
+      "label": "ambiguous",
+      "code": "import pickle\ndef convert(data):\n return pickle.loads(data)\n",
+      "reason": "Uso de pickle conocido, pero falta contrato de confianza de entrada; etiqueta ambigua para medir abstención de juicio humano."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "stage": "master_step_38_delivery",
+  "base": "immune_maestro_paso37",
+  "new_tests_passed": 31,
+  "resource_regression_tests_passed": 48,
+  "syntax_checked": true,
+  "development_smoke_statuses": [
+    "partial_measurements",
+    "short_scope_completed_temperature_unavailable"
+  ],
+  "partial_measurement_cause_verified": false,
+  "native_nonroot_cli_tested": false,
+  "fixed_auxiliary_run": true,
+  "slm_run": false,
+  "clamav_run": false,
+  "host_temperature_validated": false,
+  "full_stack_validated": false,
+  "step36d_status": "pending_after_failed_runs",
+  "commercial_release_ready": false
+}
